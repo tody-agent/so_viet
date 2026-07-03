@@ -1,0 +1,8 @@
+- [x] Đơn giản hóa dịch thuật trong `app_vi.arb` và `app_en.arb`
+- [x] Thiết kế bảng màu Trầm Hương & Gỗ Ấm trong `AppColors`
+- [x] Thiết lập chủ đề động đồng bộ trong `AppTheme`
+- [x] Tinh chỉnh giao diện các màn hình chính
+  - [x] Màn hình cài đặt `SettingsScreen` (đơn giản từ ngữ hiển thị và sửa card chính)
+  - [x] Màn hình chính `HomeScreen` (Gradient ô Lịch âm dịu ấm)
+  - [x] Màn hình chi tiết văn khấn `VanKhanDetailScreen` (Màu viền/nền trang nghiêm, an bình)
+- [x] Chạy lệnh `flutter gen-l10n` và `flutter analyze` để xác minh

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 60" width="400" height="60">
+  <!-- Viền hoa văn rồng cuộn truyền thống Việt -->
+  <defs>
+    <pattern id="cloudPattern" x="0" y="0" width="80" height="60" patternUnits="userSpaceOnUse">
+      <!-- Mây cuộn -->
+      <path d="M 10,30 Q 20,10 30,30 T 50,30 Q 60,10 70,30" 
+            fill="none" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="10" cy="30" r="3" fill="#D4AF37"/>
+      <circle cx="40" cy="30" r="3" fill="#D4AF37"/>
+      <circle cx="70" cy="30" r="3" fill="#D4AF37"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="60" fill="url(#cloudPattern)"/>
+  <!-- Đường viền trên dưới -->
+  <line x1="0" y1="5" x2="400" y2="5" stroke="#8B0000" stroke-width="2"/>
+  <line x1="0" y1="55" x2="400" y2="55" stroke="#8B0000" stroke-width="2"/>
+</svg>

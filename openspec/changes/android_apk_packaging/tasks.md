@@ -1,0 +1,6 @@
+- [x] Cài đặt Java Runtime (`temurin` cask) via Homebrew
+- [x] Cài đặt Android Command-line Tools via Homebrew
+- [x] Cấu hình Flutter trỏ đến Android SDK
+- [x] Chấp nhận các điều khoản/giấy phép Android (Android licenses)
+- [x] Tiến hành đóng gói APK (`./scripts/build.sh apk`)
+- [x] Xác minh kết quả file APK đầu ra

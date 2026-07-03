@@ -1,0 +1,17 @@
+- [x] 1. Thêm trường `localeCode` và logic lưu/tải SharedPreferences vào `SettingsProvider`
+- [x] 2. Cập nhật `MaterialApp.router` trong `lib/app.dart` để sử dụng `settings.locale`
+- [x] 3. Thêm mục chọn Ngôn ngữ (Language) và Dialog chọn ngôn ngữ vào `SettingsScreen`
+- [x] 4. Khai báo các key mới trong `app_vi.arb` và `app_en.arb`
+- [ ] 5. Việt hóa/Anh hóa toàn diện các màn hình UI:
+  - [x] `gia_dinh_screen.dart`
+  - [x] `khach_hang_list_screen.dart`
+  - [x] `khach_hang_detail_screen.dart`
+  - [x] `khach_hang_edit_screen.dart`
+  - [x] `thanh_vien_edit_dialog.dart`
+  - [x] `home_screen.dart` (Lịch lễ sắp tới)
+  - [x] `van_khan_detail_screen.dart`
+  - [x] `birth_date_picker_widget.dart`
+  - [x] `lunar_month_grid.dart`
+- [x] 6. Chạy `flutter gen-l10n` để build lại các file bản địa hóa
+- [x] 7. Chạy kiểm tra tĩnh (`flutter analyze`) và chạy thử nghiệm (`flutter test`)
+- [x] 8. Xác thực thủ công giao diện đa ngôn ngữ hoạt động trơn tru

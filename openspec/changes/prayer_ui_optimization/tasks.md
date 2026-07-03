@@ -1,0 +1,7 @@
+- [x] Create `lib/core/utils/van_khan_parser.dart` for dynamic prayer text parsing
+- [x] Update `lib/presentation/screens/van_khan_detail_screen.dart`
+  - [x] Simplify AppBar actions into a PopupMenuButton
+  - [x] Add collapsing/expanding Tín chủ and family members selector card
+  - [x] Integrate parser to update the display text in real-time
+  - [x] Ensure teleprompter lines use the dynamic text
+- [x] Verify build and functionality

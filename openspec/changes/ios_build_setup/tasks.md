@@ -1,0 +1,3 @@
+- [x] Khởi chạy quá trình biên dịch thử nghiệm ứng dụng iOS với cấu hình `--no-codesign`
+- [x] Xác minh kết quả biên dịch và chuẩn bị thư mục chạy thử
+- [x] Cập nhật kết quả biên dịch và hướng dẫn hoàn chỉnh trong walkthrough.md

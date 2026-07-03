@@ -1,0 +1,470 @@
+{
+  "appName": "Sớ Việt Cổ Truyền",
+  "@appName": {
+    "description": "Tên ứng dụng chính"
+  },
+  "navHome": "Đàn Lễ",
+  "navPrayers": "Văn Khấn",
+  "navPetitions": "Tạo Sớ",
+  "navCalendar": "Lịch Âm Dương",
+  "navFamily": "Gia Đình - Gia Tiên",
+  "navCustomers": "Danh Bạ Tín Chủ",
+  "titleSettings": "Cài Đặt Đàn Lễ",
+  "labelLanguage": "Ngôn ngữ hiển thị",
+  "labelLanguageVi": "Tiếng Việt",
+  "labelLanguageEn": "English",
+  "sectionUX": "CÀI ĐẶT GIAO DIỆN & HIỂN THỊ",
+  "labelUsageMode": "Chế độ hiển thị",
+  "labelUsageModeNormal": "Gia chủ (Bản thường)",
+  "labelUsageModeCaoTuoi": "Người cao tuổi (Chữ to)",
+  "labelUsageModeThayCung": "Thầy cúng / Pháp sư (Đầy đủ)",
+  "descUsageModeNormal": "Giao diện đơn giản, đầy đủ văn khấn tự làm lễ tại gia.",
+  "descUsageModeCaoTuoi": "Cỡ chữ lớn và nút bấm to, phù hợp cho người lớn tuổi.",
+  "descUsageModeThayCung": "Giao diện đầy đủ, quản lý bách gia tín chủ và in sớ nhanh chóng.",
+  "labelDisplayMode": "Màu sắc giao diện",
+  "themeModeLight": "Sáng (Nhật Quang)",
+  "themeModeDark": "Tối (Nguyệt Dạ - Dịu mắt)",
+  "themeModeSystem": "Tự động (Theo hệ thống)",
+  "themeModeAutoTime": "Tự động theo giờ cúng",
+  "themeModeAutoTimeSubtitle": "Chuyển tối từ {start}h đến {end}h hôm sau",
+  "@themeModeAutoTimeSubtitle": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "labelThemeAutoTimeSettings": "Cài đặt hẹn giờ tối",
+  "labelThemeAutoTimeStart": "Giờ bắt đầu tối",
+  "labelThemeAutoTimeEnd": "Giờ bắt đầu sáng",
+  "labelThemeAutoTimeRange": "Khung giờ tối: Từ {start}:00 đến {end}:00",
+  "@labelThemeAutoTimeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "labelFontSize": "Cỡ chữ văn khấn",
+  "descFontSizeNormal": "Điều chỉnh kích thước chữ văn khấn phù hợp với mắt đọc.",
+  "descFontSizeCaoTuoi": "Tự động phóng to chữ cho các cụ dễ đọc.",
+  "labelVoiceReading": "Giọng đọc văn khấn (TTS)",
+  "descVoiceReadingOn": "Đang bật - sử dụng giọng đọc máy",
+  "descVoiceReadingOff": "Đang tắt (Đọc thầm)",
+  "sectionSupport": "HƯỚNG DẪN & THỬ GIỌNG",
+  "btnReplayOnboarding": "Xem lại hướng dẫn ban đầu",
+  "btnReplayOnboardingSubtitle": "Mở lại hướng dẫn các bước khi mới cài app",
+  "btnTestVoice": "Thử giọng đọc",
+  "btnTestVoiceSubtitle": "Phát thử giọng đọc văn khấn của máy",
+  "msgTestVoiceSpeaker": "Nam mô A Di Đà Phật. Đây là giọng đọc thử nghiệm văn khấn của ứng dụng Sớ Việt.",
+  "sectionAppInfo": "THÔNG TIN ỨNG DỤNG",
+  "labelVersion": "Phiên bản hiện tại",
+  "labelReferences": "Tài liệu cổ tham khảo",
+  "labelReferencesContent": "Văn khấn cổ truyền Việt Nam - Trương Thìn\nViệt Nam phong tục - Phan Kế Bính\nĐất lề quê thói - Nhất Thanh",
+  "labelDedication": "Lời cảm ơn & Tác giả",
+  "labelDedicationContent": "Ứng dụng kính dâng Mẹ hiền - Thầy Vũ Thị Minh.\nTác giả: Thầy Vũ Thị Minh - Nội Duệ - Tiên Du - Bắc Ninh.",
+  "titleDisclaimer": "LƯU Ý THÀNH TÂM",
+  "msgResetOnboardingSuccess": "Đã cài lại hướng dẫn ban đầu. Vui lòng mở lại app để xem.",
+  "onboardSkip": "Lướt qua",
+  "onboardBack": "← Trở lại",
+  "onboardNext": "Tiếp tục →",
+  "onboardFinish": "Hoàn tất ✓",
+  "onboardSelectModeError": "Kính xin chọn chế độ sử dụng phù hợp trước khi tiếp tục",
+  "onboard1Title": "Chào mừng đến với Sớ Việt Cổ Truyền",
+  "onboard1Desc": "Ứng dụng kính dâng Mẹ hiền: Thầy Vũ Thị Minh (Nội Duệ - Tiên Du - Bắc Ninh)",
+  "onboard1Voice": "Kính chào bách gia! Đây là trợ lý Sớ Việt Cổ Truyền. Ứng dụng này kính dâng Mẹ hiền là Thầy Vũ Thị Minh, ngụ tại Nội Duệ, Tiên Du, Bắc Ninh. Trợ lý giúp bách gia soạn sớ điệp và tra cứu văn khấn cổ truyền thành kính.",
+  "onboard2Title": "Chế độ sử dụng mong muốn?",
+  "onboard2Desc": "Chọn chế độ phù hợp nhất để hiển thị chữ và tính năng tốt nhất.",
+  "onboard2Voice": "Bách gia sử dụng thế nào? Vui lòng chọn một trong ba chế độ. Tôi sẽ tự động sắp xếp giao diện phù hợp nhất.",
+  "onboard3Title": "Soạn sớ điệp dễ dàng",
+  "onboard3Desc": "Chỉ cần ghi thông tin tín chủ, ứng dụng tự viết sớ điệp theo cổ luật và xuất PDF để ấn tống.",
+  "onboard3Voice": "Để lập sớ khấn, bách gia chỉ cần nhập danh tính, bản mệnh tín chủ và gia cảnh. Hệ thống sẽ tự thiết lập sớ điệp theo khuôn mẫu truyền thống cổ xưa.",
+  "onboard4Title": "Thính nghe trì tụng",
+  "onboard4Desc": "Khởi nút âm thanh tại mỗi khoa cúng để thính giọng trì tụng rõ ràng từng câu.",
+  "onboard4Voice": "Nếu chưa thuộc lòng khoa cúng bản văn, hãy bấm nút trì tụng màu đỏ. Hệ thống sẽ khởi thanh đọc to rõ ràng từng lời cẩn cáo.",
+  "onboard5Title": "Đàn tràng hoàn mãn!",
+  "onboard5Desc": "Bách gia có thể bắt đầu tác pháp hành lễ. Cầu chúc vạn sự cát tường, bình an hộ trì!",
+  "onboard5Voice": "Thiết lập hoàn mãn! Bây giờ bách gia có thể bắt đầu sử dụng. Kính chúc bách gia trăm họ luôn bình an, gia đạo khang thái, vạn sự hanh thông cát tường!",
+  "homeTitle": "VĂN KHẤN VŨ MINH",
+  "homeTooltipDedication": "Lời Cảm Niệm",
+  "homeToday": "Nhật kỳ hôm nay",
+  "homeSolarLabel": "Dương lịch",
+  "homeTietKhi": "Tiết",
+  "homeQuickActionLapSo": "Soạn Sớ",
+  "homeQuickActionVanKhan": "Văn Khấn",
+  "homeQuickActionNghiLe": "Nghi Lễ",
+  "homeQuickActionLich": "Cát Tường",
+  "homeLiturgyPopular": "🪷 Bài Văn Khấn Phổ Biến",
+  "homeLiturgyReference": "🏯 Nghi Lễ Tham Khảo",
+  "homeLiturgyInTab": "Nghi lễ này đã có sẵn trong mục Văn Khấn",
+  "dialogDedicationTitle": "🪷 LỜI CẢM TÂM THÀNH KÍNH 🪷",
+  "dialogDedicationSubtitle": "Ứng dụng \"Sớ Việt Cổ Truyền\" được xây dựng kính dâng lên Mẹ hiền:",
+  "dialogDedicationWish": "Kính chúc Mẹ luôn bình an, mạnh khỏe, an lạc, vạn sự cát tường, mãi là bóng mát bồ đề che chở cho con cháu đạo tâm vững bền.",
+  "dialogDedicationButton": "Cảm niệm thành kính 🪷",
+  "liturgiesLibrary": "Thư viện văn khấn",
+  "tabLiturgy": "Văn khấn",
+  "tabRites": "Nghi lễ",
+  "liturgiesSearchHint": "Tìm văn khấn...",
+  "liturgiesFilterAll": "Tất cả",
+  "liturgiesNoResults": "Không tìm thấy văn khấn nào",
+  "liturgiesDetailTitle": "Bài khấn",
+  "liturgiesDetailLeVat": "🍎 Lễ vật",
+  "liturgiesDetailVanKhan": "📜 Văn khấn",
+  "liturgiesDetailHuongDanDoc": "📖 Hướng dẫn đọc",
+  "liturgiesDetailKiengKy": "⚠️ Kiêng kỵ",
+  "liturgiesDetailNguon": "Nguồn",
+  "liturgiesDetailBtnRead": "Đọc khấn & Nhắc chữ",
+  "liturgiesDetailBtnSize": "Cỡ chữ",
+  "liturgiesDetailBtnShare": "Chia sẻ",
+  "liturgiesDetailBtnCopy": "Sao chép",
+  "liturgiesDetailCopied": "Đã sao chép văn khấn",
+  "liturgiesDetailTTSGuide": "Bạn có thể bấm nút loa ở góc trên để nghe đọc toàn bộ bài văn khấn bằng giọng nói của hệ điều hành.",
+  "calendarTitle": "Lịch âm",
+  "calendarToday": "Hôm nay",
+  "calendarLeapMonth": "(nhuận)",
+  "calendarMonth": "Tháng {month} Âm",
+  "@calendarMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarYear": "Năm {year}",
+  "@calendarYear": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarCanChiDay": "Can chi ngày",
+  "calendarCanChiMonth": "Can chi tháng",
+  "calendarTietKhi": "Tiết khí",
+  "calendarVias": "🌸 Các ngày vía trong tháng",
+  "calendarViaDetail": "Ngày {day}/{month} âm",
+  "@calendarViaDetail": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarGoodDay": "CÁT",
+  "calendarBadDay": "KỴ",
+  "calendarTrachCatTitle": "Đánh giá ngày",
+  "calendarHoangDaoTitle": "☀️ Giờ hoàng đạo cát lành:",
+  "calendarCrossLiturgyTitle": "📜 Khóa lễ & Văn khấn khuyên dùng:",
+  "calendarCrossNoLiturgy": "Không có nghi lễ gợi ý đặc biệt nào.",
+  "calendarCrossPrayerLabel": "Bài văn khấn đọc lễ:",
+  "calendarCrossSoLabel": "Sớ điền gia chủ tương ứng:",
+  "calendarCrossSoPrefilled": "Đã thiết lập Tạo sớ: {name} cho ngày {date}",
+  "@calendarCrossSoPrefilled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "petitionCreateTitle": "Tạo sớ",
+  "petitionPreviewTitle": "Xem trước sớ tự động 📜",
+  "petitionDisplayHanTuVaPhienAm": "Hán tự + Phiên âm",
+  "petitionDisplayPhienAmOnly": "Phiên âm Hán-Việt",
+  "petitionDisplayNghiaVietOnly": "Nghĩa Việt",
+  "petitionQuickAddThanhVien": "Thêm nhanh thành viên",
+  "custGiaQuyen": "Gia quyến",
+  "custThayCung": "Tín chủ",
+  "petitionCustLabel": "Tín chủ",
+  "petitionCustEmpty": "Chưa có tín chủ trong danh bạ. Bạn vẫn có thể nhập tay thông tin tín chủ để tạo sớ.",
+  "petitionFamilySelect": "👨‍👩‍👧 Chọn thành viên ({selected}/{total})",
+  "@petitionFamilySelect": {
+    "placeholders": {
+      "selected": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "petitionSelectAll": "Chọn tất cả",
+  "petitionDeselectAll": "Bỏ chọn tất cả",
+  "petitionFormHoTen": "Họ và tên tín chủ *",
+  "petitionFormNamSinh": "Năm sinh / tuổi *",
+  "petitionFormDiaChi": "Địa chỉ (thôn/xã/huyện/tỉnh) *",
+  "petitionFormTenNguoi": "Tên người được cúng *",
+  "petitionFormMucDich": "Mục đích cúng",
+  "petitionFormNgayLe": "Ngày làm lễ (Xem ngày tốt)",
+  "petitionActionIn": "In sớ",
+  "petitionActionShare": "Chia sẻ",
+  "petitionButtonHuy": "Hủy",
+  "petitionButtonChon": "Chọn",
+  "petitionTitleGiaChu": "Gia chủ gia quyến",
+  "petitionFormHoTenHelper": "Nhập họ tên đầy đủ",
+  "petitionFormNamSinhHelper": "Nhập năm sinh (ví dụ: 1980) hoặc số tuổi",
+  "petitionFormDiaChiHelper": "Nhập địa chỉ đầy đủ để in vào sớ",
+  "petitionFormTenNguoiHelper": "Tên hương linh hoặc đối tượng cúng lễ",
+  "petitionFormHoTenError": "Kính xin nhập họ tên tín chủ",
+  "petitionFormNamSinhError": "Kính xin nhập năm sinh hoặc tuổi",
+  "petitionFormDiaChiError": "Kính xin nhập địa chỉ hành lễ",
+  "petitionFormTenNguoiError": "Kính xin nhập danh tính người nhận lễ",
+  "petitionTitleChonTinChu": "0. Chọn tín chủ",
+  "petitionTitleChonLoaiSo": "1. Chọn loại sớ",
+  "petitionTitleChiTietLe": "3. Chi tiết lễ",
+  "petitionHintCaoTuoi": "Mẹo: chỉ cần nhập 3 mục chính là họ tên, năm sinh/tuổi và địa chỉ. Sau đó bấm “Xem trước sớ”.",
+  "petitionActionPreview": "XEM TRƯỚC SỚ",
+  "petitionActionPreviewThayCung": "XEM TRƯỚC SỚ CHO TÍN CHỦ",
+  "petitionNoMembers": "Chưa có thành viên nào.",
+  "petitionNoSelectedMembers": "Chưa có thành viên gia đình được chọn.",
+  "petitionHintSelectMulti": "✅ Đã chọn {count} thành viên. Sẽ tạo {count} sớ trong 1 file PDF.",
+  "@petitionHintSelectMulti": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "petitionHintSelectPrompt": "Mẹo: chọn sẵn tín chủ để tự điền họ tên, tuổi và địa chỉ, giúp viết nhiều sớ nhanh hơn.",
+  "monthShort": "Thg",
+  "catGiaTien": "Gia Tiên",
+  "catThoCong": "Thổ Công",
+  "catThanTai": "Thần Tài",
+  "catDenPhu": "Đền Phủ",
+  "catChua": "Chùa chiền",
+  "catTuPhu": "Tứ Phủ",
+  "catNghiLeDacBiet": "Nghi lễ đặc biệt",
+  "catKhoaNghi": "Khoa nghi chuyên nghiệp",
+  "btnCancel": "Hủy",
+  "btnSave": "Lưu",
+  "btnDelete": "Xóa",
+  "btnAdd": "Thêm",
+  "btnEdit": "Sửa",
+  "titleFamily": "Gia đình - Gia tiên",
+  "emptyFamily": "Chưa có thông tin gia tiên",
+  "emptyFamilySubtitle": "Thêm gia tiên để dễ dàng cúng giỗ và tạo sớ",
+  "btnFamilyAdd": "Thêm gia tiên",
+  "labelTenHuy": "Tên húy: {name}",
+  "@labelTenHuy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "labelGioDay": "Giỗ: {day}/{month} âm",
+  "@labelGioDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "dialogDeleteFamilyTitle": "Xóa gia tiên?",
+  "dialogDeleteFamilyConfirm": "Bạn có chắc muốn xóa {name}?",
+  "@dialogDeleteFamilyConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "formFamilyHoTen": "Họ tên *",
+  "formFamilyTenHuy": "Tên húy (nếu có)",
+  "formFamilyQuanHe": "Quan hệ",
+  "formFamilyNgayGio": "Ngày giỗ (âm)",
+  "formFamilyThangGio": "Tháng giỗ (âm)",
+  "relationOngNoi": "Ông nội",
+  "relationBaNoi": "Bà nội",
+  "relationOngNgoai": "Ông ngoại",
+  "relationBaNgoai": "Bà ngoại",
+  "relationCha": "Cha",
+  "relationMe": "Mẹ",
+  "relationAnh": "Anh",
+  "relationChi": "Chị",
+  "relationEm": "Em",
+  "relationBac": "Bác",
+  "relationCo": "Cô",
+  "relationChu": "Chú",
+  "relationCu": "Cụ",
+  "relationKhac": "Khác",
+  "searchHintDevotees": "Tìm theo tên, địa chỉ, SĐT...",
+  "totalDevotees": "Tổng: {count} tín chủ",
+  "@totalDevotees": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyDevotees": "Chưa có thông tin tín chủ",
+  "emptyDevoteesSubtitle": "Thêm thông tin tín chủ để quản lý và tạo sớ dễ dàng hơn.",
+  "btnAddNew": "THÊM NGAY",
+  "labelAge": "Tuổi: {age}",
+  "@labelAge": {
+    "placeholders": {
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "labelSoName": "Sớ: {name}",
+  "@labelSoName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "labelBanKhoanPhapDanh": "Bán khoán: {name}",
+  "@labelBanKhoanPhapDanh": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "labelFormattedAddress": "Sớ ngược: {address}",
+  "@labelFormattedAddress": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "btnCreatePetitionForCustomer": "📜 TẠO SỚ CHO TÍN CHỦ NÀY",
+  "titleMembersCount": "👨‍👩‍👧 THÀNH VIÊN ({count})",
+  "@titleMembersCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "btnDeselect": "Bỏ chọn",
+  "btnSelectAll": "Chọn tất cả",
+  "btnMemberAdd": "Thêm thành viên",
+  "labelRelation": "Mối quan hệ",
+  "dialogEditMemberTitle": "Sửa thành viên",
+  "dialogDeleteMemberConfirm": "Xác nhận xóa thành viên {name}?",
+  "@dialogDeleteMemberConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "titleSchedules": "LỊCH LỄ SẮP TỚI (7 NGÀY CẬN KỀ)",
+  "emptySchedules": "Chưa có lịch lễ nào.",
+  "btnScheduleAdd": "Thêm lịch cúng",
+  "dialogAddScheduleTitle": "Thêm lịch lễ mới",
+  "labelNote": "Ghi chú",
+  "formScheduleDateTime": "Ngày giờ làm lễ",
+  "titleAddDevotee": "Thêm tín chủ mới",
+  "titleEditDevotee": "Cập nhật thông tin",
+  "formHoTenChu": "Tên chủ hộ *",
+  "formNamSinhChu": "Năm sinh / Tuổi chủ hộ *",
+  "formDiaChi": "Địa chỉ (Xã, Huyện, Tỉnh...) *",
+  "formPhone": "Số điện thoại",
+  "formGhiChu": "Ghi chú chung",
+  "formStructureAddressSwitch": "Bật cấu trúc địa chỉ chi tiết (Dành cho In Sớ)",
+  "formQuocGia": "Quốc gia",
+  "formTinhThanh": "Tỉnh / Thành phố",
+  "formQuanHuyen": "Quận / Huyện",
+  "formPhuongXa": "Phường / Xã",
+  "formThonXom": "Thôn / Xóm / Phố",
+  "formSoNha": "Số nhà / Ngõ",
+  "formHuongGui": "Hướng gửi sớ (ví dụ: đầu vu, nghệ vu)",
+  "formBanKhoanSwitch": "Tín chủ đã bán khoán tâm linh",
+  "formBanKhoanNoi": "Nơi bán khoán",
+  "formBanKhoanPhapDanh": "Pháp danh bán khoán",
+  "formBanKhoanLoai": "Loại bán khoán",
+  "formBanKhoanQuanHe": "Quan hệ bán khoán",
+  "formTenTamLinhSwitch": "Bật tên tâm linh riêng cho sớ",
+  "formTenTamLinh": "Họ tên tâm linh",
+  "errorEnterName": "Vui lòng nhập họ tên",
+  "errorEnterAddress": "Vui lòng nhập địa chỉ",
+  "titleAddMember": "Thêm thành viên",
+  "titleEditMember": "Sửa thành viên",
+  "formMemberHoTen": "Họ và tên *",
+  "formMemberNamSinh": "Năm sinh / Tuổi *",
+  "formMemberGioiTinh": "Giới tính",
+  "genderNam": "Nam",
+  "genderNu": "Nữ",
+  "errorMemberNameEmpty": "Họ tên không được trống",
+  "errorMemberNamSinhEmpty": "Năm sinh không được trống",
+  "homeUpcomingCount": "{count} lễ",
+  "@homeUpcomingCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNoSo": "Không dùng sớ",
+  "homeNoVanKhan": "Không dùng bài khấn",
+  "homeUpcomingLabelGiaChu": "Tín chủ: {name}",
+  "@homeUpcomingLabelGiaChu": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeUpcomingLabelDiaChi": "Địa chỉ: {address}",
+  "@homeUpcomingLabelDiaChi": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "homeUpcomingLabelGhiChu": "📝 Ghi chú: {note}",
+  "@homeUpcomingLabelGhiChu": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "homeUpcomingLabelSo": "📜 Sớ: {name}",
+  "@homeUpcomingLabelSo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeUpcomingLabelVanKhan": "📿 Bài khấn: {name}",
+  "@homeUpcomingLabelVanKhan": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeUpcomingBtnPrintSo": "In Sớ",
+  "homeUpcomingBtnReadKhan": "Đọc Khấn",
+  "homeUpcomingErrorNotFound": "Không tìm thấy bài văn khấn này.",
+  "dialogEditScheduleTitle": "Cập nhật lịch lễ",
+  "permissionContactsTitle": "Quyền truy cập Danh bạ",
+  "permissionContactsRationale": "Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên tín chủ hoặc người thân khi lập sớ.",
+  "permissionContactsDeniedForever": "Quyền truy cập danh bạ bị từ chối vĩnh viễn. Vui lòng cấp quyền trong mục Cài đặt của máy để sử dụng tính năng này.",
+  "btnGoToSettings": "Đi tới Cài đặt",
+  "contactSuggestionHeader": "Gợi ý từ danh bạ máy",
+  "contactQuickPickTooltip": "Chọn từ danh bạ"
+}

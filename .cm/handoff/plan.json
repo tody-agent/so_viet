@@ -1,0 +1,15 @@
+{
+  "schema": "plan@1",
+  "goal": "Initialize git, configure identity, push to GitHub tody-agent/so_viet, and create release v1.1.1",
+  "decisions": [
+    "Use public repo name so_viet",
+    "Configure git user as tody-agent",
+    "Set local git email to 176348101+tody-agent@users.noreply.github.com"
+  ],
+  "first_tasks": [
+    "Create CHANGELOG.md",
+    "Git init and identity configuration",
+    "GitHub repo creation and release publishing"
+  ],
+  "openspec_path": "openspec/changes/create_github_repo/"
+}
