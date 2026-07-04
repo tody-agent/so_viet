@@ -4,12 +4,19 @@ import 'package:go_router/go_router.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/datasources/nghi_le_data.dart';
 
+import '../../l10n/app_localizations.dart';
+
 class NghiLeListScreen extends StatelessWidget {
   const NghiLeListScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(
+    final l10n = AppLocalizations.of(context)!;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(l10n.tabRites),
+      ),
+      body: ListView.builder(
       padding: const EdgeInsets.all(12),
       itemCount: NghiLeData.all.length,
       itemBuilder: (context, i) {
@@ -28,6 +35,7 @@ class NghiLeListScreen extends StatelessWidget {
           ),
         );
       },
+    ),
     );
   }
 }

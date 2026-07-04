@@ -3,8 +3,13 @@ import 'package:provider/provider.dart';
 
 import '../../core/services/tts_service.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/utils/lunar_calendar.dart';
 import '../../data/models/nghi_le.dart';
+import '../../data/datasources/so_templates_data.dart';
+import '../../data/datasources/van_khan_data.dart';
 import '../providers/settings_provider.dart';
+import '../providers/lich_am_provider.dart';
+import 'package:go_router/go_router.dart';
 
 class NghiLeDetailScreen extends StatelessWidget {
   final NghiLe nghiLe;
@@ -145,6 +150,79 @@ class NghiLeDetailScreen extends StatelessWidget {
                     ),
                   ],
                 ),
+              ),
+            ],
+            // --- SỚ ĐI KÈM ---
+            if (nghiLe.soTemplateId != null) ...[
+              const Divider(height: 32),
+              _sectionTitle('📜 Sớ cúng đi kèm', settings),
+              const SizedBox(height: 8),
+              Builder(
+                builder: (context) {
+                  final template = SoTemplatesData.all.firstWhere(
+                    (t) => t.id == nghiLe.soTemplateId,
+                    orElse: () => SoTemplatesData.all.first,
+                  );
+                  return Card(
+                    child: ListTile(
+                      leading: const CircleAvatar(
+                        backgroundColor: AppColors.secondary,
+                        foregroundColor: AppColors.primaryDark,
+                        child: Text('📜', style: TextStyle(fontSize: 18)),
+                      ),
+                      title: Text(template.tenSo, style: const TextStyle(fontWeight: FontWeight.w600)),
+                      subtitle: const Text('Soạn, in và gửi sớ điệp'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () {
+                        context.read<LichAmProvider>().prefillSo(template.id, DateTime.now());
+                        context.go('/main');
+                      },
+                    ),
+                  );
+                },
+              ),
+            ],
+
+            // --- VĂN KHẤN LIÊN QUAN ---
+            if (nghiLe.soTemplateId != null) ...[
+              const SizedBox(height: 16),
+              _sectionTitle('📿 Bài văn khấn dâng lễ', settings),
+              const SizedBox(height: 8),
+              Builder(
+                builder: (context) {
+                  final matchingNhuCau = LunarCalendarUtil.nhuCauViecList.firstWhere(
+                    (nc) => nc.soTemplateIds.contains(nghiLe.soTemplateId),
+                    orElse: () => LunarCalendarUtil.nhuCauViecList.first,
+                  );
+                  final relatedVanKhans = VanKhanData.all.where(
+                    (vk) => matchingNhuCau.vanKhanIds.contains(vk.id),
+                  ).toList();
+
+                  if (relatedVanKhans.isEmpty) {
+                    return const SizedBox();
+                  }
+
+                  return Column(
+                    children: relatedVanKhans.map((vk) {
+                      return Card(
+                        margin: const EdgeInsets.only(bottom: 8),
+                        child: ListTile(
+                          leading: const CircleAvatar(
+                            backgroundColor: AppColors.primary,
+                            foregroundColor: Colors.white,
+                            child: Icon(Icons.auto_stories_rounded, size: 20),
+                          ),
+                          title: Text(vk.tenBai, style: const TextStyle(fontWeight: FontWeight.w600)),
+                          subtitle: Text(vk.dipDung.join(' • '), maxLines: 1, overflow: TextOverflow.ellipsis),
+                          trailing: const Icon(Icons.chevron_right),
+                          onTap: () {
+                            context.push('/van-khan-detail', extra: vk);
+                          },
+                        ),
+                      );
+                    }).toList(),
+                  );
+                },
               ),
             ],
             const SizedBox(height: 24),

@@ -15,21 +15,62 @@ class HanTuFontLoader {
   static pw.Font? _cachedVietFont;
   static pw.Font? _cachedVietBold;
   static pw.Font? _cachedVietItalic;
+  static bool _hanTuReallyLoaded = false;
 
-  /// Load font Hán tự (Noto Serif CJK SC) — bundled in assets
+  /// Load font Hán tự (Noto Serif CJK) — multi-tier fallback chain:
+  /// 1. Local bundled font (NotoSerifCJKsc)
+  /// 2. Google Fonts Noto Serif SC (Simplified Chinese - online)
+  /// 3. Google Fonts Noto Serif TC (Traditional Chinese - online)
+  /// 4. Graceful degrade: dùng font Vietnamese (sẽ thiếu glyph Hán nhưng không crash)
   static Future<pw.Font> loadHanTuFont() async {
     if (_cachedHanTuFont != null) return _cachedHanTuFont!;
+
+    // Tier 1: NomNaTong font (chuẩn Hán Nôm Việt Nam)
+    try {
+      final fontData = await rootBundle.load(
+        'assets/fonts/NomNaTong-Regular.ttf',
+      );
+      _cachedHanTuFont = pw.Font.ttf(fontData);
+      _hanTuReallyLoaded = true;
+      return _cachedHanTuFont!;
+    } catch (_) {
+      // NomNaTong not available, try fallback
+    }
+
+    // Tier 1b: Legacy CJK font
     try {
       final fontData = await rootBundle.load(
         'assets/fonts/NotoSerifCJKsc-Regular.otf',
       );
       _cachedHanTuFont = pw.Font.ttf(fontData);
+      _hanTuReallyLoaded = true;
       return _cachedHanTuFont!;
     } catch (_) {
-      // Fallback: Google Fonts online
-      _cachedHanTuFont = await PdfGoogleFonts.notoSerifSCRegular();
-      return _cachedHanTuFont!;
+      // Legacy font failed too
     }
+
+    // Tier 2: Google Fonts SC (online)
+    try {
+      _cachedHanTuFont = await PdfGoogleFonts.notoSerifSCRegular();
+      _hanTuReallyLoaded = true;
+      return _cachedHanTuFont!;
+    } catch (_) {
+      // Tier 2 failed
+    }
+
+    // Tier 3: Google Fonts TC / Traditional Chinese (online)
+    try {
+      _cachedHanTuFont = await PdfGoogleFonts.notoSerifTCRegular();
+      _hanTuReallyLoaded = true;
+      return _cachedHanTuFont!;
+    } catch (_) {
+      // All online fonts failed
+    }
+
+    // Tier 4: Graceful degrade — dùng font Vietnamese
+    _hanTuReallyLoaded = false;
+    _cachedHanTuFont = await loadVietFont();
+    return _cachedHanTuFont!;
   }
 
   /// Load font tiếng Việt (Noto Serif Regular)
@@ -89,20 +130,21 @@ class HanTuFontLoader {
         vietBold: helveticaBold,
         vietItalic: helveticaOblique,
         hanTu: helvetica,
+        hanTuAvailable: false,
       );
     }
 
-    final results = await Future.wait([
-      loadVietFont(),
-      loadVietBold(),
-      loadVietItalic(),
-      loadHanTuFont(),
-    ]);
+    final vietFont = await loadVietFont();
+    final vietBold = await loadVietBold();
+    final vietItalic = await loadVietItalic();
+    final hanTuFont = await loadHanTuFont();
+    
     return SoFontSet(
-      viet: results[0],
-      vietBold: results[1],
-      vietItalic: results[2],
-      hanTu: results[3],
+      viet: vietFont,
+      vietBold: vietBold,
+      vietItalic: vietItalic,
+      hanTu: hanTuFont,
+      hanTuAvailable: _hanTuReallyLoaded,
     );
   }
 
@@ -112,7 +154,12 @@ class HanTuFontLoader {
     _cachedVietFont = null;
     _cachedVietBold = null;
     _cachedVietItalic = null;
+    _hanTuReallyLoaded = false;
   }
+
+  /// Kiểm tra font Hán tự đã load thành công chưa.
+  /// Trả về true nếu font Hán tự thực sự được load (không phải fallback Vietnamese).
+  static bool get isHanTuFontAvailable => _hanTuReallyLoaded;
 }
 
 /// Bộ font dùng cho rendering sớ PDF
@@ -121,11 +168,13 @@ class SoFontSet {
   final pw.Font vietBold;
   final pw.Font vietItalic;
   final pw.Font hanTu;
+  final bool hanTuAvailable;
 
   const SoFontSet({
     required this.viet,
     required this.vietBold,
     required this.vietItalic,
     required this.hanTu,
+    this.hanTuAvailable = false,
   });
 }

@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// Tên ứng dụng chính
   ///
   /// In vi, this message translates to:
-  /// **'Sớ Việt Cổ Truyền'**
+  /// **'Văn Khấn Vũ Minh'**
   String get appName;
 
   /// No description provided for @navHome.
@@ -137,7 +137,7 @@ abstract class AppLocalizations {
   /// No description provided for @navCustomers.
   ///
   /// In vi, this message translates to:
-  /// **'Danh Bạ Tín Chủ'**
+  /// **'Danh Bạ Gia Chủ'**
   String get navCustomers;
 
   /// No description provided for @titleSettings.
@@ -209,7 +209,7 @@ abstract class AppLocalizations {
   /// No description provided for @descUsageModeThayCung.
   ///
   /// In vi, this message translates to:
-  /// **'Giao diện đầy đủ, quản lý bách gia tín chủ và in sớ nhanh chóng.'**
+  /// **'Giao diện đầy đủ, quản lý bách gia gia chủ và in sớ nhanh chóng.'**
   String get descUsageModeThayCung;
 
   /// No description provided for @labelDisplayMode.
@@ -467,13 +467,13 @@ abstract class AppLocalizations {
   /// No description provided for @onboard3Desc.
   ///
   /// In vi, this message translates to:
-  /// **'Chỉ cần ghi thông tin tín chủ, ứng dụng tự viết sớ điệp theo cổ luật và xuất PDF để ấn tống.'**
+  /// **'Chỉ cần ghi thông tin gia chủ, ứng dụng tự viết sớ điệp theo cổ luật và xuất PDF để ấn tống.'**
   String get onboard3Desc;
 
   /// No description provided for @onboard3Voice.
   ///
   /// In vi, this message translates to:
-  /// **'Để lập sớ khấn, bách gia chỉ cần nhập danh tính, bản mệnh tín chủ và gia cảnh. Hệ thống sẽ tự thiết lập sớ điệp theo khuôn mẫu truyền thống cổ xưa.'**
+  /// **'Để lập sớ khấn, bách gia chỉ cần nhập danh tính, bản mệnh gia chủ và gia cảnh. Hệ thống sẽ tự thiết lập sớ điệp theo khuôn mẫu truyền thống cổ xưa.'**
   String get onboard3Voice;
 
   /// No description provided for @onboard4Title.
@@ -875,19 +875,19 @@ abstract class AppLocalizations {
   /// No description provided for @custThayCung.
   ///
   /// In vi, this message translates to:
-  /// **'Tín chủ'**
+  /// **'Gia chủ'**
   String get custThayCung;
 
   /// No description provided for @petitionCustLabel.
   ///
   /// In vi, this message translates to:
-  /// **'Tín chủ'**
+  /// **'Gia chủ'**
   String get petitionCustLabel;
 
   /// No description provided for @petitionCustEmpty.
   ///
   /// In vi, this message translates to:
-  /// **'Chưa có tín chủ trong danh bạ. Bạn vẫn có thể nhập tay thông tin tín chủ để tạo sớ.'**
+  /// **'Chưa có gia chủ trong danh bạ. Bạn vẫn có thể nhập tay thông tin gia chủ để tạo sớ.'**
   String get petitionCustEmpty;
 
   /// No description provided for @petitionFamilySelect.
@@ -911,7 +911,7 @@ abstract class AppLocalizations {
   /// No description provided for @petitionFormHoTen.
   ///
   /// In vi, this message translates to:
-  /// **'Họ và tên tín chủ *'**
+  /// **'Họ và tên gia chủ *'**
   String get petitionFormHoTen;
 
   /// No description provided for @petitionFormNamSinh.
@@ -1001,7 +1001,7 @@ abstract class AppLocalizations {
   /// No description provided for @petitionFormHoTenError.
   ///
   /// In vi, this message translates to:
-  /// **'Kính xin nhập họ tên tín chủ'**
+  /// **'Kính xin nhập họ tên gia chủ'**
   String get petitionFormHoTenError;
 
   /// No description provided for @petitionFormNamSinhError.
@@ -1025,7 +1025,7 @@ abstract class AppLocalizations {
   /// No description provided for @petitionTitleChonTinChu.
   ///
   /// In vi, this message translates to:
-  /// **'0. Chọn tín chủ'**
+  /// **'0. Chọn gia chủ'**
   String get petitionTitleChonTinChu;
 
   /// No description provided for @petitionTitleChonLoaiSo.
@@ -1055,7 +1055,7 @@ abstract class AppLocalizations {
   /// No description provided for @petitionActionPreviewThayCung.
   ///
   /// In vi, this message translates to:
-  /// **'XEM TRƯỚC SỚ CHO TÍN CHỦ'**
+  /// **'XEM TRƯỚC SỚ CHO GIA CHỦ'**
   String get petitionActionPreviewThayCung;
 
   /// No description provided for @petitionNoMembers.
@@ -1079,7 +1079,7 @@ abstract class AppLocalizations {
   /// No description provided for @petitionHintSelectPrompt.
   ///
   /// In vi, this message translates to:
-  /// **'Mẹo: chọn sẵn tín chủ để tự điền họ tên, tuổi và địa chỉ, giúp viết nhiều sớ nhanh hơn.'**
+  /// **'Mẹo: chọn sẵn gia chủ để tự điền họ tên, tuổi và địa chỉ, giúp viết nhiều sớ nhanh hơn.'**
   String get petitionHintSelectPrompt;
 
   /// No description provided for @monthShort.
@@ -1337,19 +1337,19 @@ abstract class AppLocalizations {
   /// No description provided for @totalDevotees.
   ///
   /// In vi, this message translates to:
-  /// **'Tổng: {count} tín chủ'**
+  /// **'Tổng: {count} gia chủ'**
   String totalDevotees(String count);
 
   /// No description provided for @emptyDevotees.
   ///
   /// In vi, this message translates to:
-  /// **'Chưa có thông tin tín chủ'**
+  /// **'Chưa có thông tin gia chủ'**
   String get emptyDevotees;
 
   /// No description provided for @emptyDevoteesSubtitle.
   ///
   /// In vi, this message translates to:
-  /// **'Thêm thông tin tín chủ để quản lý và tạo sớ dễ dàng hơn.'**
+  /// **'Thêm thông tin gia chủ để quản lý và tạo sớ dễ dàng hơn.'**
   String get emptyDevoteesSubtitle;
 
   /// No description provided for @btnAddNew.
@@ -1385,7 +1385,7 @@ abstract class AppLocalizations {
   /// No description provided for @btnCreatePetitionForCustomer.
   ///
   /// In vi, this message translates to:
-  /// **'📜 TẠO SỚ CHO TÍN CHỦ NÀY'**
+  /// **'📜 TẠO SỚ CHO GIA CHỦ NÀY'**
   String get btnCreatePetitionForCustomer;
 
   /// No description provided for @titleMembersCount.
@@ -1469,7 +1469,7 @@ abstract class AppLocalizations {
   /// No description provided for @titleAddDevotee.
   ///
   /// In vi, this message translates to:
-  /// **'Thêm tín chủ mới'**
+  /// **'Thêm gia chủ mới'**
   String get titleAddDevotee;
 
   /// No description provided for @titleEditDevotee.
@@ -1559,7 +1559,7 @@ abstract class AppLocalizations {
   /// No description provided for @formBanKhoanSwitch.
   ///
   /// In vi, this message translates to:
-  /// **'Tín chủ đã bán khoán tâm linh'**
+  /// **'Gia chủ đã bán khoán tâm linh'**
   String get formBanKhoanSwitch;
 
   /// No description provided for @formBanKhoanNoi.
@@ -1685,7 +1685,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeUpcomingLabelGiaChu.
   ///
   /// In vi, this message translates to:
-  /// **'Tín chủ: {name}'**
+  /// **'Gia chủ: {name}'**
   String homeUpcomingLabelGiaChu(String name);
 
   /// No description provided for @homeUpcomingLabelDiaChi.
@@ -1745,7 +1745,7 @@ abstract class AppLocalizations {
   /// No description provided for @permissionContactsRationale.
   ///
   /// In vi, this message translates to:
-  /// **'Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên tín chủ hoặc người thân khi lập sớ.'**
+  /// **'Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên gia chủ hoặc người thân khi lập sớ.'**
   String get permissionContactsRationale;
 
   /// No description provided for @permissionContactsDeniedForever.

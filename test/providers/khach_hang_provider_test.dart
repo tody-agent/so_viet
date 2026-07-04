@@ -82,7 +82,7 @@ void main() {
 
       final result = await provider.add(kh);
 
-      expect(result.id, 42);
+      expect(result!.id, 42);
       expect(result.hoTenChu, 'Phạm Văn Cường');
     });
 

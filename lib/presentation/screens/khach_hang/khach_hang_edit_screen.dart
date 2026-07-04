@@ -9,6 +9,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../providers/khach_hang_provider.dart';
 import '../../providers/settings_provider.dart';
 import '../../widgets/birth_date_picker_widget.dart';
+import '../../widgets/confirm_dialog.dart';
 
 class KhachHangEditScreen extends StatefulWidget {
   final KhachHang? khachHang;
@@ -19,16 +20,11 @@ class KhachHangEditScreen extends StatefulWidget {
 
 class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
   final _formKey = GlobalKey<FormState>();
-  late TextEditingController _diaChiCtrl, _namSinhCtrl, _tuoiCtrl, _ghiChuCtrl;
-  
-  TextEditingController? _autocompleteHoTenCtrl;
-  TextEditingController? _autocompleteSoDtCtrl;
-
-  TextEditingController get _hoTenCtrl => _autocompleteHoTenCtrl ?? _dummyHoTenCtrl;
-  TextEditingController get _soDtCtrl => _autocompleteSoDtCtrl ?? _dummySoDtCtrl;
-
-  late final TextEditingController _dummyHoTenCtrl;
-  late final TextEditingController _dummySoDtCtrl;
+  late final TextEditingController _diaChiCtrl, _namSinhCtrl, _tuoiCtrl, _ghiChuCtrl;
+  late final TextEditingController _hoTenCtrl;
+  late final TextEditingController _soDtCtrl;
+  late final FocusNode _hoTenFocusNode;
+  late final FocusNode _soDtFocusNode;
   bool get _isEdit => widget.khachHang != null;
 
   String? _ngaySinhDuong;
@@ -58,9 +54,11 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
   @override
   void initState() {
     super.initState();
+    _hoTenFocusNode = FocusNode();
+    _soDtFocusNode = FocusNode();
     final kh = widget.khachHang;
-    _dummyHoTenCtrl = TextEditingController(text: kh?.hoTenChu ?? '');
-    _dummySoDtCtrl = TextEditingController(text: kh?.soDienThoai ?? '');
+    _hoTenCtrl = TextEditingController(text: kh?.hoTenChu ?? '');
+    _soDtCtrl = TextEditingController(text: kh?.soDienThoai ?? '');
     _diaChiCtrl = TextEditingController(text: kh?.diaChi ?? '');
     _namSinhCtrl = TextEditingController(text: kh?.namSinhChu ?? '');
     _tuoiCtrl = TextEditingController(text: kh?.tuoi ?? '');
@@ -92,8 +90,10 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
 
   @override
   void dispose() {
-    _dummyHoTenCtrl.dispose();
-    _dummySoDtCtrl.dispose();
+    _hoTenFocusNode.dispose();
+    _soDtFocusNode.dispose();
+    _hoTenCtrl.dispose();
+    _soDtCtrl.dispose();
     _diaChiCtrl.dispose();
     _namSinhCtrl.dispose();
     _tuoiCtrl.dispose();
@@ -143,7 +143,8 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
             const SizedBox(height: 10),
             _label(l10n.formHoTenChu, settings),
             Autocomplete<fc.Contact>(
-              initialValue: TextEditingValue(text: widget.khachHang?.hoTenChu ?? ''),
+              textEditingController: _hoTenCtrl,
+              focusNode: _hoTenFocusNode,
               optionsBuilder: (TextEditingValue textEditingValue) async {
                 return await ContactService.searchContacts(textEditingValue.text);
               },
@@ -157,7 +158,6 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
                 });
               },
               fieldViewBuilder: (context, controller, focusNode, onFieldSubmitted) {
-                _autocompleteHoTenCtrl = controller;
                 return TextFormField(
                   controller: controller,
                   focusNode: focusNode,
@@ -183,7 +183,8 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
             const SizedBox(height: 18),
             _label(l10n.formPhone, settings),
             Autocomplete<fc.Contact>(
-              initialValue: TextEditingValue(text: widget.khachHang?.soDienThoai ?? ''),
+              textEditingController: _soDtCtrl,
+              focusNode: _soDtFocusNode,
               optionsBuilder: (TextEditingValue textEditingValue) async {
                 return await ContactService.searchContacts(textEditingValue.text);
               },
@@ -198,7 +199,6 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
                 });
               },
               fieldViewBuilder: (context, controller, focusNode, onFieldSubmitted) {
-                _autocompleteSoDtCtrl = controller;
                 return TextFormField(
                   controller: controller,
                   focusNode: focusNode,
@@ -509,7 +509,7 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
                 label: Text(
                     _isEdit
                         ? (isVi ? '💾 LƯU THAY ĐỔI' : '💾 SAVE CHANGES')
-                        : (isVi ? '✅ LƯU TÍN CHỦ' : '✅ SAVE DEVOTEE'),
+                        : (isVi ? '✅ LƯU GIA CHỦ' : '✅ SAVE DEVOTEE'),
                     style: TextStyle(fontSize: 18 * settings.effectiveTextScale, fontWeight: FontWeight.bold)),
               ),
             ),
@@ -520,7 +520,7 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
                 child: OutlinedButton.icon(
                   onPressed: _confirmDelete,
                   icon: const Icon(Icons.delete, color: AppColors.error),
-                  label: Text(isVi ? 'XÓA TÍN CHỦ' : 'DELETE DEVOTEE',
+                  label: Text(isVi ? 'XÓA GIA CHỦ' : 'DELETE DEVOTEE',
                       style: const TextStyle(color: AppColors.error, fontWeight: FontWeight.bold)),
                   style: OutlinedButton.styleFrom(side: const BorderSide(color: AppColors.error, width: 2)),
                 ),
@@ -584,38 +584,37 @@ class _KhachHangEditScreenState extends State<KhachHangEditScreen> {
       ghiChuBanKhoan: _ghiChuBanKhoanCtrl.text.trim().isEmpty ? null : _ghiChuBanKhoanCtrl.text.trim(),
     );
     
-    if (_isEdit) { await provider.update(kh); } else { await provider.add(kh); }
+    KhachHang resultKh = kh;
+    if (_isEdit) {
+      await provider.update(kh);
+    } else {
+      final added = await provider.add(kh);
+      if (added != null) {
+        resultKh = added;
+      }
+    }
     if (!mounted) return;
     final isVi = Localizations.localeOf(context).languageCode == 'vi';
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(content: Text(_isEdit
           ? (isVi ? '✅ Đã lưu thay đổi' : '✅ Changes saved')
-          : (isVi ? '✅ Đã thêm tín chủ' : '✅ Devotee added'))),
+          : (isVi ? '✅ Đã thêm gia chủ' : '✅ Devotee added'))),
     );
-    Navigator.pop(context);
+    Navigator.pop(context, resultKh);
   }
 
   Future<void> _confirmDelete() async {
     final l10n = AppLocalizations.of(context)!;
     final isVi = l10n.localeName == 'vi';
-    final confirm = await showDialog<bool>(
-      context: context,
-      builder: (dctx) => AlertDialog(
-        title: Text(isVi ? 'Xóa tín chủ?' : 'Delete Devotee?'),
-        content: Text(
-            isVi
-                ? 'Bạn có chắc muốn xóa "${widget.khachHang!.hoTenChu}"?'
-                : 'Are you sure you want to delete "${widget.khachHang!.hoTenChu}"?',
-            style: const TextStyle(fontSize: 16)),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(dctx, false), child: Text(l10n.btnCancel)),
-          ElevatedButton(
-            onPressed: () => Navigator.pop(dctx, true),
-            style: ElevatedButton.styleFrom(backgroundColor: AppColors.error),
-            child: Text(isVi ? 'XÓA' : 'DELETE'),
-          ),
-        ],
-      ),
+    final confirm = await ConfirmDialog.show(
+      context,
+      title: isVi ? 'Xóa gia chủ?' : 'Delete Devotee?',
+      content: isVi
+          ? 'Bạn có chắc muốn xóa "${widget.khachHang!.hoTenChu}"? Hành động này sẽ xóa toàn bộ thành viên gia đình và lịch cúng liên quan.'
+          : 'Are you sure you want to delete "${widget.khachHang!.hoTenChu}"? This will delete all members and schedules.',
+      confirmLabel: isVi ? 'XÓA' : 'DELETE',
+      cancelLabel: l10n.btnCancel,
+      isDestructive: true,
     );
     if (confirm == true && widget.khachHang?.id != null) {
       await context.read<KhachHangProvider>().delete(widget.khachHang!.id!);

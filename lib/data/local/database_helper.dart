@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sqflite/sqflite.dart';
@@ -7,6 +8,7 @@ import '../models/khach_hang.dart';
 import '../models/lich_cung.dart';
 
 class DatabaseHelper {
+  static bool isTesting = false;
   DatabaseHelper._privateConstructor();
   static final DatabaseHelper instance = DatabaseHelper._privateConstructor();
   static Database? _database;
@@ -17,113 +19,156 @@ class DatabaseHelper {
   }
 
   Future<Database> _initDatabase() async {
-    final docsDir = await getApplicationDocumentsDirectory();
-    final dbPath = join(docsDir.path, 'so_viet_v3.db');
-    return await openDatabase(dbPath, version: 5, onCreate: _onCreate, onUpgrade: _onUpgrade);
+    if (isTesting) {
+      return await openDatabase(inMemoryDatabasePath, version: 5, onCreate: _onCreate, onUpgrade: _onUpgrade);
+    }
+    try {
+      final docsDir = await getApplicationDocumentsDirectory();
+      final dbPath = join(docsDir.path, 'so_viet_v3.db');
+      return await openDatabase(dbPath, version: 5, onCreate: _onCreate, onUpgrade: _onUpgrade);
+    } catch (e, stack) {
+      debugPrint('═══ DATABASE INIT ERROR ═══');
+      debugPrint('Error: $e');
+      debugPrint('Stack: $stack');
+      // Re-throw — this is a critical error, but it will be caught by
+      // runZonedGuarded in main.dart instead of crashing silently.
+      rethrow;
+    }
   }
 
   Future _onCreate(Database db, int version) async {
-    await db.execute('''CREATE TABLE gia_tien (
-      id INTEGER PRIMARY KEY AUTOINCREMENT, ho_ten TEXT NOT NULL, ten_huy TEXT,
-      quan_he TEXT NOT NULL, ngay_sinh TEXT, ngay_mat TEXT,
-      ngay_gio_am INTEGER, thang_gio_am INTEGER, noi_an_tang TEXT, ghi_chu TEXT)''');
-    await db.execute('''CREATE TABLE so_lich_su (
-      id INTEGER PRIMARY KEY AUTOINCREMENT, template_id TEXT NOT NULL,
-      ten_so TEXT NOT NULL, khach_hang_id INTEGER, thong_tin_gia_chu TEXT NOT NULL,
-      noi_dung_render TEXT NOT NULL, ngay_tao TEXT NOT NULL)''');
-    await db.execute('''CREATE TABLE van_khan_yeu_thich (
-      id INTEGER PRIMARY KEY AUTOINCREMENT, van_khan_id TEXT NOT NULL UNIQUE, ngay_them TEXT NOT NULL)''');
-    await db.execute('''CREATE TABLE khach_hang (
-      id INTEGER PRIMARY KEY AUTOINCREMENT, ho_ten_chu TEXT NOT NULL, dia_chi TEXT NOT NULL,
-      so_dien_thoai TEXT, nam_sinh_chu TEXT, tuoi TEXT, ghi_chu TEXT,
-      ngay_tao TEXT NOT NULL, ngay_lam_le_gan_nhat TEXT,
-      ngay_sinh_duong TEXT, ngay_sinh_am TEXT, gio_sinh_am TEXT,
-      quoc_gia TEXT DEFAULT 'Việt Nam quốc', tinh_thanh TEXT, quan_huyen TEXT, phuong_xa TEXT, thon_xom TEXT, so_nha TEXT,
-      huong_gui TEXT DEFAULT 'đầu vu', dung_dia_chi_cau_truc INTEGER DEFAULT 0,
-      ho_ten_tam_linh TEXT, dung_ten_tam_linh INTEGER DEFAULT 0,
-      is_ban_khoan INTEGER DEFAULT 0, noi_ban_khoan TEXT, phap_danh_ban_khoan TEXT,
-      loai_ban_khoan TEXT, quan_he_ban_khoan TEXT, ghi_chu_ban_khoan TEXT)''');
-    await db.execute('''CREATE TABLE thanh_vien (
-      id INTEGER PRIMARY KEY AUTOINCREMENT, khach_hang_id INTEGER NOT NULL,
-      ho_ten TEXT NOT NULL, quan_he TEXT NOT NULL, nam_sinh TEXT, tuoi TEXT,
-      con_song INTEGER DEFAULT 1, ngay_gio_am INTEGER, thang_gio_am INTEGER, ghi_chu TEXT,
-      ngay_sinh_duong TEXT, ngay_sinh_am TEXT, gio_sinh_am TEXT,
-      ho_ten_tam_linh TEXT, dung_ten_tam_linh INTEGER DEFAULT 0,
-      is_ban_khoan INTEGER DEFAULT 0, noi_ban_khoan TEXT, phap_danh_ban_khoan TEXT,
-      loai_ban_khoan TEXT, quan_he_ban_khoan TEXT, ghi_chu_ban_khoan TEXT)''');
-    await db.execute('CREATE INDEX idx_thanh_vien_khach ON thanh_vien(khach_hang_id)');
-    await db.execute('CREATE INDEX idx_khach_hang_ten ON khach_hang(ho_ten_chu)');
-    await db.execute('''CREATE TABLE lich_cung (
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-      khach_hang_id INTEGER NOT NULL,
-      ngay_cung TEXT NOT NULL,
-      so_template_id TEXT,
-      van_khan_id TEXT,
-      ghi_chu TEXT)''');
-    await db.execute('CREATE INDEX idx_lich_cung_khach ON lich_cung(khach_hang_id)');
-    await db.execute('CREATE INDEX idx_lich_cung_ngay ON lich_cung(ngay_cung)');
-  }
-
-  Future _onUpgrade(Database db, int oldVersion, int newVersion) async {
-    if (oldVersion < 2) {
-      await db.execute('''CREATE TABLE IF NOT EXISTS khach_hang (
+    try {
+      await db.execute('''CREATE TABLE gia_tien (
+        id INTEGER PRIMARY KEY AUTOINCREMENT, ho_ten TEXT NOT NULL, ten_huy TEXT,
+        quan_he TEXT NOT NULL, ngay_sinh TEXT, ngay_mat TEXT,
+        ngay_gio_am INTEGER, thang_gio_am INTEGER, noi_an_tang TEXT, ghi_chu TEXT)''');
+      await db.execute('''CREATE TABLE so_lich_su (
+        id INTEGER PRIMARY KEY AUTOINCREMENT, template_id TEXT NOT NULL,
+        ten_so TEXT NOT NULL, khach_hang_id INTEGER, thong_tin_gia_chu TEXT NOT NULL,
+        noi_dung_render TEXT NOT NULL, ngay_tao TEXT NOT NULL)''');
+      await db.execute('''CREATE TABLE van_khan_yeu_thich (
+        id INTEGER PRIMARY KEY AUTOINCREMENT, van_khan_id TEXT NOT NULL UNIQUE, ngay_them TEXT NOT NULL)''');
+      await db.execute('''CREATE TABLE khach_hang (
         id INTEGER PRIMARY KEY AUTOINCREMENT, ho_ten_chu TEXT NOT NULL, dia_chi TEXT NOT NULL,
         so_dien_thoai TEXT, nam_sinh_chu TEXT, tuoi TEXT, ghi_chu TEXT,
-        ngay_tao TEXT NOT NULL, ngay_lam_le_gan_nhat TEXT)''');
-      await db.execute('''CREATE TABLE IF NOT EXISTS thanh_vien (
+        ngay_tao TEXT NOT NULL, ngay_lam_le_gan_nhat TEXT,
+        ngay_sinh_duong TEXT, ngay_sinh_am TEXT, gio_sinh_am TEXT,
+        quoc_gia TEXT DEFAULT 'Việt Nam quốc', tinh_thanh TEXT, quan_huyen TEXT, phuong_xa TEXT, thon_xom TEXT, so_nha TEXT,
+        huong_gui TEXT DEFAULT 'đầu vu', dung_dia_chi_cau_truc INTEGER DEFAULT 0,
+        ho_ten_tam_linh TEXT, dung_ten_tam_linh INTEGER DEFAULT 0,
+        is_ban_khoan INTEGER DEFAULT 0, noi_ban_khoan TEXT, phap_danh_ban_khoan TEXT,
+        loai_ban_khoan TEXT, quan_he_ban_khoan TEXT, ghi_chu_ban_khoan TEXT)''');
+      await db.execute('''CREATE TABLE thanh_vien (
         id INTEGER PRIMARY KEY AUTOINCREMENT, khach_hang_id INTEGER NOT NULL,
         ho_ten TEXT NOT NULL, quan_he TEXT NOT NULL, nam_sinh TEXT, tuoi TEXT,
-        con_song INTEGER DEFAULT 1, ngay_gio_am INTEGER, thang_gio_am INTEGER, ghi_chu TEXT)''');
-    }
-    if (oldVersion < 3) {
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN ngay_sinh_duong TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN ngay_sinh_am TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN gio_sinh_am TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN ngay_sinh_duong TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN ngay_sinh_am TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN gio_sinh_am TEXT');
-    }
-    if (oldVersion < 4) {
-      await db.execute('''CREATE TABLE IF NOT EXISTS lich_cung (
+        con_song INTEGER DEFAULT 1, ngay_gio_am INTEGER, thang_gio_am INTEGER, ghi_chu TEXT,
+        ngay_sinh_duong TEXT, ngay_sinh_am TEXT, gio_sinh_am TEXT,
+        ho_ten_tam_linh TEXT, dung_ten_tam_linh INTEGER DEFAULT 0,
+        is_ban_khoan INTEGER DEFAULT 0, noi_ban_khoan TEXT, phap_danh_ban_khoan TEXT,
+        loai_ban_khoan TEXT, quan_he_ban_khoan TEXT, ghi_chu_ban_khoan TEXT)''');
+      await db.execute('CREATE INDEX idx_thanh_vien_khach ON thanh_vien(khach_hang_id)');
+      await db.execute('CREATE INDEX idx_khach_hang_ten ON khach_hang(ho_ten_chu)');
+      await db.execute('''CREATE TABLE lich_cung (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         khach_hang_id INTEGER NOT NULL,
         ngay_cung TEXT NOT NULL,
         so_template_id TEXT,
         van_khan_id TEXT,
         ghi_chu TEXT)''');
-      await db.execute('CREATE INDEX IF NOT EXISTS idx_lich_cung_khach ON lich_cung(khach_hang_id)');
-      await db.execute('CREATE INDEX IF NOT EXISTS idx_lich_cung_ngay ON lich_cung(ngay_cung)');
+      await db.execute('CREATE INDEX idx_lich_cung_khach ON lich_cung(khach_hang_id)');
+      await db.execute('CREATE INDEX idx_lich_cung_ngay ON lich_cung(ngay_cung)');
+    } catch (e, stack) {
+      debugPrint('═══ DATABASE CREATE ERROR ═══');
+      debugPrint('Error: $e');
+      debugPrint('Stack: $stack');
+      rethrow;
+    }
+  }
+
+  Future _onUpgrade(Database db, int oldVersion, int newVersion) async {
+    // Each migration step is wrapped individually so that one failing step
+    // does not block subsequent migrations.
+    if (oldVersion < 2) {
+      try {
+        await db.execute('''CREATE TABLE IF NOT EXISTS khach_hang (
+          id INTEGER PRIMARY KEY AUTOINCREMENT, ho_ten_chu TEXT NOT NULL, dia_chi TEXT NOT NULL,
+          so_dien_thoai TEXT, nam_sinh_chu TEXT, tuoi TEXT, ghi_chu TEXT,
+          ngay_tao TEXT NOT NULL, ngay_lam_le_gan_nhat TEXT)''');
+        await db.execute('''CREATE TABLE IF NOT EXISTS thanh_vien (
+          id INTEGER PRIMARY KEY AUTOINCREMENT, khach_hang_id INTEGER NOT NULL,
+          ho_ten TEXT NOT NULL, quan_he TEXT NOT NULL, nam_sinh TEXT, tuoi TEXT,
+          con_song INTEGER DEFAULT 1, ngay_gio_am INTEGER, thang_gio_am INTEGER, ghi_chu TEXT)''');
+      } catch (e) {
+        debugPrint('Migration v2 error (non-fatal): $e');
+      }
+    }
+    if (oldVersion < 3) {
+      await _safeAlterTable(db, 'khach_hang', 'ngay_sinh_duong TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'ngay_sinh_am TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'gio_sinh_am TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'ngay_sinh_duong TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'ngay_sinh_am TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'gio_sinh_am TEXT');
+    }
+    if (oldVersion < 4) {
+      try {
+        await db.execute('''CREATE TABLE IF NOT EXISTS lich_cung (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          khach_hang_id INTEGER NOT NULL,
+          ngay_cung TEXT NOT NULL,
+          so_template_id TEXT,
+          van_khan_id TEXT,
+          ghi_chu TEXT)''');
+        await db.execute('CREATE INDEX IF NOT EXISTS idx_lich_cung_khach ON lich_cung(khach_hang_id)');
+        await db.execute('CREATE INDEX IF NOT EXISTS idx_lich_cung_ngay ON lich_cung(ngay_cung)');
+      } catch (e) {
+        debugPrint('Migration v4 error (non-fatal): $e');
+      }
     }
     if (oldVersion < 5) {
       // Add structured address columns to khach_hang
-      await db.execute("ALTER TABLE khach_hang ADD COLUMN quoc_gia TEXT DEFAULT 'Việt Nam quốc'");
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN tinh_thanh TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN quan_huyen TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN phuong_xa TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN thon_xom TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN so_nha TEXT');
-      await db.execute("ALTER TABLE khach_hang ADD COLUMN huong_gui TEXT DEFAULT 'đầu vu'");
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN dung_dia_chi_cau_truc INTEGER DEFAULT 0');
+      await _safeAlterTable(db, 'khach_hang', "quoc_gia TEXT DEFAULT 'Việt Nam quốc'");
+      await _safeAlterTable(db, 'khach_hang', 'tinh_thanh TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'quan_huyen TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'phuong_xa TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'thon_xom TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'so_nha TEXT');
+      await _safeAlterTable(db, 'khach_hang', "huong_gui TEXT DEFAULT 'đầu vu'");
+      await _safeAlterTable(db, 'khach_hang', 'dung_dia_chi_cau_truc INTEGER DEFAULT 0');
       
       // Add spiritual & ban khoan columns to khach_hang
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN ho_ten_tam_linh TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN dung_ten_tam_linh INTEGER DEFAULT 0');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN is_ban_khoan INTEGER DEFAULT 0');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN noi_ban_khoan TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN phap_danh_ban_khoan TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN loai_ban_khoan TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN quan_he_ban_khoan TEXT');
-      await db.execute('ALTER TABLE khach_hang ADD COLUMN ghi_chu_ban_khoan TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'ho_ten_tam_linh TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'dung_ten_tam_linh INTEGER DEFAULT 0');
+      await _safeAlterTable(db, 'khach_hang', 'is_ban_khoan INTEGER DEFAULT 0');
+      await _safeAlterTable(db, 'khach_hang', 'noi_ban_khoan TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'phap_danh_ban_khoan TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'loai_ban_khoan TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'quan_he_ban_khoan TEXT');
+      await _safeAlterTable(db, 'khach_hang', 'ghi_chu_ban_khoan TEXT');
 
       // Add spiritual & ban khoan columns to thanh_vien
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN ho_ten_tam_linh TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN dung_ten_tam_linh INTEGER DEFAULT 0');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN is_ban_khoan INTEGER DEFAULT 0');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN noi_ban_khoan TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN phap_danh_ban_khoan TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN loai_ban_khoan TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN quan_he_ban_khoan TEXT');
-      await db.execute('ALTER TABLE thanh_vien ADD COLUMN ghi_chu_ban_khoan TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'ho_ten_tam_linh TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'dung_ten_tam_linh INTEGER DEFAULT 0');
+      await _safeAlterTable(db, 'thanh_vien', 'is_ban_khoan INTEGER DEFAULT 0');
+      await _safeAlterTable(db, 'thanh_vien', 'noi_ban_khoan TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'phap_danh_ban_khoan TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'loai_ban_khoan TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'quan_he_ban_khoan TEXT');
+      await _safeAlterTable(db, 'thanh_vien', 'ghi_chu_ban_khoan TEXT');
+    }
+  }
+
+  /// Safely add a column — silently ignores "duplicate column" errors
+  /// that happen when migration runs on a DB that already has the column.
+  Future<void> _safeAlterTable(Database db, String table, String columnDef) async {
+    try {
+      await db.execute('ALTER TABLE $table ADD COLUMN $columnDef');
+    } catch (e) {
+      // "duplicate column name" is expected when re-running migration
+      final msg = e.toString().toLowerCase();
+      if (!msg.contains('duplicate column')) {
+        debugPrint('ALTER TABLE $table ADD $columnDef failed: $e');
+      }
     }
   }
 

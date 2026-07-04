@@ -360,7 +360,81 @@ class LunarCalendarUtil {
 
     return reasons.join(' - ');
   }
+
+  /// Lấy danh sách tên tất cả ngày lễ trong ngày (Lễ tiết lớn + Ngày vía)
+  static List<String> getHolidaysForDate(DateTime solarDate) {
+    final solar = Solar.fromYmd(solarDate.year, solarDate.month, solarDate.day);
+    final lunar = solar.getLunar();
+    final lunarDay = lunar.getDay();
+    final lunarMonth = lunar.getMonth().abs();
+
+    final List<String> holidays = [];
+
+    // 1. Kiểm tra Lễ tiết lớn
+    final leTiet = getLeTietName(lunarDay, lunarMonth);
+    if (leTiet != null) {
+      holidays.add(leTiet);
+    }
+
+    // 2. Kiểm tra Ngày vía
+    final vias = getNgayViaInMonth(lunarMonth);
+    for (final via in vias) {
+      if (via.ngayAm == lunarDay) {
+        if (!holidays.contains(via.tenLe)) {
+          holidays.add(via.tenLe);
+        }
+      }
+    }
+
+    return holidays;
+  }
+
+  /// Lấy danh sách các ngày lễ hội sắp tới
+  static List<HolidayInfo> getUpcomingHolidays(DateTime startDate, {int count = 10}) {
+    final List<HolidayInfo> upcoming = [];
+    DateTime currentDate = DateTime(startDate.year, startDate.month, startDate.day);
+    int daysChecked = 0;
+
+    // Quét tối đa 90 ngày để tránh vòng lặp vô hạn
+    while (upcoming.length < count && daysChecked < 90) {
+      final holidays = getHolidaysForDate(currentDate);
+      if (holidays.isNotEmpty) {
+        final solar = Solar.fromYmd(currentDate.year, currentDate.month, currentDate.day);
+        final lunar = solar.getLunar();
+        final isMajor = holidays.any((h) => getLeTietName(lunar.getDay(), lunar.getMonth().abs()) != null);
+        
+        upcoming.add(HolidayInfo(
+          solarDate: currentDate,
+          lunarDay: lunar.getDay(),
+          lunarMonth: lunar.getMonth().abs(),
+          holidayNames: holidays,
+          isMajorFestival: isMajor,
+        ));
+      }
+      currentDate = currentDate.add(const Duration(days: 1));
+      daysChecked++;
+    }
+
+    return upcoming;
+  }
 }
+
+class HolidayInfo {
+  final DateTime solarDate;
+  final int lunarDay;
+  final int lunarMonth;
+  final List<String> holidayNames;
+  final bool isMajorFestival;
+
+  HolidayInfo({
+    required this.solarDate,
+    required this.lunarDay,
+    required this.lunarMonth,
+    required this.holidayNames,
+    required this.isMajorFestival,
+  });
+}
+
 
 class NhuCauViec {
   final String key;

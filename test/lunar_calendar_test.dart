@@ -45,5 +45,34 @@ void main() {
       expect(reason.contains('Cát lành') || reason.contains('Cát'), isTrue);
       expect(reason, contains('Hoàng Đạo'));
     });
+
+    test('getHolidaysForDate returns correct holidays and vias', () {
+      // 2024-02-10 is Lunar New Year (1st Day of 1st Month)
+      final solarTet = DateTime(2024, 2, 10);
+      final holidaysTet = LunarCalendarUtil.getHolidaysForDate(solarTet);
+      expect(holidaysTet, contains('Tết Nguyên Đán'));
+      expect(holidaysTet, contains('Vía Đức Di Lặc'));
+
+      // A regular day with no holidays
+      final normalDay = DateTime(2024, 2, 12);
+      final normalHolidays = LunarCalendarUtil.getHolidaysForDate(normalDay);
+      expect(normalHolidays, isEmpty);
+    });
+
+    test('getUpcomingHolidays returns future occurrences chronologically', () {
+      final startDate = DateTime(2024, 2, 10); // Tet
+      final upcoming = LunarCalendarUtil.getUpcomingHolidays(startDate, count: 5);
+      
+      expect(upcoming.length, equals(5));
+      expect(upcoming[0].holidayNames, contains('Tết Nguyên Đán'));
+      expect(upcoming[0].solarDate, equals(startDate));
+      
+      // Ensure chronological ordering
+      for (int i = 0; i < upcoming.length - 1; i++) {
+        expect(upcoming[i].solarDate.isBefore(upcoming[i + 1].solarDate) || 
+               upcoming[i].solarDate.isAtSameMomentAs(upcoming[i + 1].solarDate), isTrue);
+      }
+    });
   });
 }
+

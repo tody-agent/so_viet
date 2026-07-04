@@ -6,7 +6,6 @@ import '../../core/constants/app_constants.dart';
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_localizations.dart';
 import '../providers/van_khan_provider.dart';
-import 'nghi_le_list_screen.dart';
 
 class VanKhanListScreen extends StatelessWidget {
   const VanKhanListScreen({super.key});
@@ -16,29 +15,14 @@ class VanKhanListScreen extends StatelessWidget {
     final provider = context.watch<VanKhanProvider>();
     final l10n = AppLocalizations.of(context)!;
 
-    return DefaultTabController(
-      length: 2,
-      child: Scaffold(
-        appBar: AppBar(
-          title: Text(l10n.liturgiesLibrary),
-          bottom: TabBar(
-            indicatorColor: AppColors.secondary,
-            tabs: [
-              Tab(text: l10n.tabLiturgy),
-              Tab(text: l10n.tabRites),
-            ],
-          ),
-        ),
-        body: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 800),
-            child: TabBarView(
-              children: [
-                _buildVanKhanTab(context, provider, l10n),
-                const NghiLeListScreen(),
-              ],
-            ),
-          ),
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(l10n.liturgiesLibrary),
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 800),
+          child: _buildVanKhanTab(context, provider, l10n),
         ),
       ),
     );
@@ -116,18 +100,18 @@ class VanKhanListScreen extends StatelessWidget {
                           child: const Text('🪷', style: TextStyle(fontSize: 20)),
                         ),
                         title: Text(vk.tenBai, style: const TextStyle(fontWeight: FontWeight.w600)),
-                        subtitle: Padding(
-                          padding: const EdgeInsets.only(top: 4),
-                          child: Wrap(
-                            spacing: 4,
-                            children: vk.dipDung.take(2).map((d) => Chip(
-                              label: Text(d, style: const TextStyle(fontSize: 11)),
-                              padding: EdgeInsets.zero,
-                              materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                              backgroundColor: AppColors.secondary.withOpacity(0.2),
-                            )).toList(),
-                          ),
-                        ),
+                        subtitle: vk.dipDung.isEmpty
+                            ? null
+                            : Padding(
+                                padding: const EdgeInsets.only(top: 4),
+                                child: Text(
+                                  vk.dipDung.join(', '),
+                                  style: TextStyle(
+                                    fontSize: 12,
+                                    color: AppColors.getTextMedium(context),
+                                  ),
+                                ),
+                              ),
                         trailing: const Icon(Icons.chevron_right),
                         onTap: () => context.push('/van-khan-detail', extra: vk),
                       ),
@@ -148,7 +132,7 @@ class VanKhanListScreen extends StatelessWidget {
         selected: isSelected,
         onSelected: (_) => provider.setCategory(key),
         selectedColor: AppColors.primary,
-        labelStyle: TextStyle(color: isSelected ? Colors.white : AppColors.textDark, fontSize: 12),
+        labelStyle: TextStyle(color: isSelected ? Colors.white : AppColors.getTextDark(context), fontSize: 12),
       ),
     );
   }

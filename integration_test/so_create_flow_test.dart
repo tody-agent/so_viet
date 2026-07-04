@@ -8,6 +8,7 @@ import 'package:so_viet/presentation/providers/khach_hang_provider.dart';
 import 'package:so_viet/presentation/providers/lich_am_provider.dart';
 import 'package:so_viet/presentation/screens/so_create_screen.dart';
 import 'package:so_viet/presentation/screens/main_navigation.dart';
+import '../test/helpers/mock_shared_preferences.dart';
 import 'helpers/test_app.dart';
 
 void main() {
@@ -15,6 +16,7 @@ void main() {
 
   group('SoCreateScreen Dropdown Integration Test', () {
     setUp(() async {
+      setupMockSharedPreferences(onboardingCompleted: true);
       // Clear the local SQLite database before each test run to ensure a clean state
       final db = DatabaseHelper.instance;
       final d = await db.database;
@@ -51,7 +53,7 @@ void main() {
       }
 
       // Verify customer is in the list
-      expect(provider.list.any((c) => c.id == savedCustomer.id), isTrue);
+      expect(provider.list.any((c) => c.id == savedCustomer!.id), isTrue);
 
       // Find the dropdown button
       final dropdownFinder = find.byType(DropdownButtonFormField<KhachHang>);
@@ -67,7 +69,7 @@ void main() {
       await tester.pump(const Duration(seconds: 1));
 
       // Verify customer is selected
-      expect(provider.selectedKhach?.id, equals(savedCustomer.id));
+      expect(provider.selectedKhach?.id, equals(savedCustomer!.id));
 
       // 3. Simulate database reload/refresh (updates provider with new object instances of same ID)
       await provider.loadAll();

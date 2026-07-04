@@ -1,4 +1,6 @@
+import 'dart:typed_data';
 import 'package:flutter/material.dart';
+import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
 
 import '../../core/theme/app_colors.dart';
@@ -18,6 +20,7 @@ class SoPreviewScreen extends StatefulWidget {
 
 class _SoPreviewScreenState extends State<SoPreviewScreen> {
   late SoDisplayMode _displayMode;
+  bool _hadRenderError = false;
 
   @override
   void initState() {
@@ -26,6 +29,56 @@ class _SoPreviewScreenState extends State<SoPreviewScreen> {
     _displayMode = widget.template.hasHanTu
         ? SoDisplayMode.hanTuVaPhienAm
         : SoDisplayMode.phienAmOnly;
+  }
+
+  /// Thử generate PDF, nếu lỗi ở mode Hán tự thì auto-fallback sang phiên âm.
+  Future<Uint8List> _safeBuildPdf(PdfPageFormat format) async {
+    try {
+      final doc = await PdfGenerator.generateSo(
+        template: widget.template,
+        giaChu: widget.giaChu,
+        mode: _displayMode,
+      );
+      return doc.save();
+    } catch (e) {
+      // Nếu đang ở mode Hán tự và gặp lỗi → auto-fallback sang phiên âm
+      if (_displayMode == SoDisplayMode.hanTuVaPhienAm) {
+        _hadRenderError = true;
+        // Thông báo user sau frame hiện tại
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) {
+            setState(() => _displayMode = SoDisplayMode.phienAmOnly);
+            ScaffoldMessenger.of(context).showSnackBar(
+              SnackBar(
+                content: const Text(
+                  'Font Hán tự chưa sẵn sàng. Đã chuyển sang chế độ Phiên âm.',
+                ),
+                backgroundColor: AppColors.warning,
+                behavior: SnackBarBehavior.floating,
+                action: SnackBarAction(
+                  label: 'Thử lại',
+                  textColor: Colors.white,
+                  onPressed: () {
+                    setState(() {
+                      _hadRenderError = false;
+                      _displayMode = SoDisplayMode.hanTuVaPhienAm;
+                    });
+                  },
+                ),
+              ),
+            );
+          }
+        });
+        // Render phiên âm thay thế
+        final fallbackDoc = await PdfGenerator.generateSo(
+          template: widget.template,
+          giaChu: widget.giaChu,
+          mode: SoDisplayMode.phienAmOnly,
+        );
+        return fallbackDoc.save();
+      }
+      rethrow;
+    }
   }
 
   @override
@@ -52,7 +105,10 @@ class _SoPreviewScreenState extends State<SoPreviewScreen> {
           PopupMenuButton<SoDisplayMode>(
             icon: const Icon(Icons.translate),
             tooltip: 'Chế độ hiển thị',
-            onSelected: (v) => setState(() => _displayMode = v),
+            onSelected: (v) => setState(() {
+              _displayMode = v;
+              _hadRenderError = false;
+            }),
             itemBuilder: (_) => [
               CheckedPopupMenuItem(
                 value: SoDisplayMode.hanTuVaPhienAm,
@@ -103,18 +159,37 @@ class _SoPreviewScreenState extends State<SoPreviewScreen> {
         children: [
           // Mode indicator bar
           _buildModeIndicator(),
+          // Cảnh báo nếu đã fallback từ Hán tự
+          if (_hadRenderError)
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+              color: AppColors.warning.withOpacity(0.12),
+              child: Row(
+                children: [
+                  Icon(Icons.info_outline, size: 16, color: AppColors.warning),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      'Đang hiển thị chế độ Phiên âm do lỗi font Hán tự.',
+                      style: TextStyle(fontSize: 12, color: AppColors.warning),
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: () => setState(() {
+                      _hadRenderError = false;
+                      _displayMode = SoDisplayMode.hanTuVaPhienAm;
+                    }),
+                    child: const Text('Thử lại', style: TextStyle(fontSize: 12)),
+                  ),
+                ],
+              ),
+            ),
           // PDF Preview
           Expanded(
             child: PdfPreview(
-              key: ValueKey(_displayMode),
-              build: (format) async {
-                final doc = await PdfGenerator.generateSo(
-                  template: widget.template,
-                  giaChu: widget.giaChu,
-                  mode: _displayMode,
-                );
-                return doc.save();
-              },
+              key: ValueKey('${_displayMode}_$_hadRenderError'),
+              build: _safeBuildPdf,
               canChangeOrientation: false,
               canChangePageFormat: false,
               canDebug: false,

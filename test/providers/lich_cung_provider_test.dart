@@ -73,7 +73,7 @@ void main() {
 
       await provider.loadUpcomingSchedules();
 
-      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(1);
+      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(2);
     });
   });
 
@@ -123,7 +123,7 @@ void main() {
       await provider.add(lc);
 
       verify(() => mockDb.insertLichCung(any())).called(1);
-      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(1);
+      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(2);
       verify(() => mockDb.getLichCungByKhachHang(3)).called(1);
     });
 
@@ -165,7 +165,7 @@ void main() {
       await provider.update(lc);
 
       verify(() => mockDb.updateLichCung(any())).called(1);
-      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(1);
+      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(2);
       verify(() => mockDb.getLichCungByKhachHang(5)).called(1);
     });
   });
@@ -186,7 +186,7 @@ void main() {
       await provider.delete(1, 5);
 
       verify(() => mockDb.deleteLichCung(1)).called(1);
-      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(1);
+      verify(() => mockDb.getUpcomingLichCung(any(), any())).called(2);
       verify(() => mockDb.getLichCungByKhachHang(5)).called(1);
     });
 

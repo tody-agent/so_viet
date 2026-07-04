@@ -1,4 +1,3 @@
-import 'khach_hang.dart';
 
 /// Lịch cúng (Khóa lễ được lên lịch hẹn trước)
 class LichCung {

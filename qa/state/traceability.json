@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "requirement_id": "REQ-F3511B9E",
+      "scenario_id": "SCN-7533CC91",
+      "case_id": "CASE-0070EF7B",
+      "test": {
+        "file": "tests/qa/mobile/case-0070ef7b.yaml",
+        "title": "CASE-0070EF7B prayer browse search detail",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-FBD07236",
+      "scenario_id": "SCN-76AB23B6",
+      "case_id": "CASE-0B3D88AE",
+      "test": {
+        "file": "tests/qa/mobile/case-0b3d88ae.yaml",
+        "title": "CASE-0B3D88AE import granted contact",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-72E4C799",
+      "scenario_id": "SCN-35F75584",
+      "case_id": "CASE-1CDB6FB4",
+      "test": {
+        "file": "tests/qa/mobile/case-1cdb6fb4.yaml",
+        "title": "CASE-1CDB6FB4 create customer and member",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-A83486C2",
+      "scenario_id": "SCN-F86B3A1B",
+      "case_id": "CASE-3A361F57",
+      "test": {
+        "file": "tests/qa/mobile/case-3a361f57.yaml",
+        "title": "CASE-3A361F57 Vietnamese light presentation",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-5E321EE2",
+      "scenario_id": "SCN-25019901",
+      "case_id": "CASE-7B1FA0E6",
+      "test": {
+        "file": "tests/qa/mobile/case-7b1fa0e6.yaml",
+        "title": "CASE-7B1FA0E6 lunar boundaries",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-A804E282",
+      "scenario_id": "SCN-5E5F803B",
+      "case_id": "CASE-9F0471D2",
+      "test": {
+        "file": "tests/qa/mobile/case-9f0471d2.yaml",
+        "title": "CASE-9F0471D2 offline mixed-script PDF",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-8FA5EA0C",
+      "scenario_id": "SCN-75407B11",
+      "case_id": "CASE-A4DA63BF",
+      "test": {
+        "file": "tests/qa/mobile/case-a4da63bf.yaml",
+        "title": "CASE-A4DA63BF launch reaches a usable screen",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-72E4C799",
+      "scenario_id": "SCN-35F75584",
+      "case_id": "CASE-BF78415D",
+      "test": {
+        "file": "tests/qa/mobile/case-bf78415d.yaml",
+        "title": "CASE-BF78415D customer validation",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-8FA5EA0C",
+      "scenario_id": "SCN-2132CB12",
+      "case_id": "CASE-CEB1BA33",
+      "test": {
+        "file": "tests/qa/mobile/case-ceb1ba33.yaml",
+        "title": "CASE-CEB1BA33 invalid route recovers safely",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-26921A6A",
+      "scenario_id": "SCN-DAF7BA2B",
+      "case_id": "CASE-D280BCDF",
+      "test": {
+        "file": "tests/qa/mobile/case-d280bcdf.yaml",
+        "title": "CASE-D280BCDF backup restore round trip",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-2CE63DA5",
+      "scenario_id": "SCN-EE56C782",
+      "case_id": "CASE-DAEB57FC",
+      "test": {
+        "file": "tests/qa/mobile/case-daeb57fc.yaml",
+        "title": "CASE-DAEB57FC offline recovery",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-26921A6A",
+      "scenario_id": "SCN-DAF7BA2B",
+      "case_id": "CASE-E7C5A16A",
+      "test": {
+        "file": "tests/qa/mobile/case-e7c5a16a.yaml",
+        "title": "CASE-E7C5A16A corrupt backup rejected",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-DDE6BCBA",
+      "scenario_id": "SCN-7F7EDF1B",
+      "case_id": "CASE-FDC7B01C",
+      "test": {
+        "file": "tests/qa/mobile/case-fdc7b01c.yaml",
+        "title": "CASE-FDC7B01C So selection survives reload",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-FBD07236",
+      "scenario_id": "SCN-76AB23B6",
+      "case_id": "CASE-FE6BBBE5",
+      "test": {
+        "file": "tests/qa/mobile/case-fe6bbbe5.yaml",
+        "title": "CASE-FE6BBBE5 denied contact permission",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    },
+    {
+      "requirement_id": "REQ-A83486C2",
+      "scenario_id": "SCN-F86B3A1B",
+      "case_id": "CASE-FEE3A8D1",
+      "test": {
+        "file": "tests/qa/mobile/case-fee3a8d1.yaml",
+        "title": "CASE-FEE3A8D1 theme and locale persist",
+        "kind": "mobile",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "runner": "maestro"
+      }
+    }
+  ]
+}

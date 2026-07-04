@@ -9,8 +9,8 @@ void main() {
       expect(appRouter, isA<GoRouter>());
     });
 
-    test('có đủ 9 routes', () {
-      expect(appRouter.configuration.routes.length, equals(9));
+    test('có đủ 13 routes', () {
+      expect(appRouter.configuration.routes.length, equals(13));
     });
 
     test('initialLocation là /', () {
@@ -40,6 +40,7 @@ void main() {
       expect(paths, contains('/nghi-le-detail'));
       expect(paths, contains('/so-preview'));
       expect(paths, contains('/khach-hang-detail'));
+      expect(paths, contains('/ritual-session'));
     });
 
     test('route /khach-hang-edit tồn tại', () {

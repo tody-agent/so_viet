@@ -1,0 +1,719 @@
+Resolving dependencies...
+Downloading packages...
+  cli_util 0.4.2 (0.5.1 available)
+  cross_file 0.3.5+2 (0.3.5+4 available)
+  dbus 0.7.13 (0.7.14 available)
+  flutter_contacts 1.1.9+2 (2.2.2 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  go_router 13.2.5 (17.3.0 available)
+  google_fonts 6.3.3 (8.1.0 available)
+  intl 0.20.2 (0.20.3 available)
+  lints 3.0.0 (6.1.0 available)
+  matcher 0.12.19 (0.12.20 available)
+  meta 1.18.0 (1.18.3 available)
+  mime 1.0.6 (2.0.0 available)
+  native_toolchain_c 0.19.1 (0.19.2 available)
+  package_config 2.2.0 (3.0.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  permission_handler 11.4.0 (12.0.3 available)
+  permission_handler_android 12.1.0 (13.0.1 available)
+  qr 3.0.2 (4.0.0 available)
+  share_plus 7.2.2 (13.2.0 available)
+  share_plus_platform_interface 3.4.0 (7.1.0 available)
+  sqflite_darwin 2.4.3 (2.4.3+1 available)
+  sqlite3 3.3.3 (3.3.4 available)
+  test_api 0.7.11 (0.7.13 available)
+  vector_math 2.2.0 (2.4.0 available)
+  win32 5.15.0 (6.3.0 available)
+Got dependencies!
+26 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart
+00:00 +0: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity all entries have non-empty IDs
+00:00 +1: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity all entries have unique IDs
+00:00 +2: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity all entries have non-empty tenBai
+00:00 +3: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity all entries have non-empty phanLoai
+00:00 +4: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity all entries have non-empty noiDung
+00:00 +5: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: VanKhanData integrity data has reasonable number of entries
+00:00 +6: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: SoTemplatesData integrity all entries have non-empty IDs
+00:00 +7: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: SoTemplatesData integrity all entries have unique IDs
+00:00 +8: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: SoTemplatesData integrity all entries have non-empty tenSo
+00:00 +9: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: SoTemplatesData integrity all entries have non-empty noiDung
+00:00 +10: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: NghiLeData integrity all entries have non-empty IDs
+00:00 +11: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: NghiLeData integrity all entries have unique IDs
+00:00 +12: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: NghiLeData integrity all entries have non-empty tenNghiLe
+00:00 +13: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: NghiLeData integrity all entries have positive soLay
+00:00 +14: /Volumes/Data/Builder/So_Viet/test/datasources/data_integrity_test.dart: NghiLeData integrity all entries have non-empty trinhTuCung
+00:01 +15: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: (setUpAll)
+00:01 +15: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: AppTheme Tests lightTheme with textScale other than 1.0 does not throw assertion error
+00:01 +16: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: AppTheme Tests lightTheme with textScale other than 1.0 does not throw assertion error
+00:01 +17: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: AppTheme Tests lightTheme with textScale other than 1.0 does not throw assertion error
+00:01 +18: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: AppTheme Tests lightTheme with textScale other than 1.0 does not throw assertion error
+00:01 +19: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: (setUpAll)
+00:01 +20: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: (setUpAll)
+00:01 +21: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: (setUpAll)
+00:01 +22: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: (setUpAll)
+00:01 +23: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: (setUpAll)
+00:01 +23: /Volumes/Data/Builder/So_Viet/test/providers/settings_provider_test.dart: setTextScale clamping value within range is accepted as-is
+00:01 +24: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: (tearDownAll)
+00:01 +25: /Volumes/Data/Builder/So_Viet/test/app_theme_test.dart: (tearDownAll)
+00:01 +25: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +26: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +27: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +28: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +29: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +30: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll loads list from mock DB
+00:01 +31: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +32: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +33: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +34: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +35: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +35: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll handles DB error gracefully
+[GiaTienProvider.loadAll] Error: Exception: DB error
+00:01 +36: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +36: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll handles DB error gracefully
+Stack: #0      When.thenThrow.<anonymous closure> (package:mocktail/src/mocktail.dart:249:7)
+#1      Mock.noSuchMethod (package:mocktail/src/mocktail.dart:131:37)
+#2      MockDatabaseHelper.getAllGiaTien (file:///Volumes/Data/Builder/So_Viet/test/helpers/test_helpers.dart:16:7)
+#3      GiaTienProvider.loadAll (package:so_viet/presentation/providers/gia_tien_provider.dart:26:25)
+#4      main.<anonymous closure>.<anonymous closure> (file:///Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart:55:22)
+#5      Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#6      Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#7      Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+
+00:01 +37: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +38: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +38: /Volumes/Data/Builder/So_Viet/test/providers/gia_tien_provider_test.dart: loadAll handles DB error gracefully
+Global error SnackBar could not be shown: Đã có lỗi xảy ra. Vui lòng thử lại. (Error: Exception: DB error)
+00:01 +39: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +40: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +41: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +42: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +43: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +44: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +45: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +46: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +47: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +48: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +49: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +50: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +51: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +52: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +53: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +54: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +55: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +56: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +57: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +58: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +59: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +60: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +61: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +62: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +63: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +64: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +65: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +66: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +67: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +68: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +69: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+00:01 +70: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads upcoming schedules from mock DB
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +71: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules loads empty list when DB returns empty
+00:01 +72: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules handles DB error gracefully
+[LichCungProvider.loadUpcomingSchedules] Error: Exception: DB error
+Stack: #0      When.thenThrow.<anonymous closure> (package:mocktail/src/mocktail.dart:249:7)
+#1      Mock.noSuchMethod (package:mocktail/src/mocktail.dart:131:37)
+#2      MockDatabaseHelper.getUpcomingLichCung (file:///Volumes/Data/Builder/So_Viet/test/helpers/test_helpers.dart:16:7)
+#3      LichCungProvider.loadUpcomingSchedules (package:so_viet/presentation/providers/lich_cung_provider.dart:34:38)
+#4      main.<anonymous closure>.<anonymous closure> (file:///Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart:56:22)
+#5      Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#6      Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#7      Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+
+Global error SnackBar could not be shown: Đã có lỗi xảy ra. Vui lòng thử lại. (Error: Exception: DB error)
+00:01 +73: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules notifies listeners
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +74: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadUpcomingSchedules calls getUpcomingLichCung with date range on DB
+00:01 +75: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadSchedulesForCustomer loads schedules for a specific customer
+00:01 +76: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: loadSchedulesForCustomer handles DB error gracefully
+[LichCungProvider.loadSchedulesForCustomer] Error: Exception: DB error
+Stack: #0      When.thenThrow.<anonymous closure> (package:mocktail/src/mocktail.dart:249:7)
+#1      Mock.noSuchMethod (package:mocktail/src/mocktail.dart:131:37)
+#2      MockDatabaseHelper.getLichCungByKhachHang (file:///Volumes/Data/Builder/So_Viet/test/helpers/test_helpers.dart:16:7)
+#3      LichCungProvider.loadSchedulesForCustomer (package:so_viet/presentation/providers/lich_cung_provider.dart:54:38)
+#4      main.<anonymous closure>.<anonymous closure> (file:///Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart:104:22)
+#5      Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#6      Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#7      Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+
+Global error SnackBar could not be shown: Đã có lỗi xảy ra. Vui lòng thử lại. (Error: Exception: DB error)
+00:01 +77: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: add triggers reload of upcoming and customer schedules
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +78: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: add upcoming schedules reflect new data after add
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +79: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: update triggers reload of upcoming and customer schedules
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +80: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: delete triggers reload of upcoming and customer schedules
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +81: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: delete upcoming schedules update after delete
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error scheduling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +82: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: delete notifies listeners
+Notification init error: LateInitializationError: Field '_instance@708271368' has not been initialized.
+Error cancelling notification: LateInitializationError: Field '_instance@708271368' has not been initialized.
+00:01 +83: /Volumes/Data/Builder/So_Viet/test/providers/lich_cung_provider_test.dart: (tearDownAll)
+00:02 +83: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — no filter returns all items when no filter is set
+00:02 +84: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests getLunarInfo converts Solar Date to Lunar Info correctly
+00:02 +85: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests getLunarInfo converts Solar Date to Lunar Info correctly
+00:02 +86: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests getLunarInfo converts Solar Date to Lunar Info correctly
+00:02 +87: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: getDaysInMonthView returns exactly 42 days
+00:02 +88: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: getDaysInMonthView returns exactly 42 days
+00:02 +89: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests getLeTietName identifies major lunar festivals
+00:02 +90: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — category filter returns empty for non-existent category
+00:02 +91: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests formatLunarDate returns correctly formatted string
+00:02 +92: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests formatLunarDate returns correctly formatted string
+00:02 +93: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — category filter setting category to null returns all items
+00:02 +94: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: getDaysInMonthView last day is always a Sunday (weekday == 7)
+00:02 +95: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests isGoodDayFor determines correctness for different life needs
+00:02 +96: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests isGoodDayFor determines correctness for different life needs
+00:02 +97: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests isGoodDayFor determines correctness for different life needs
+00:02 +98: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests isGoodDayFor determines correctness for different life needs
+00:02 +99: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: getDaysInMonthView works for a month starting on Monday (e.g. July 2029)
+00:02 +100: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — keyword search searches by noiDung
+00:02 +101: /Volumes/Data/Builder/So_Viet/test/lunar_calendar_test.dart: LunarCalendarUtil Tests getTrachCatReason returns descriptive reasons
+00:02 +102: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: getDaysInMonthView works for a month starting on Sunday (e.g. Sep 2025)
+00:02 +103: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — keyword search empty keyword returns all items
+00:02 +104: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextDay / previousDay nextDay advances by 1 day
+00:02 +105: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — keyword search non-matching keyword returns empty
+00:02 +106: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — keyword search non-matching keyword returns empty
+00:02 +107: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextDay / previousDay nextDay then previousDay returns to original date
+00:02 +108: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: filteredList — keyword search combined category + keyword filter
+00:02 +109: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextMonth / previousMonth nextMonth moves to first day of next month
+00:02 +110: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: setSearchKeyword updates searchKeyword
+00:02 +111: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextMonth / previousMonth previousMonth moves to first day of previous month
+00:02 +112: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: setSearchKeyword notifies listeners
+00:02 +113: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextMonth / previousMonth nextMonth from December goes to January of next year
+00:02 +114: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: setCategory updates selectedCategory
+00:02 +115: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: nextMonth / previousMonth previousMonth from January goes to December of previous year
+00:02 +116: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: setCategory notifies listeners
+00:02 +117: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: today resets to current date
+00:02 +118: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: setCategory can be set to null to clear filter
+00:02 +119: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: prefillSo sets tabIndex to 2
+00:02 +120: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: loadFavorites loads favorite IDs from database
+00:02 +121: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: loadFavorites loads favorite IDs from database
+00:02 +122: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: loadFavorites loads favorite IDs from database
+00:02 +123: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: loadFavorites loads favorite IDs from database
+00:02 +124: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: prefillSoWithCustomer saves templateId, date, and khachHangId
+00:02 +125: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: loadFavorites empty favorites from DB results in empty set
+00:02 +126: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: clearPrefill resets all prefilled fields
+00:02 +127: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: toggleFavorite adds to favorites when DB returns true
+00:02 +128: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: toggleFavorite adds to favorites when DB returns true
+00:02 +129: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: clearPrefillVanKhan resets vanKhanId
+00:02 +130: /Volumes/Data/Builder/So_Viet/test/providers/van_khan_provider_test.dart: toggleFavorite removes from favorites when DB returns false
+00:02 +131: /Volumes/Data/Builder/So_Viet/test/providers/lich_am_provider_test.dart: setDate changes selected date and notifies listeners
+00:02 +132: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +133: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +134: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +135: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +136: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +137: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +138: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (setUpAll)
+00:02 +138: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: loadAll loads list from mock DB
+00:02 +139: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: loadAll loads empty list when DB returns empty
+00:02 +140: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: loadAll handles DB error gracefully
+[KhachHangProvider.loadAll] Error: Exception: DB error
+Stack: #0      When.thenThrow.<anonymous closure> (package:mocktail/src/mocktail.dart:249:7)
+#1      Mock.noSuchMethod (package:mocktail/src/mocktail.dart:131:37)
+#2      MockDatabaseHelper.getAllKhachHang (file:///Volumes/Data/Builder/So_Viet/test/helpers/test_helpers.dart:16:7)
+#3      KhachHangProvider.loadAll (package:so_viet/presentation/providers/khach_hang_provider.dart:32:25)
+#4      main.<anonymous closure>.<anonymous closure> (file:///Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart:57:22)
+#5      Declarer.test.<anonymous closure>.<anonymous closure> (package:test_api/src/backend/declarer.dart:253:25)
+<asynchronous suspension>
+#6      Declarer.test.<anonymous closure> (package:test_api/src/backend/declarer.dart:250:11)
+<asynchronous suspension>
+#7      Invoker._waitForOutstandingCallbacks.<anonymous closure> (package:test_api/src/backend/invoker.dart:318:9)
+<asynchronous suspension>
+
+Global error SnackBar could not be shown: Đã có lỗi xảy ra. Vui lòng thử lại. (Error: Exception: DB error)
+00:02 +141: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: loadAll notifies listeners after loading
+00:02 +142: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: add returns new KhachHang with ID from DB
+00:02 +143: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: add inserts new item at the beginning of list
+00:02 +144: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: add notifies listeners
+00:02 +145: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: add calls insertKhachHang on DB
+00:02 +146: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: update updates item in list
+00:02 +147: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: update updates selectedKhach if same ID
+00:02 +148: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: update calls updateKhachHang on DB
+00:02 +149: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: delete removes item from list
+00:02 +150: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: delete clears selectedKhach if same ID is deleted
+00:02 +151: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: delete does NOT clear selectedKhach if different ID is deleted
+00:02 +152: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: delete calls deleteKhachHang on DB
+00:02 +153: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: delete notifies listeners
+00:02 +154: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: setSearchKeyword updates keyword and reloads
+00:02 +155: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: selectKhach selects customer and loads thanhVien
+00:02 +156: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: selectKhach selecting null clears selection
+00:02 +157: /Volumes/Data/Builder/So_Viet/test/providers/khach_hang_provider_test.dart: (tearDownAll)
+00:03 +157: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() translates known full name "Nguyễn Văn Minh" with correct Hán tự
+00:03 +158: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() translates known phrase "Trần Thị Hoa"
+00:03 +159: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() keeps unknown words as-is in mixed input
+00:03 +160: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() keeps all words as-is when none are in dictionary
+00:03 +161: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() preserves punctuation between words
+00:03 +162: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() handles dash-separated words
+00:03 +163: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() returns empty string for empty input
+00:03 +164: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() translates single known word
+00:03 +165: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() is case-insensitive for dictionary lookup
+00:03 +166: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() handles whitespace-only input
+00:03 +167: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translate() translates multiple sequential known words
+00:03 +168: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() translates full name "Trần Thị Hoa" to "陳氏花"
+00:03 +169: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() translates "Nguyễn Văn Minh" to "阮文明"
+00:03 +170: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() translates "Lê Đức Anh" to "黎德英"
+00:03 +171: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() keeps unknown syllables as-is
+00:03 +172: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() returns empty string for empty input
+00:03 +173: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() handles single-word name
+00:03 +174: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() handles name with extra whitespace
+00:03 +175: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter translateName() concatenates characters without spaces
+00:03 +176: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "nguyễn" → "阮"
+00:03 +177: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "trần" → "陳"
+00:03 +178: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "lê" → "黎"
+00:03 +179: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "phạm" → "范"
+00:03 +180: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "hoàng" → "黃"
+00:03 +181: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "huỳnh" → "黃"
+00:03 +182: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "phan" → "潘"
+00:03 +183: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "vũ" → "武"
+00:03 +184: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "võ" → "武"
+00:03 +185: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "đặng" → "鄧"
+00:03 +186: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "bùi" → "裴"
+00:03 +187: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "đỗ" → "杜"
+00:03 +188: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "hồ" → "胡"
+00:03 +189: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "ngô" → "吳"
+00:03 +190: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "dương" → "楊"
+00:03 +191: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "lý" → "李"
+00:03 +192: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "trương" → "張"
+00:03 +193: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "đinh" → "丁"
+00:03 +194: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "trịnh" → "鄭"
+00:03 +195: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Surnames (Họ) maps "lâm" → "林"
+00:03 +196: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "văn" → "文"
+00:03 +197: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "thị" → "氏"
+00:03 +198: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "minh" → "明"
+00:03 +199: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "đức" → "德"
+00:03 +200: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "anh" → "英"
+00:03 +201: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "quốc" → "國"
+00:03 +202: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "hùng" → "雄"
+00:03 +203: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "dũng" → "勇"
+00:03 +204: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "ngọc" → "玉"
+00:03 +205: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "kim" → "金"
+00:03 +206: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "bảo" → "寶"
+00:03 +207: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "xuân" → "春"
+00:03 +208: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "thu" → "秋"
+00:03 +209: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "đông" → "冬"
+00:03 +210: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "hạ" → "夏"
+00:03 +211: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "sơn" → "山"
+00:03 +212: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "hải" → "海"
+00:03 +213: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "phong" → "風"
+00:03 +214: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "lan" → "蘭"
+00:03 +215: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "hồng" → "紅"
+00:03 +216: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "trí" → "智"
+00:03 +217: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "phúc" → "福"
+00:03 +218: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "lộc" → "祿"
+00:03 +219: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "thọ" → "壽"
+00:03 +220: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "long" → "龍"
+00:03 +221: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Names & Middle Names (Tên & Lót) maps "phượng" → "鳳"
+00:03 +222: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "việt" → "越"
+00:03 +223: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "nam" → "南"
+00:03 +224: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "bắc" → "北"
+00:03 +225: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "tây" → "西"
+00:03 +226: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "tỉnh" → "省"
+00:03 +227: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "quận" → "郡"
+00:03 +228: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "huyện" → "縣"
+00:03 +229: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "xã" → "社"
+00:03 +230: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "phường" → "坊"
+00:03 +231: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "thôn" → "村"
+00:03 +232: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "số" → "號"
+00:03 +233: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Administrative terms (Hành chính) maps "nhà" → "家"
+00:03 +234: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "phật" → "佛"
+00:03 +235: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "thánh" → "聖"
+00:03 +236: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "chùa" → "寺"
+00:03 +237: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "đền" → "祠"
+00:03 +238: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "thần" → "神"
+00:03 +239: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "đế" → "帝"
+00:03 +240: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "mẫu" → "母"
+00:03 +241: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "pháp" → "法"
+00:03 +242: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "danh" → "名"
+00:03 +243: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "chủ" → "主"
+00:03 +244: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "tử" → "子"
+00:03 +245: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "nữ" → "女"
+00:03 +246: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "tôn" → "孫"
+00:03 +247: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "ngoại" → "外"
+00:03 +248: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Spiritual terms (Tâm linh) maps "nội" → "內"
+00:03 +249: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "sao" → "星"
+00:03 +250: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "hạn" → "限"
+00:03 +251: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "thổ" → "土"
+00:03 +252: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "thủy" → "水"
+00:03 +253: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "mộc" → "木"
+00:03 +254: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "diệu" → "曜"
+00:03 +255: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "tam" → "三"
+00:03 +256: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "ngũ" → "五"
+00:03 +257: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Dictionary - Star/Limit terms (Sao - Hạn) maps "địa" → "地"
+00:03 +258: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Variant mappings huỳnh and hoàng both map to 黃
+00:03 +259: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Variant mappings vũ and võ both map to 武
+00:03 +260: /Volumes/Data/Builder/So_Viet/test/utils/sino_vietnamese_converter_test.dart: SinoVietnameseConverter Variant mappings hớn and hán both map to 漢
+00:03 +261: /Volumes/Data/Builder/So_Viet/test/utils/pdf_generator_test.dart: PdfGenerator - Unicode Text Splitting should identify and split mixed Han and Latin texts correctly
+00:03 +262: /Volumes/Data/Builder/So_Viet/test/utils/pdf_generator_test.dart: PdfGenerator - Unicode Text Splitting should handle pure Latin text
+00:03 +263: /Volumes/Data/Builder/So_Viet/test/utils/pdf_generator_test.dart: PdfGenerator - Unicode Text Splitting should handle pure Han text
+00:03 +264: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +265: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +266: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +267: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +268: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +269: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:03 +270: /Volumes/Data/Builder/So_Viet/test/navigation/app_router_test.dart: AppRouter config has expected routes
+00:04 +271: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - solar/lunar date conversion solarToLunarDateString converts 1983-11-02 to 1983-09-28 Âm
+00:04 +272: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - solar/lunar date conversion lunarToSolarDate converts Lunar 1983-09-28 to Solar 1983-11-02
+00:04 +273: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - solar/lunar date conversion lunarToSolarDate handles leap month
+00:04 +274: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - solar/lunar date conversion solarToLunarDateString handles leap month
+00:04 +275: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - Can Chi year from birth year getCanChiYear returns Quý Hợi for 1983
+00:04 +276: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - Can Chi year from birth year getCanChiYear returns Giáp Tý for 1984
+00:04 +277: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - Can Chi year from birth year getCanChiYear returns Ất Sửu for 1985
+00:04 +278: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - Can Chi year from birth year getCanChiYear returns Canh Tý for 2020
+00:04 +279: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - formatLunarBirthDate formats a normal lunar date
+00:04 +280: /Volumes/Data/Builder/So_Viet/test/utils/lunar_calendar_helpers_test.dart: LunarCalendarUtil - formatLunarBirthDate formats a leap month date
+00:05 +281: /Volumes/Data/Builder/So_Viet/test/models/lich_cung_model_test.dart: LichCung Model Tests toMap and fromMap conversion works correctly
+00:05 +282: /Volumes/Data/Builder/So_Viet/test/models/lich_cung_model_test.dart: LichCung Model Tests copyWith works correctly
+00:05 +283: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Constructor with all required and optional fields
+00:05 +284: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Constructor with only required fields uses correct defaults
+00:05 +285: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Constructor list fields hold the correct Vietnamese content
+00:05 +286: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Default values soLay defaults to 3
+00:05 +287: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Default values doMa defaults to empty list (const [])
+00:05 +288: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Default values ghiChu defaults to empty string
+00:05 +289: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Default values soLay can be overridden
+00:05 +290: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Immutability can be created as compile-time const
+00:05 +291: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Immutability two identical const instances are the same object
+00:05 +292: /Volumes/Data/Builder/So_Viet/test/models/nghi_le_test.dart: NghiLe Immutability all fields are final
+00:05 +293: /Volumes/Data/Builder/So_Viet/test/utils/van_khan_parser_test.dart: VanKhanParser Tests Should keep text unchanged if no customer and date are provided
+00:05 +294: /Volumes/Data/Builder/So_Viet/test/utils/van_khan_parser_test.dart: VanKhanParser Tests Should replace date if lunarInfo is provided
+00:05 +295: /Volumes/Data/Builder/So_Viet/test/utils/van_khan_parser_test.dart: VanKhanParser Tests Should replace customer details and family members
+00:05 +296: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText splits pure CJK text correctly
+00:05 +297: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText splits pure Latin text correctly
+00:05 +298: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText splits mixed CJK and Latin correctly
+00:05 +299: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles alternating CJK-Latin-CJK
+00:05 +300: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles empty string
+00:05 +301: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles Vietnamese diacritics as non-CJK
+00:05 +302: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles CJK Extension B characters (U+20000+)
+00:05 +303: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles seal stamp text 疏\n印
+00:05 +304: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: splitMixedText handles footer text — 謹 疏 —
+00:05 +305: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter translates common surnames
+00:05 +306: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter translates common first names
+00:05 +307: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter handles untranslatable words by keeping original
+00:05 +308: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter handles empty string
+00:05 +309: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter handles mixed translatable and non-translatable
+00:05 +310: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter hasTranslation returns correct results
+00:05 +311: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter Can Chi entries exist
+00:05 +312: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter Sớ terminology entries exist
+00:05 +313: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SinoVietnameseConverter Number entries exist
+00:05 +314: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: Hán tự data validation all 24 sớ Hán tự content are non-empty
+00:05 +315: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: Hán tự data validation every character in Hán tự data is valid Unicode
+00:05 +316: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: Hán tự data validation Hán tự data contains expected CJK characters
+00:05 +317: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: Hán tự data validation all SoTemplate IDs have matching Hán tự content
+00:05 +318: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: Hán tự data validation phienAm and hanTu line counts are compatible
+00:05 +319: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SoTemplate rendering render replaces all placeholders
+00:05 +320: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SoTemplate rendering renderHanTu replaces placeholders in Hán tự
+00:05 +321: /Volumes/Data/Builder/So_Viet/test/utils/han_tu_rendering_test.dart: SoTemplate rendering renderByMode works for all modes
+00:06 +322: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: KhachHang - new date fields should support ngaySinhDuong, ngaySinhAm, gioSinhAm fields
+00:06 +323: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: KhachHang - new date fields toMap should include new date fields
+00:06 +324: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: KhachHang - new date fields fromMap should read new date fields
+00:06 +325: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: KhachHang - new date fields fromMap should handle null date fields gracefully
+00:06 +326: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: KhachHang - new date fields copyWith should support new date fields
+00:06 +327: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: ThanhVienGiaDinh - new date fields should support ngaySinhDuong, ngaySinhAm, gioSinhAm fields
+00:06 +328: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: ThanhVienGiaDinh - new date fields toMap should include new date fields
+00:06 +329: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: ThanhVienGiaDinh - new date fields fromMap should read new date fields
+00:06 +330: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: ThanhVienGiaDinh - new date fields fromMap should handle null date fields gracefully
+00:06 +331: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: ThanhVienGiaDinh - new date fields copyWith should support new date fields
+00:06 +332: /Volumes/Data/Builder/So_Viet/test/models/khach_hang_date_fields_test.dart: GioSinhAm constants should have 12 giờ can chi
+00:06 +333: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan Constructor default doPhoBien is 50
+00:06 +334: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan Constructor with all fields populated
+00:06 +335: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan Constructor can be const-constructed
+00:06 +336: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan toJson() serialises all 10 fields correctly
+00:06 +337: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan toJson() uses snake_case keys
+00:06 +338: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan toJson() serialises doPhoBien default value of 50
+00:06 +339: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan toJson() preserves List<String> types for list fields
+00:06 +340: /Volumes/Data/Builder/So_Viet/test/models/van_khan_test.dart: VanKhan toJson() serialises empty lists correctly
+00:06 +341: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien toMap() / fromMap() roundtrip with all fields populated
+00:06 +342: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien toMap() / fromMap() roundtrip with nullable fields as null
+00:06 +343: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien toMap() should exclude id key when id is null
+00:06 +344: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien toMap() should include id key when id is not null
+00:06 +345: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien toMap() serialises DateTime fields as ISO 8601 strings
+00:06 +346: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests AppConstants must contain new category and sớ types
+00:06 +347: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests AppConstants must contain new category and sớ types
+00:06 +348: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests AppConstants must contain new category and sớ types
+00:06 +349: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests AppConstants must contain new category and sớ types
+00:06 +350: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien fromMap() DateTime parsing handles null DateTime fields gracefully
+00:06 +351: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests SoTemplatesData must contain new templates (so_021 -> so_024)
+00:06 +352: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests SoTemplatesData must contain new templates (so_021 -> so_024)
+00:06 +353: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests SoTemplatesData must contain new templates (so_021 -> so_024)
+00:06 +354: /Volumes/Data/Builder/So_Viet/test/models/professional_services_test.dart: Nghi lễ chuyên nghiệp (Thầy cúng) - TDD Tests SoTemplatesData must contain new templates (so_021 -> so_024)
+00:06 +355: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +356: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +357: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +358: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +359: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +360: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +361: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +362: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = false should format family members in Hán-Việt
+00:06 +363: /Volumes/Data/Builder/So_Viet/test/models/gia_tien_test.dart: GiaTien copyWith() overrides noiAnTang only
+00:06 +364: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = true should format family members in Hán tự
+00:06 +365: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = true should format family members in Hán tự
+00:06 +366: /Volumes/Data/Builder/So_Viet/test/models/so_template_test.dart: ThongTinGiaChu - Family Members Mapping toMap() with isHanTu = true should format family members in Hán tự
+00:08 +367: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests renders without crash
+00:09 +368: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests renders without crash
+00:09 +369: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests renders without crash
+00:09 +370: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests renders without crash
+00:09 +371: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +372: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +373: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +374: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +375: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +376: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +377: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests renders without crash
+00:09 +378: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests contains a search TextField
+00:09 +379: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests contains a search TextField
+00:09 +380: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests shows month navigation buttons
+00:10 +381: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests shows month navigation buttons
+00:10 +382: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests shows month navigation buttons
+00:10 +383: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_list_screen_test.dart: VanKhanListScreen smoke tests shows filter chips
+00:10 +384: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests displays date info
+00:10 +385: /Volumes/Data/Builder/So_Viet/test/screens/lich_am_screen_test.dart: LichAmScreen smoke tests displays date info
+00:11 +386: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +387: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +388: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +389: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +390: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +391: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +392: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +393: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +394: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +395: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +396: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:11 +397: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests renders without crash
+00:12 +398: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_detail_screen_test.dart: VanKhanDetailScreen Quick Devotee Creation shows warning and Quick Create button when devotee list is empty
+00:12 +399: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_detail_screen_test.dart: VanKhanDetailScreen Quick Devotee Creation shows warning and Quick Create button when devotee list is empty
+00:12 +400: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_detail_screen_test.dart: VanKhanDetailScreen Quick Devotee Creation shows warning and Quick Create button when devotee list is empty
+00:12 +401: /Volumes/Data/Builder/So_Viet/test/screens/van_khan_detail_screen_test.dart: VanKhanDetailScreen Quick Devotee Creation shows warning and Quick Create button when devotee list is empty
+00:12 +402: /Volumes/Data/Builder/So_Viet/test/screens/settings_screen_test.dart: SettingsScreen smoke tests shows text scale slider
+00:12 +403: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +404: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +405: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +406: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +407: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +408: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:12 +409: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +410: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +411: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +412: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +413: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +414: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +415: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - mobile viewport
+00:13 +416: /Volumes/Data/Builder/So_Viet/test/widgets/so_create_screen_responsive_test.dart: SoCreateScreen adaptive layout - desktop viewport
+Helvetica-Bold has no Unicode support see https://github.com/DavBfr/dart_pdf/wiki/Fonts-Management
+Unable to find a font to draw "Ớ" (U+1eda) try to provide a TextStyle.fontFallback
+Helvetica has no Unicode support see https://github.com/DavBfr/dart_pdf/wiki/Fonts-Management
+Unable to find a font to draw "☸" (U+2638) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "❀" (U+2740) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "☸" (U+2638) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Ớ" (U+1eda) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Ầ" (U+1ea6) try to provide a TextStyle.fontFallback
+Helvetica-Oblique has no Unicode support see https://github.com/DavBfr/dart_pdf/wiki/Fonts-Management
+Unable to find a font to draw "Ă" (U+102) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Ấ" (U+1ea4) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Ũ" (U+168) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "—" (U+2014) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ă" (U+103) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ấ" (U+1ea5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ề" (U+1ec1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ố" (U+1ed1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "࿊" (U+fca) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "✦" (U+2726) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "❀" (U+2740) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "✦" (U+2726) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "࿊" (U+fca) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "࿊" (U+fca) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "✦" (U+2726) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "❀" (U+2740) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "✦" (U+2726) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "࿊" (U+fca) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "—" (U+2014) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "謹" (U+8b39) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "疏" (U+758f) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "—" (U+2014) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "伏" (U+4f0f) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "以" (U+4ee5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ụ" (U+1ee5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ĩ" (U+129) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ậ" (U+1ead) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ậ" (U+1ead) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "đ" (U+111) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ờ" (U+1edd) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ờ" (U+1edd) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "đ" (U+111) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ứ" (U+1ee9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ể" (U+1ec3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ứ" (U+1ee9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ấ" (U+1ea5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ữ" (U+1eef) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ố" (U+1ed1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ụ" (U+1ee5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ờ" (U+1edd) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ắ" (U+1eaf) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ử" (U+1eed) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ơ" (U+1a1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "đ" (U+111) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ă" (U+103) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ớ" (U+1edb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ậ" (U+1ead) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ổ" (U+1ed5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Đ" (U+110) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ơ" (U+1a1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Đ" (U+110) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ổ" (U+1ed5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ổ" (U+1ed5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "Đ" (U+110) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ổ" (U+1ed5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ả" (U+1ea3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ổ" (U+1ed5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ỷ" (U+1ef7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ơ" (U+1a1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ụ" (U+1ee5) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ệ" (U+1ec7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ế" (U+1ebf) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "đ" (U+111) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ẩ" (U+1ea9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ọ" (U+1ecd) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ừ" (U+1eeb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ộ" (U+1ed9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "đ" (U+111) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ẩ" (U+1ea9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ỏ" (U+1ecf) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ừ" (U+1eeb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ạ" (U+1ea1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ự" (U+1ef1) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ờ" (U+1edd) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ộ" (U+1ed9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ị" (U+1ecb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ợ" (U+1ee3) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ớ" (U+1edb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ậ" (U+1ead) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ẻ" (U+1ebb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ầ" (U+1ea7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ẩ" (U+1ea9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ớ" (U+1edb) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ế" (U+1ebf) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ứ" (U+1ee9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ẩ" (U+1ea9) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ủ" (U+1ee7) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ư" (U+1b0) try to provide a TextStyle.fontFallback
+Unable to find a font to draw "ợ" (U+1ee3) try to provide a TextStyle.fontFallback
+00:14 +417: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget renders in solar mode by default
+00:15 +418: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget can switch to lunar mode
+00:15 +419: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget entering solar date shows converted lunar date
+00:15 +420: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget displays giờ sinh dropdown
+00:15 +421: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget pre-fills from initial values
+00:15 +422: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget auto-focus shifts from day to month and month to year
+00:15 +423: /Volumes/Data/Builder/So_Viet/test/widgets/birth_date_picker_test.dart: BirthDatePickerWidget shows validation error when day or month is out of range
+00:16 +424: All tests passed!

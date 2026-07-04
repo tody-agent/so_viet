@@ -1,15 +1,11 @@
 {
   "schema": "plan@1",
-  "goal": "Initialize git, configure identity, push to GitHub tody-agent/so_viet, and create release v1.1.1",
+  "goal": "Thêm 2 chức năng gõ mõ tụng kinh sâu chuỗi hạt & chuông đồng cho thầy cúng",
   "decisions": [
-    "Use public repo name so_viet",
-    "Configure git user as tody-agent",
-    "Set local git email to 176348101+tody-agent@users.noreply.github.com"
+    "Sử dụng audioplayers để phát âm thanh thực từ assets",
+    "Tạo phòng hành lễ tích hợp cả mõ, chuỗi hạt và chuông",
+    "Cho phép chọn số lượng dụng cụ hoạt động song song"
   ],
-  "first_tasks": [
-    "Create CHANGELOG.md",
-    "Git init and identity configuration",
-    "GitHub repo creation and release publishing"
-  ],
-  "openspec_path": "openspec/changes/create_github_repo/"
+  "first_tasks": ["1.1", "1.2", "1.3"],
+  "openspec_path": "openspec/changes/ritual-session-hub/"
 }

@@ -1,0 +1,5 @@
+{"allowed": false, "operation": "read-source", "paths": ["/Volumes/Data/Builder/So_Viet"], "reason": "Black-box mode denies product source access.", "timestamp": "2026-07-03T18:52:29+00:00", "warnings": ["Config not found at qa/config.json; using safe black-box defaults."]}
+{"allowed": true, "operation": "read-source", "paths": ["lib", "test", "integration_test", "openspec"], "reason": "White-box mode permits read-only product source inspection.", "timestamp": "2026-07-03T19:26:15+00:00", "warnings": []}
+{"allowed": true, "operation": "read-source", "paths": ["lib", "test", "integration_test", "openspec"], "reason": "White-box mode permits read-only product source inspection.", "timestamp": "2026-07-03T19:26:44+00:00", "warnings": []}
+{"access_tier": "white-box", "allowed": true, "changed": 0, "deleted": 0, "new": 163, "operation": "knowledge-scan", "timestamp": "2026-07-03T19:26:44+00:00"}
+{"allowed": true, "operation": "read-requirements", "paths": ["qa/input/mobile-regression-requirements.md"], "reason": "Operation is inside the QA workspace contract.", "timestamp": "2026-07-03T19:28:38+00:00", "warnings": []}

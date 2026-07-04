@@ -6,7 +6,7 @@ import 'package:so_viet/data/models/khach_hang.dart';
 void main() {
   group('VanKhanParser Tests', () {
     test('Should keep text unchanged if no customer and date are provided', () {
-      const raw = 'Tín chủ con là:.................... Ngụ tại:....................';
+      const raw = 'Gia chủ con là:.................... Ngụ tại:....................';
       final parsed = VanKhanParser.parse(rawContent: raw);
       expect(parsed, raw);
     });
@@ -30,7 +30,7 @@ void main() {
     });
 
     test('Should replace customer details and family members', () {
-      const raw = 'Tín chủ con là:................................................\nNgụ tại:.........................................................................';
+      const raw = 'Gia chủ con là:................................................\nNgụ tại:.........................................................................';
       
       final kh = KhachHang(
         id: 1,
@@ -63,7 +63,7 @@ void main() {
         selectedMembers: members,
       );
 
-      expect(parsed, contains('Tín chủ chúng con là: Nguyễn Văn A tuổi 47 (sinh năm 1980), cùng thê Trần Thị B (sinh năm 1982), nam tử Nguyễn Văn C (sinh năm 2010)'));
+      expect(parsed, contains('Gia chủ chúng con là: Nguyễn Văn A tuổi 47 (sinh năm 1980), cùng thê Trần Thị B (sinh năm 1982), nam tử Nguyễn Văn C (sinh năm 2010)'));
       expect(parsed, contains('Ngụ tại: Hà Nội'));
     });
   });

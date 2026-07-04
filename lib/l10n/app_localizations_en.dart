@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'So Viet Pro';
+  String get appName => 'Văn Khấn Vũ Minh';
 
   @override
   String get navHome => 'Sanctuary';

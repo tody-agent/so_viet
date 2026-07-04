@@ -40,16 +40,16 @@ Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.
 Con kính lạy ngài Bản cảnh Thành Hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo Quân cùng chư vị Tôn Thần.
 Con kính lạy Tổ tiên, Hiển khảo, Hiển tỷ, chư vị Hương linh nội ngoại gia tiên họ...
 
-Tín chủ (chúng) con là:................................................
+Gia chủ (chúng) con là:................................................
 Ngụ tại:.........................................................................
 
-Hôm nay là ngày... tháng... năm... (âm lịch), gặp tiết... (Mùng 1/Rằm), tín chủ con thành tâm sửa biện hương hoa lễ vật, kim ngân trà quả, đốt nén tâm hương dâng lên trước án.
+Hôm nay là ngày... tháng... năm... (âm lịch), gặp tiết... (Mùng 1/Rằm), gia chủ con thành tâm sửa biện hương hoa lễ vật, kim ngân trà quả, đốt nén tâm hương dâng lên trước án.
 
 Chúng con kính mời ngài Bản cảnh Thành Hoàng chư vị Đại Vương, ngài Bản xứ Thần linh Thổ địa, ngài Bản gia Táo Quân, Ngũ phương, Long Mạch, Tài thần. Cúi xin các ngài giáng lâm trước án, chứng giám lòng thành thụ hưởng lễ vật.
 
 Chúng con kính mời các cụ Tổ Khảo, Tổ Tỷ, chư vị Hương linh gia tiên nội ngoại họ..., cúi xin thương xót con cháu linh thiêng hiện về, chứng giám tâm thành, thụ hưởng lễ vật.
 
-Tín chủ con lại kính mời các vị Tiền chủ, Hậu chủ ngụ tại nhà này, đất này đồng lâm án tiền, đồng lai hâm hưởng, phù hộ cho gia đình chúng con luôn luôn mạnh khỏe, mọi sự bình an, vạn sự tốt lành, làm ăn phát đạt, gia đình hòa thuận.
+Gia chủ con lại kính mời các vị Tiền chủ, Hậu chủ ngụ tại nhà này, đất này đồng lâm án tiền, đồng lai hâm hưởng, phù hộ cho gia đình chúng con luôn luôn mạnh khỏe, mọi sự bình an, vạn sự tốt lành, làm ăn phát đạt, gia đình hòa thuận.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.
 
@@ -85,14 +85,14 @@ Con kính lạy ngài Đông Trù Tư Mệnh Táo Phủ Thần Quân.
 Con kính lạy ngài Bản gia Thổ Công, Thổ Địa, Thổ Kỳ Long Mạch Tôn Thần.
 Con kính lạy các ngài Ngũ Phương, Ngũ Thổ, Phúc Đức Chính Thần.
 
-Tín chủ con là:.....................................................
+Gia chủ con là:.....................................................
 Ngụ tại:.................................................................
 
-Hôm nay là ngày... tháng... năm... âm lịch, tín chủ con thành tâm sửa biện hương hoa lễ vật, kim ngân trà quả, đốt nén tâm hương dâng lên trước án.
+Hôm nay là ngày... tháng... năm... âm lịch, gia chủ con thành tâm sửa biện hương hoa lễ vật, kim ngân trà quả, đốt nén tâm hương dâng lên trước án.
 
 Chúng con kính mời ngài Đông Trù Tư Mệnh Táo Phủ Thần Quân hiển linh trước án thụ hưởng lễ vật.
 
-Kính mời ngài Bản gia Thổ Công, ngài Bản gia Thổ Địa Long Mạch Tôn Thần. Cúi xin các Ngài thương xót tín chủ giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.
+Kính mời ngài Bản gia Thổ Công, ngài Bản gia Thổ Địa Long Mạch Tôn Thần. Cúi xin các Ngài thương xót gia chủ giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.
 
 Cúi mong các ngài phù hộ độ trì cho gia đình chúng con an khang thịnh vượng, vạn sự tốt lành, gia đạo hưng long, sở cầu như ý, sở nguyện tòng tâm.
 
@@ -132,14 +132,14 @@ Con kính lạy ngài Đông trù Tư Mệnh Táo Phủ Thần Quân.
 Con kính lạy Thần Tài vị tiền.
 Con kính lạy các ngài Thần linh, Thổ Địa cai quản trong xứ này.
 
-Tín chủ con là:......................................................
+Gia chủ con là:......................................................
 Ngụ tại:..................................................................
 
 Hôm nay là ngày... tháng... năm... âm lịch.
 
-Tín chủ con thành tâm sửa biện hương hoa, lễ vật, kim ngân, trà quả và các thứ cúng dâng, bày ra trước án kính mời ngài Thần Tài tiền vị, Thổ Địa và chư vị Tôn Thần chứng giám.
+Gia chủ con thành tâm sửa biện hương hoa, lễ vật, kim ngân, trà quả và các thứ cúng dâng, bày ra trước án kính mời ngài Thần Tài tiền vị, Thổ Địa và chư vị Tôn Thần chứng giám.
 
-Cúi xin Thần Tài thương xót tín chủ, giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật, phù trì tín chủ chúng con an ninh khang thái, vạn sự tốt lành, gia đạo hưng long thịnh vượng, lộc tài tăng tiến, tâm đạo mở mang, sở cầu tất ứng, sở nguyện tòng tâm.
+Cúi xin Thần Tài thương xót gia chủ, giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật, phù trì gia chủ chúng con an ninh khang thái, vạn sự tốt lành, gia đạo hưng long thịnh vượng, lộc tài tăng tiến, tâm đạo mở mang, sở cầu tất ứng, sở nguyện tòng tâm.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ cúi xin được phù hộ độ trì.
 
@@ -173,10 +173,10 @@ Nam mô A Di Đà Phật! (3 lần)''',
 Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.
 Con kính lạy Ngài Đông Trù Tư Mệnh Táo Phủ Thần Quân.
 
-Tín chủ (chúng) con là:.................................................
+Gia chủ (chúng) con là:.................................................
 Ngụ tại:.........................................................................
 
-Hôm nay là ngày 23 tháng Chạp năm... âm lịch. Tín chủ chúng con thành tâm sắp sửa hương hoa phẩm vật, xiêm hài áo mũ, kính dâng tôn thần. Thắp nén tâm hương tín chủ con thành tâm kính bái.
+Hôm nay là ngày 23 tháng Chạp năm... âm lịch. Gia chủ chúng con thành tâm sắp sửa hương hoa phẩm vật, xiêm hài áo mũ, kính dâng tôn thần. Thắp nén tâm hương gia chủ con thành tâm kính bái.
 
 Chúng con kính mời ngài Đông Trù Tư Mệnh Táo Phủ Thần Quân hiển linh trước án thụ hưởng lễ vật.
 
@@ -228,15 +228,15 @@ Ngụ tại:....................................................................
 
 Phút thiêng liêng Giao thừa vừa tới, năm cũ qua đi, đón mừng năm mới, tam dương khai thái, vạn tượng canh tân. Nay ngài Thái tuế tôn thần trên vâng lệnh Thượng Đế giám sát vạn dân, dưới bảo hộ sinh linh tảo trừ yêu nghiệt.
 
-Quan cũ về triều cửa khuyết, lưu phúc lưu ân. Quan mới xuống thay, thể đức hiếu sinh, ban tài tiếp lộc. Nhân buổi tân xuân, tín chủ chúng con thành tâm sửa biện hương hoa phẩm vật, nghi lễ cung trần, dâng lên trước án.
+Quan cũ về triều cửa khuyết, lưu phúc lưu ân. Quan mới xuống thay, thể đức hiếu sinh, ban tài tiếp lộc. Nhân buổi tân xuân, gia chủ chúng con thành tâm sửa biện hương hoa phẩm vật, nghi lễ cung trần, dâng lên trước án.
 
 Cúng dâng Phật Thánh, dâng hiến Tôn Thần, đốt nén tâm hương dốc lòng bái thỉnh. Chúng con kính mời ngài Cựu niên Đương cai, ngài Tân niên Đương cai Thái tuế chí đức Tôn Thần, ngài Bản cảnh Thành hoàng chư vị đại vương, ngài bản xứ Thần linh Thổ địa, Phúc đức chính thần, các ngài Ngũ phương, Ngũ thổ, Long mạch Tài thần, các bản gia Táo quân và chư vị Thần linh cai quản ở trong xứ này, cúi xin giáng lâm trước án thụ hưởng lễ vật.
 
-Nguyện cho tín chủ: Minh niên khang thái, trú dạ cát tường, độ cho chúng con mọi duyên thuận lợi, công việc hanh thông. Người người được chữ bình an, tháng ngày được hưởng phần lợi lộc. Âm phù dương trợ, sở nguyện tòng tâm.
+Nguyện cho gia chủ: Minh niên khang thái, trú dạ cát tường, độ cho chúng con mọi duyên thuận lợi, công việc hanh thông. Người người được chữ bình an, tháng ngày được hưởng phần lợi lộc. Âm phù dương trợ, sở nguyện tòng tâm.
 
 Bốn mùa không hạn ách nào xâm, tám tiết có điềm lành tiếp ứng.
 
-Tín chủ lại kính mời các vị vong linh tiền chủ, hậu chủ ở trong đất này cùng về hâm hưởng, xin ban cho sức khỏe dồi dào, vạn sự tốt lành.
+Gia chủ lại kính mời các vị vong linh tiền chủ, hậu chủ ở trong đất này cùng về hâm hưởng, xin ban cho sức khỏe dồi dào, vạn sự tốt lành.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám phù hộ độ trì.
 
@@ -274,13 +274,13 @@ Con kính lạy ngài Đông Trù Tư Mệnh Táo Phủ Thần Quân.
 Con kính lạy các ngài Thần linh, Thổ địa cai quản trong xứ này.
 Con kính lạy chư gia tiên Cao Tằng Tổ Khảo, Cao Tằng Tổ Tỷ, Tổ Tiên nội ngoại họ...
 
-Tín chủ (chúng) con là:..............................................
+Gia chủ (chúng) con là:..............................................
 Ngụ tại:......................................................................
 
 Hôm nay là ngày... tháng... năm... âm lịch, chính ngày húy nhật của:
 ............................. (ghi rõ tên, vai vế: cụ ông/cụ bà/cha/mẹ...)
 
-Thiết nghĩ ngày giỗ chí thiêng, lòng con bồi hồi nhớ thương. Nay nhân ngày húy kỵ, tín chủ con thành tâm sắm sửa hương hoa, lễ vật, kim ngân, trà quả, đốt nén tâm hương dâng lên trước án.
+Thiết nghĩ ngày giỗ chí thiêng, lòng con bồi hồi nhớ thương. Nay nhân ngày húy kỵ, gia chủ con thành tâm sắm sửa hương hoa, lễ vật, kim ngân, trà quả, đốt nén tâm hương dâng lên trước án.
 
 Kính mời hương linh:......................................................
 Húy kỵ năm:.................................................................
@@ -288,7 +288,7 @@ Mộ phần táng tại:........................................................
 
 Cùng các cụ Tổ Khảo, Tổ Tỷ, chư vị Hương linh gia tiên nội ngoại họ..., cúi xin thương xót con cháu, linh thiêng giáng về linh sàng, chứng giám lòng thành, thụ hưởng lễ vật.
 
-Tín chủ con kính mời các cụ Tiền chủ, Hậu chủ, vong linh ngụ tại nhà này, đất này cùng về hâm hưởng.
+Gia chủ con kính mời các cụ Tiền chủ, Hậu chủ, vong linh ngụ tại nhà này, đất này cùng về hâm hưởng.
 
 Cúi xin các ngài, hương linh phù hộ độ trì cho con cháu mạnh khỏe, mọi sự bình an, gia đạo hưng long, vạn sự như ý.
 
@@ -325,17 +325,17 @@ Nam mô A Di Đà Phật! (3 lần, vái 3 vái)''',
 Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.
 Con kính lạy Tổ tiên nội ngoại và chư vị Hương linh.
 
-Tín chủ chúng con là:......................................................
+Gia chủ chúng con là:......................................................
 Ngụ tại:.............................................................................
 
-Hôm nay là ngày Rằm tháng 7 năm... âm lịch, tiết Vu Lan báo hiếu, gặp tiết Trung Nguyên, chúng con cảm nghĩ thâm ân của Tổ tiên đã sinh thành dưỡng dục, công lao như trời biển, nay nhân tiết Vu Lan, tín chủ con thành tâm sửa biện hương hoa, lễ vật và các thứ cúng dâng bày lên trước án.
+Hôm nay là ngày Rằm tháng 7 năm... âm lịch, tiết Vu Lan báo hiếu, gặp tiết Trung Nguyên, chúng con cảm nghĩ thâm ân của Tổ tiên đã sinh thành dưỡng dục, công lao như trời biển, nay nhân tiết Vu Lan, gia chủ con thành tâm sửa biện hương hoa, lễ vật và các thứ cúng dâng bày lên trước án.
 
 Chúng con thành tâm kính mời:
 Các cụ Cao Tằng Tổ Khảo, Cao Tằng Tổ Tỷ, Bá Thúc Đệ Huynh, Cô Di Tỷ Muội và tất cả các Hương hồn trong nội tộc, ngoại tộc của họ.........
 
 Cúi xin các vị thương xót cháu con, linh thiêng hiện về, chứng giám lòng thành, thụ hưởng lễ vật, phù hộ cho con cháu khỏe mạnh bình an, lộc tài vượng tiến, vạn sự tốt lành, gia đạo hưng long, hướng về chính giáo.
 
-Tín chủ con lại kính mời các vị vong linh y thảo phụ mộc, phảng phất ở đất này, nhân lễ Vu Lan giáng lâm án tọa, chiêm ngưỡng tôn thần, hâm hưởng lễ vật.
+Gia chủ con lại kính mời các vị vong linh y thảo phụ mộc, phảng phất ở đất này, nhân lễ Vu Lan giáng lâm án tọa, chiêm ngưỡng tôn thần, hâm hưởng lễ vật.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.
 
@@ -374,7 +374,7 @@ Nam mô A Di Đà Phật! (3 lần)''',
 
 Hôm nay là ngày... tháng... năm...
 
-Tín chủ con là:............................................................
+Gia chủ con là:............................................................
 Ngụ tại:......................................................................
 
 Thành tâm dâng lễ bạc cùng sớ trạng (nếu có) lên cửa Mười phương Thường trụ Tam Bảo.
@@ -393,7 +393,7 @@ Nguyện xin chư vị, chấp kỳ lễ bạc, tâm thành (sớ trạng) chứ
 
 Chúng con người phàm trần tục lầm lỗi còn nhiều. Cúi mong Phật, Thánh từ bi đại xá cho con (và gia đình) được tai qua nạn khỏi, mọi sự tốt lành, sở cầu như ý, sở nguyện tòng tâm.
 
-Tín chủ chúng con lễ bạc tâm thành, cúi xin được phù hộ độ trì.
+Gia chủ chúng con lễ bạc tâm thành, cúi xin được phù hộ độ trì.
 
 Nam mô A Di Đà Phật! (3 lần, lễ 3 lễ)''',
       huongDanDoc: 'Khi vào chùa, đầu tiên lễ ban Tam Bảo (chính điện), sau đó mới đến ban Đức Ông, Đức Thánh Hiền. Lễ 3 lễ (lạy 3 lạy) khi xong. Đi chân trần hoặc đi tất khi vào chính điện.',
@@ -426,7 +426,7 @@ Kính lạy Đức Ông Tu Đạt Tôn Giả, Thập Bát Long Thần, Già Lam 
 
 Hôm nay là ngày... tháng... năm...
 
-Tín chủ con là:.................................................................
+Gia chủ con là:.................................................................
 Ngụ tại:..............................................................................
 
 Trước điện Đức Ông, thành tâm kính lễ, hiến dâng phẩm vật, kim ngân tịnh tài, chúng con tâu lên Ngài Tu Đạt Tôn Giả từ cảnh Trời cao soi xét.
@@ -720,14 +720,14 @@ Mộ phần táng tại:.....................................................
 
 Hôm nay là ngày... tháng Chạp năm... âm lịch.
 
-Tín chủ con là:..........................................................
+Gia chủ con là:..........................................................
 Ngụ tại:......................................................................
 
-Nhân tiết cuối năm, tín chủ chúng con sắm sửa lễ vật, hương hoa kính dâng các vị Thần linh cai quản nơi này. Trước án kính lễ, cúi xin các vị thương xót cho phép chúng con sửa sang phần mộ, dâng hương cúng tế.
+Nhân tiết cuối năm, gia chủ chúng con sắm sửa lễ vật, hương hoa kính dâng các vị Thần linh cai quản nơi này. Trước án kính lễ, cúi xin các vị thương xót cho phép chúng con sửa sang phần mộ, dâng hương cúng tế.
 
 Chúng con kính mời hương linh của:............... cùng các bậc tổ tiên đã khuất nội ngoại họ... linh thiêng hiện về, chứng giám lòng thành.
 
-Sau khi dọn dẹp, sửa sang phần mộ, tín chủ chúng con xin thắp nén tâm hương, kính cẩn dâng lên các cụ. Cầu mong các cụ phù hộ độ trì cho con cháu năm mới được mạnh khỏe, bình an, vạn sự tốt lành, gia đạo hưng long.
+Sau khi dọn dẹp, sửa sang phần mộ, gia chủ chúng con xin thắp nén tâm hương, kính cẩn dâng lên các cụ. Cầu mong các cụ phù hộ độ trì cho con cháu năm mới được mạnh khỏe, bình an, vạn sự tốt lành, gia đạo hưng long.
 
 Chúng con lễ bạc tâm thành, cúi xin chứng giám phù hộ độ trì.
 
@@ -766,16 +766,16 @@ Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.
 Con kính lạy Quan Đương niên.
 Con kính lạy các Tôn thần bản xứ.
 
-Tín chủ (chúng) con là:............................................
+Gia chủ (chúng) con là:............................................
 Ngụ tại:.......................................................................
 
 Hôm nay là ngày... tháng... năm... (chọn ngày tốt - hoàng đạo).
 
-Tín chủ con thành tâm sửa biện hương hoa lễ vật và các thứ cúng dâng, bày trước án. Vì tín chủ con khởi tạo... (nhà mới / chuyển về nhà mới) cất nóc / chuyển nhà tại địa chỉ:......................
+Gia chủ con thành tâm sửa biện hương hoa lễ vật và các thứ cúng dâng, bày trước án. Vì gia chủ con khởi tạo... (nhà mới / chuyển về nhà mới) cất nóc / chuyển nhà tại địa chỉ:......................
 
 Ngôi dương cơ trú trạch để làm nơi cư ngụ cho gia đình con cháu. Nay chọn được ngày lành tháng tốt, kính cáo chư vị linh thần, cúi mong soi xét và cho phép được nhập trạch.
 
-Tín chủ con lại xin kính mời các vong linh, Tiền chủ - Hậu chủ ở trong nhà này, đất này xin cùng về đây chiêm ngưỡng tôn thần, thụ hưởng lễ vật, phù trì cho tín chủ con lộc tài vượng tiến, gia đạo hưng long, cháu con được bình an mạnh khỏe.
+Gia chủ con lại xin kính mời các vong linh, Tiền chủ - Hậu chủ ở trong nhà này, đất này xin cùng về đây chiêm ngưỡng tôn thần, thụ hưởng lễ vật, phù trì cho gia chủ con lộc tài vượng tiến, gia đạo hưng long, cháu con được bình an mạnh khỏe.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.
 

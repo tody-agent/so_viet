@@ -9,13 +9,28 @@ import '../../data/datasources/van_khan_data.dart';
 import '../../data/datasources/so_templates_data.dart';
 import '../../data/models/van_khan.dart';
 import '../../data/models/so_template.dart';
+import '../../data/models/lich_cung.dart';
 import '../../l10n/app_localizations.dart';
 import '../providers/lich_am_provider.dart';
 import '../providers/settings_provider.dart';
+import '../providers/lich_cung_provider.dart';
 import '../widgets/lunar_month_grid.dart';
 
-class LichAmScreen extends StatelessWidget {
+class LichAmScreen extends StatefulWidget {
   const LichAmScreen({super.key});
+
+  @override
+  State<LichAmScreen> createState() => _LichAmScreenState();
+}
+
+class _LichAmScreenState extends State<LichAmScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      context.read<LichCungProvider>().loadAllSchedules();
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -26,7 +41,11 @@ class LichAmScreen extends StatelessWidget {
 
     final info = provider.currentLunarInfo;
     final leTiet = provider.leTietToday;
+    final holidaysToday = LunarCalendarUtil.getHolidaysForDate(provider.selectedDate);
     final vias = LunarCalendarUtil.getNgayViaInMonth(info.lunarMonth);
+    final upcomingHolidays = LunarCalendarUtil.getUpcomingHolidays(DateTime.now(), count: 7);
+    final allSchedules = context.watch<LichCungProvider>().allSchedules;
+
 
     // Danh sách các nhu cầu trạch cát
     final nhuCaus = [
@@ -105,7 +124,7 @@ class LichAmScreen extends StatelessWidget {
                               style: TextStyle(
                                 fontSize: isCaoTuoi ? 18 : 16,
                                 fontWeight: FontWeight.w600,
-                                color: AppColors.primaryDark,
+                                color: AppColors.getPrimary(context),
                               ),
                             ),
                           ),
@@ -138,16 +157,16 @@ class LichAmScreen extends StatelessWidget {
                                 provider.setSelectedNhuCau(nc.key);
                               }
                             },
-                            selectedColor: AppColors.primary,
+                            selectedColor: AppColors.getPrimary(context),
                             labelStyle: TextStyle(
-                              color: isSelected ? Colors.white : AppColors.textDark,
+                              color: isSelected ? Colors.white : AppColors.getTextDark(context),
                               fontSize: isCaoTuoi ? 15 : 12,
                               fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                             ),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(20),
                               side: BorderSide(
-                                color: isSelected ? AppColors.secondary : AppColors.secondary.withOpacity(0.3),
+                                color: isSelected ? AppColors.getSecondary(context) : AppColors.getSecondary(context).withOpacity(0.3),
                               ),
                             ),
                           ),
@@ -160,9 +179,9 @@ class LichAmScreen extends StatelessWidget {
                   // 3. Lưới lịch tháng
                   Container(
                     decoration: BoxDecoration(
-                      color: AppColors.surface,
+                      color: AppColors.getSurface(context),
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: AppColors.secondary.withOpacity(0.3)),
+                      border: Border.all(color: AppColors.getSecondary(context).withOpacity(0.3)),
                     ),
                     padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 8),
                     child: LunarMonthGrid(
@@ -178,9 +197,9 @@ class LichAmScreen extends StatelessWidget {
                   Container(
                     width: double.infinity,
                     decoration: BoxDecoration(
-                      color: AppColors.surface,
+                      color: AppColors.getSurface(context),
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: AppColors.secondary, width: 1.5),
+                      border: Border.all(color: AppColors.getSecondary(context), width: 1.5),
                     ),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -188,9 +207,9 @@ class LichAmScreen extends StatelessWidget {
                         // Header ngày
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-                          decoration: const BoxDecoration(
-                            color: AppColors.primary,
-                            borderRadius: BorderRadius.only(
+                          decoration: BoxDecoration(
+                            color: AppColors.getPrimary(context),
+                            borderRadius: const BorderRadius.only(
                               topLeft: Radius.circular(14),
                               topRight: Radius.circular(14),
                             ),
@@ -244,15 +263,32 @@ class LichAmScreen extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              // Lễ tiết đặc biệt
-                              if (leTiet != null) ...[
-                                Text(
-                                  '🎊 Lễ tiết: $leTiet',
-                                  style: TextStyle(
-                                    fontSize: isCaoTuoi ? 16 : 14,
-                                    fontWeight: FontWeight.bold,
-                                    color: AppColors.primaryLight,
-                                  ),
+                              // Lễ hội & Ngày vía trong ngày
+                              if (holidaysToday.isNotEmpty) ...[
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: holidaysToday.map((h) {
+                                    final isMajor = LunarCalendarUtil.getLeTietName(info.lunarDay, info.lunarMonth) == h;
+                                    return Padding(
+                                      padding: const EdgeInsets.only(bottom: 8.0),
+                                      child: Row(
+                                        children: [
+                                          Text(isMajor ? '🏮' : '🪷', style: const TextStyle(fontSize: 16)),
+                                          const SizedBox(width: 6),
+                                          Expanded(
+                                            child: Text(
+                                              h,
+                                              style: TextStyle(
+                                                fontSize: isCaoTuoi ? 16 : 14,
+                                                fontWeight: FontWeight.bold,
+                                                color: isMajor ? Colors.red.shade800 : AppColors.getPrimary(context),
+                                              ),
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    );
+                                  }).toList(),
                                 ),
                                 const SizedBox(height: 10),
                               ],
@@ -261,19 +297,19 @@ class LichAmScreen extends StatelessWidget {
                               Row(
                                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                                 children: [
-                                  _canChiBox(l10n.calendarCanChiDay, info.canChiNgay, isCaoTuoi),
-                                  _canChiBox(l10n.calendarCanChiMonth, info.canChiThang, isCaoTuoi),
-                                  _canChiBox(l10n.calendarYear('').replaceAll(': ', ''), info.canChiNam, isCaoTuoi),
+                                  _canChiBox(context, l10n.calendarCanChiDay, info.canChiNgay, isCaoTuoi),
+                                  _canChiBox(context, l10n.calendarCanChiMonth, info.canChiThang, isCaoTuoi),
+                                  _canChiBox(context, l10n.calendarYear('').replaceAll(': ', ''), info.canChiNam, isCaoTuoi),
                                 ],
                               ),
                               const SizedBox(height: 12),
 
                               if (info.tietKhi.isNotEmpty) ...[
-                                _infoRow(l10n.calendarTietKhi, info.tietKhi, Icons.cloud_outlined, isCaoTuoi),
+                                _infoRow(context, l10n.calendarTietKhi, info.tietKhi, Icons.cloud_outlined, isCaoTuoi),
                                 const SizedBox(height: 8),
                               ],
 
-                              _infoRow(l10n.calendarTrachCatTitle, trachCatReason, Icons.info_outline, isCaoTuoi,
+                              _infoRow(context, l10n.calendarTrachCatTitle, trachCatReason, Icons.info_outline, isCaoTuoi,
                                   textColor: isGood ? Colors.green.shade800 : Colors.red.shade800),
                               const SizedBox(height: 12),
 
@@ -283,7 +319,7 @@ class LichAmScreen extends StatelessWidget {
                                 style: TextStyle(
                                   fontSize: isCaoTuoi ? 15 : 13,
                                   fontWeight: FontWeight.bold,
-                                  color: AppColors.textDark,
+                                  color: AppColors.getTextDark(context),
                                 ),
                               ),
                               const SizedBox(height: 6),
@@ -292,13 +328,13 @@ class LichAmScreen extends StatelessWidget {
                                 runSpacing: 6,
                                 children: gioHoangDaos.map((h) {
                                   return Chip(
-                                    backgroundColor: AppColors.secondary.withOpacity(0.12),
+                                    backgroundColor: AppColors.getSecondary(context).withOpacity(0.12),
                                     label: Text(h),
-                                    side: const BorderSide(color: AppColors.secondary),
+                                    side: BorderSide(color: AppColors.getSecondary(context)),
                                     labelStyle: TextStyle(
                                       fontSize: isCaoTuoi ? 13 : 11,
                                       fontWeight: FontWeight.w600,
-                                      color: AppColors.primaryDark,
+                                      color: AppColors.getPrimary(context),
                                     ),
                                     padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 0),
                                   );
@@ -315,7 +351,7 @@ class LichAmScreen extends StatelessWidget {
                                 style: TextStyle(
                                   fontSize: isCaoTuoi ? 15 : 13,
                                   fontWeight: FontWeight.bold,
-                                  color: AppColors.primaryDark,
+                                  color: AppColors.getPrimary(context),
                                 ),
                               ),
                               const SizedBox(height: 8),
@@ -323,7 +359,7 @@ class LichAmScreen extends StatelessWidget {
                               if (relatedVanKhanIds.isEmpty && relatedSoIds.isEmpty)
                                 Text(
                                   l10n.calendarCrossNoLiturgy,
-                                  style: const TextStyle(fontStyle: FontStyle.italic, color: AppColors.textLight),
+                                  style: TextStyle(fontStyle: FontStyle.italic, color: AppColors.getTextLight(context)),
                                 )
                               else ...[
                                 if (relatedVanKhanIds.isNotEmpty) ...[
@@ -331,7 +367,7 @@ class LichAmScreen extends StatelessWidget {
                                     l10n.calendarCrossPrayerLabel,
                                     style: TextStyle(
                                         fontSize: isCaoTuoi ? 13 : 11,
-                                        color: AppColors.textMedium,
+                                        color: AppColors.getTextMedium(context),
                                         fontWeight: FontWeight.bold),
                                   ),
                                   const SizedBox(height: 4),
@@ -353,14 +389,14 @@ class LichAmScreen extends StatelessWidget {
                                     if (vk.noiDung.isEmpty) return const SizedBox.shrink();
                                     return Card(
                                       margin: const EdgeInsets.only(bottom: 6),
-                                      color: AppColors.surfaceVariant.withOpacity(0.4),
+                                      color: AppColors.getSurfaceVariant(context).withOpacity(0.4),
                                       child: ListTile(
                                         dense: true,
                                         title: Text(vk.tenBai,
                                             style: TextStyle(
                                                 fontSize: isCaoTuoi ? 14 : 12, fontWeight: FontWeight.w600)),
                                         trailing:
-                                            const Icon(Icons.menu_book_rounded, size: 18, color: AppColors.primary),
+                                            Icon(Icons.menu_book_rounded, size: 18, color: AppColors.getPrimary(context)),
                                         onTap: () {
                                           context.push('/van-khan-detail', extra: vk);
                                         },
@@ -375,7 +411,7 @@ class LichAmScreen extends StatelessWidget {
                                     l10n.calendarCrossSoLabel,
                                     style: TextStyle(
                                         fontSize: isCaoTuoi ? 13 : 11,
-                                        color: AppColors.textMedium,
+                                        color: AppColors.getTextMedium(context),
                                         fontWeight: FontWeight.bold),
                                   ),
                                   const SizedBox(height: 4),
@@ -396,7 +432,7 @@ class LichAmScreen extends StatelessWidget {
                                     if (template.noiDungHanViet.isEmpty) return const SizedBox.shrink();
                                     return Card(
                                       margin: const EdgeInsets.only(bottom: 6),
-                                      color: AppColors.surfaceVariant.withOpacity(0.4),
+                                      color: AppColors.getSurfaceVariant(context).withOpacity(0.4),
                                       child: ListTile(
                                         dense: true,
                                         title: Text(template.tenSo,
@@ -407,7 +443,7 @@ class LichAmScreen extends StatelessWidget {
                                             maxLines: 1,
                                             overflow: TextOverflow.ellipsis),
                                         trailing:
-                                            const Icon(Icons.edit_note_rounded, size: 22, color: AppColors.secondaryDark),
+                                            Icon(Icons.edit_note_rounded, size: 22, color: AppColors.getSecondary(context)),
                                         onTap: () {
                                           provider.prefillSo(soId, provider.selectedDate);
                                           ScaffoldMessenger.of(context).showSnackBar(
@@ -429,28 +465,168 @@ class LichAmScreen extends StatelessWidget {
                       ],
                     ),
                   ),
-                  if (vias.isNotEmpty) ...[
-                    const SizedBox(height: 20),
-                    Align(
-                      alignment: Alignment.centerLeft,
-                      child: Text(
-                        l10n.calendarVias,
-                        style: const TextStyle(
-                            fontSize: 16, fontWeight: FontWeight.bold, color: AppColors.primaryDark),
+                  const SizedBox(height: 24),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: Text(
+                      '📅 LỊCH LỄ SẮP TỚI & TRÁNH TRÙNG LỊCH',
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        color: AppColors.getPrimary(context),
                       ),
                     ),
-                    const SizedBox(height: 8),
-                    ...vias.map((v) => Card(
-                          child: ListTile(
-                            leading: CircleAvatar(
-                              backgroundColor: AppColors.secondary.withOpacity(0.2),
-                              child: Text('${v.ngayAm}', style: const TextStyle(fontWeight: FontWeight.bold)),
-                            ),
-                            title: Text(v.tenLe),
-                            subtitle: Text(l10n.calendarViaDetail(v.ngayAm.toString(), info.lunarMonth.toString())),
+                  ),
+                  const SizedBox(height: 10),
+                  if (upcomingHolidays.isEmpty)
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 20),
+                      child: Center(
+                        child: Text(
+                          'Không có ngày lễ nào sắp tới trong 90 ngày tới.',
+                          style: TextStyle(fontStyle: FontStyle.italic, color: AppColors.getTextLight(context)),
+                        ),
+                      ),
+                    )
+                  else
+                    ...upcomingHolidays.map((holiday) {
+                      final clashingRites = allSchedules.where((lc) =>
+                          lc.ngayCung.year == holiday.solarDate.year &&
+                          lc.ngayCung.month == holiday.solarDate.month &&
+                          lc.ngayCung.day == holiday.solarDate.day).toList();
+                      final hasConflict = clashingRites.isNotEmpty;
+
+                      final diff = holiday.solarDate.difference(DateTime(DateTime.now().year, DateTime.now().month, DateTime.now().day)).inDays;
+                      final countdownStr = diff == 0 ? 'Hôm nay' : (diff == 1 ? 'Ngày mai' : 'Còn $diff ngày');
+
+                      final isMajor = holiday.isMajorFestival;
+                      final holidayIcon = isMajor ? '🏮' : '🪷';
+
+                      return Card(
+                        margin: const EdgeInsets.only(bottom: 10),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(12),
+                          side: BorderSide(
+                            color: hasConflict 
+                                ? Colors.red.shade300 
+                                : AppColors.getSecondary(context).withOpacity(0.3),
+                            width: hasConflict ? 1.5 : 1.0,
                           ),
-                        )),
-                  ],
+                        ),
+                        child: Padding(
+                          padding: const EdgeInsets.all(12.0),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Row(
+                                children: [
+                                  Text(holidayIcon, style: const TextStyle(fontSize: 22)),
+                                  const SizedBox(width: 8),
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          holiday.holidayNames.join(', '),
+                                          style: TextStyle(
+                                            fontWeight: FontWeight.bold,
+                                            fontSize: isCaoTuoi ? 16 : 14,
+                                            color: isMajor ? Colors.red.shade900 : AppColors.getTextDark(context),
+                                          ),
+                                        ),
+                                        const SizedBox(height: 2),
+                                        Text(
+                                          'Dương lịch: ${DateFormat('dd/MM/yyyy').format(holiday.solarDate)} - Âm lịch: Ngày ${holiday.lunarDay} tháng ${holiday.lunarMonth}',
+                                          style: TextStyle(
+                                            fontSize: isCaoTuoi ? 13 : 11,
+                                            color: AppColors.getTextMedium(context),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                                    decoration: BoxDecoration(
+                                      color: diff == 0 
+                                          ? Colors.orange.shade800 
+                                          : (isMajor ? Colors.red.shade100 : Colors.amber.shade100),
+                                      borderRadius: BorderRadius.circular(8),
+                                    ),
+                                    child: Text(
+                                      countdownStr,
+                                      style: TextStyle(
+                                        fontSize: 10,
+                                        fontWeight: FontWeight.bold,
+                                        color: diff == 0 
+                                            ? Colors.white 
+                                            : (isMajor ? Colors.red.shade900 : Colors.amber.shade900),
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              if (hasConflict)
+                                Container(
+                                  margin: const EdgeInsets.only(top: 8),
+                                  padding: const EdgeInsets.all(8),
+                                  decoration: BoxDecoration(
+                                    color: Colors.red.shade50,
+                                    borderRadius: BorderRadius.circular(8),
+                                    border: Border.all(color: Colors.red.shade200),
+                                  ),
+                                  child: Row(
+                                    children: [
+                                      const Icon(Icons.warning_amber_rounded, color: Colors.red, size: 16),
+                                      const SizedBox(width: 6),
+                                      Expanded(
+                                        child: Text(
+                                          'Trùng: ' + clashingRites.map((r) => '${r.hoTenChu ?? "Gia chủ"} (${r.ghiChu ?? "Khóa lễ"})').join(', '),
+                                          style: TextStyle(
+                                            color: Colors.red.shade900,
+                                            fontSize: 11,
+                                            fontWeight: FontWeight.w600,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              const SizedBox(height: 8),
+                              Row(
+                                mainAxisAlignment: MainAxisAlignment.end,
+                                children: [
+                                  TextButton.icon(
+                                    icon: const Icon(Icons.calendar_month, size: 16),
+                                    label: const Text('Xem ngày', style: TextStyle(fontSize: 12)),
+                                    onPressed: () {
+                                      provider.setDate(holiday.solarDate);
+                                    },
+                                  ),
+                                  const SizedBox(width: 8),
+                                  ElevatedButton.icon(
+                                    icon: const Icon(Icons.edit_note, size: 16),
+                                    label: const Text('Soạn sớ dâng lễ', style: TextStyle(fontSize: 12)),
+                                    style: ElevatedButton.styleFrom(
+                                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
+                                    ),
+                                    onPressed: () {
+                                      provider.prefillSo('so_001', holiday.solarDate);
+                                      ScaffoldMessenger.of(context).showSnackBar(
+                                        SnackBar(
+                                          content: Text('Đã chọn ngày cúng là: ${DateFormat('dd/MM/yyyy').format(holiday.solarDate)}'),
+                                          duration: const Duration(seconds: 2),
+                                        ),
+                                      );
+                                    },
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    }),
                 ],
               ),
             ),
@@ -460,23 +636,23 @@ class LichAmScreen extends StatelessWidget {
     );
   }
 
-  Widget _canChiBox(String label, String value, bool isCaoTuoi) {
+  Widget _canChiBox(BuildContext context, String label, String value, bool isCaoTuoi) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       decoration: BoxDecoration(
-        color: AppColors.surfaceVariant.withOpacity(0.5),
+        color: AppColors.getSurfaceVariant(context).withOpacity(0.5),
         borderRadius: BorderRadius.circular(8),
       ),
       child: Column(
         children: [
-          Text(label, style: TextStyle(fontSize: isCaoTuoi ? 12 : 10, color: AppColors.textLight)),
+          Text(label, style: TextStyle(fontSize: isCaoTuoi ? 12 : 10, color: AppColors.getTextLight(context))),
           const SizedBox(height: 2),
           Text(
             value,
             style: TextStyle(
               fontSize: isCaoTuoi ? 15 : 13,
               fontWeight: FontWeight.bold,
-              color: AppColors.textDark,
+              color: AppColors.getTextDark(context),
             ),
           ),
         ],
@@ -484,18 +660,18 @@ class LichAmScreen extends StatelessWidget {
     );
   }
 
-  Widget _infoRow(String label, String value, IconData icon, bool isCaoTuoi, {Color? textColor}) {
+  Widget _infoRow(BuildContext context, String label, String value, IconData icon, bool isCaoTuoi, {Color? textColor}) {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Icon(icon, size: isCaoTuoi ? 20 : 16, color: AppColors.primary),
+        Icon(icon, size: isCaoTuoi ? 20 : 16, color: AppColors.getPrimary(context)),
         const SizedBox(width: 6),
         Text(
           '$label: ',
           style: TextStyle(
             fontSize: isCaoTuoi ? 14 : 12,
             fontWeight: FontWeight.bold,
-            color: AppColors.textMedium,
+            color: AppColors.getTextMedium(context),
           ),
         ),
         Expanded(
@@ -504,7 +680,7 @@ class LichAmScreen extends StatelessWidget {
             style: TextStyle(
               fontSize: isCaoTuoi ? 14 : 12,
               fontWeight: FontWeight.w600,
-              color: textColor ?? AppColors.textDark,
+              color: textColor ?? AppColors.getTextDark(context),
             ),
           ),
         ),

@@ -9,7 +9,7 @@ class AppLocalizationsVi extends AppLocalizations {
   AppLocalizationsVi([String locale = 'vi']) : super(locale);
 
   @override
-  String get appName => 'Sớ Việt Cổ Truyền';
+  String get appName => 'Văn Khấn Vũ Minh';
 
   @override
   String get navHome => 'Đàn Lễ';
@@ -27,7 +27,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get navFamily => 'Gia Đình - Gia Tiên';
 
   @override
-  String get navCustomers => 'Danh Bạ Tín Chủ';
+  String get navCustomers => 'Danh Bạ Gia Chủ';
 
   @override
   String get titleSettings => 'Cài Đặt Đàn Lễ';
@@ -66,7 +66,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get descUsageModeThayCung =>
-      'Giao diện đầy đủ, quản lý bách gia tín chủ và in sớ nhanh chóng.';
+      'Giao diện đầy đủ, quản lý bách gia gia chủ và in sớ nhanh chóng.';
 
   @override
   String get labelDisplayMode => 'Màu sắc giao diện';
@@ -211,11 +211,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get onboard3Desc =>
-      'Chỉ cần ghi thông tin tín chủ, ứng dụng tự viết sớ điệp theo cổ luật và xuất PDF để ấn tống.';
+      'Chỉ cần ghi thông tin gia chủ, ứng dụng tự viết sớ điệp theo cổ luật và xuất PDF để ấn tống.';
 
   @override
   String get onboard3Voice =>
-      'Để lập sớ khấn, bách gia chỉ cần nhập danh tính, bản mệnh tín chủ và gia cảnh. Hệ thống sẽ tự thiết lập sớ điệp theo khuôn mẫu truyền thống cổ xưa.';
+      'Để lập sớ khấn, bách gia chỉ cần nhập danh tính, bản mệnh gia chủ và gia cảnh. Hệ thống sẽ tự thiết lập sớ điệp theo khuôn mẫu truyền thống cổ xưa.';
 
   @override
   String get onboard4Title => 'Thính nghe trì tụng';
@@ -431,14 +431,14 @@ class AppLocalizationsVi extends AppLocalizations {
   String get custGiaQuyen => 'Gia quyến';
 
   @override
-  String get custThayCung => 'Tín chủ';
+  String get custThayCung => 'Gia chủ';
 
   @override
-  String get petitionCustLabel => 'Tín chủ';
+  String get petitionCustLabel => 'Gia chủ';
 
   @override
   String get petitionCustEmpty =>
-      'Chưa có tín chủ trong danh bạ. Bạn vẫn có thể nhập tay thông tin tín chủ để tạo sớ.';
+      'Chưa có gia chủ trong danh bạ. Bạn vẫn có thể nhập tay thông tin gia chủ để tạo sớ.';
 
   @override
   String petitionFamilySelect(String selected, String total) {
@@ -452,7 +452,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get petitionDeselectAll => 'Bỏ chọn tất cả';
 
   @override
-  String get petitionFormHoTen => 'Họ và tên tín chủ *';
+  String get petitionFormHoTen => 'Họ và tên gia chủ *';
 
   @override
   String get petitionFormNamSinh => 'Năm sinh / tuổi *';
@@ -499,7 +499,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Tên hương linh hoặc đối tượng cúng lễ';
 
   @override
-  String get petitionFormHoTenError => 'Kính xin nhập họ tên tín chủ';
+  String get petitionFormHoTenError => 'Kính xin nhập họ tên gia chủ';
 
   @override
   String get petitionFormNamSinhError => 'Kính xin nhập năm sinh hoặc tuổi';
@@ -512,7 +512,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Kính xin nhập danh tính người nhận lễ';
 
   @override
-  String get petitionTitleChonTinChu => '0. Chọn tín chủ';
+  String get petitionTitleChonTinChu => '0. Chọn gia chủ';
 
   @override
   String get petitionTitleChonLoaiSo => '1. Chọn loại sớ';
@@ -528,7 +528,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get petitionActionPreview => 'XEM TRƯỚC SỚ';
 
   @override
-  String get petitionActionPreviewThayCung => 'XEM TRƯỚC SỚ CHO TÍN CHỦ';
+  String get petitionActionPreviewThayCung => 'XEM TRƯỚC SỚ CHO GIA CHỦ';
 
   @override
   String get petitionNoMembers => 'Chưa có thành viên nào.';
@@ -544,7 +544,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get petitionHintSelectPrompt =>
-      'Mẹo: chọn sẵn tín chủ để tự điền họ tên, tuổi và địa chỉ, giúp viết nhiều sớ nhanh hơn.';
+      'Mẹo: chọn sẵn gia chủ để tự điền họ tên, tuổi và địa chỉ, giúp viết nhiều sớ nhanh hơn.';
 
   @override
   String get monthShort => 'Thg';
@@ -681,15 +681,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String totalDevotees(String count) {
-    return 'Tổng: $count tín chủ';
+    return 'Tổng: $count gia chủ';
   }
 
   @override
-  String get emptyDevotees => 'Chưa có thông tin tín chủ';
+  String get emptyDevotees => 'Chưa có thông tin gia chủ';
 
   @override
   String get emptyDevoteesSubtitle =>
-      'Thêm thông tin tín chủ để quản lý và tạo sớ dễ dàng hơn.';
+      'Thêm thông tin gia chủ để quản lý và tạo sớ dễ dàng hơn.';
 
   @override
   String get btnAddNew => 'THÊM NGAY';
@@ -715,7 +715,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get btnCreatePetitionForCustomer => '📜 TẠO SỚ CHO TÍN CHỦ NÀY';
+  String get btnCreatePetitionForCustomer => '📜 TẠO SỚ CHO GIA CHỦ NÀY';
 
   @override
   String titleMembersCount(String count) {
@@ -761,7 +761,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get formScheduleDateTime => 'Ngày giờ làm lễ';
 
   @override
-  String get titleAddDevotee => 'Thêm tín chủ mới';
+  String get titleAddDevotee => 'Thêm gia chủ mới';
 
   @override
   String get titleEditDevotee => 'Cập nhật thông tin';
@@ -807,7 +807,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get formHuongGui => 'Hướng gửi sớ (ví dụ: đầu vu, nghệ vu)';
 
   @override
-  String get formBanKhoanSwitch => 'Tín chủ đã bán khoán tâm linh';
+  String get formBanKhoanSwitch => 'Gia chủ đã bán khoán tâm linh';
 
   @override
   String get formBanKhoanNoi => 'Nơi bán khoán';
@@ -873,7 +873,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String homeUpcomingLabelGiaChu(String name) {
-    return 'Tín chủ: $name';
+    return 'Gia chủ: $name';
   }
 
   @override
@@ -913,7 +913,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get permissionContactsRationale =>
-      'Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên tín chủ hoặc người thân khi lập sớ.';
+      'Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên gia chủ hoặc người thân khi lập sớ.';
 
   @override
   String get permissionContactsDeniedForever =>

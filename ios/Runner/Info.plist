@@ -67,6 +67,6 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>NSContactsUsageDescription</key>
-	<string>Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên tín chủ hoặc người thân khi lập sớ.</string>
+	<string>Ứng dụng cần truy cập danh bạ để giúp bách gia chọn nhanh họ tên gia chủ hoặc người thân khi lập sớ.</string>
 </dict>
 </plist>

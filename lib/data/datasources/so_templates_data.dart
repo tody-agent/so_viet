@@ -43,11 +43,11 @@ Phục dĩ:
 
 Càn khôn vận hóa, nhật nguyệt tuần hoàn.
 Thiên địa vô tư, thường giáng phúc cho người có đức.
-Thần linh hiển thánh, chứng minh tấm lòng thành kính của tín chủ.
+Thần linh hiển thánh, chứng minh tấm lòng thành kính của gia chủ.
 
 Viên hữu:
 
-Việt Nam quốc - {dia_chi} - cư ngụ tín chủ: {ho_ten}.
+Việt Nam quốc - {dia_chi} - cư ngụ gia chủ: {ho_ten}.
 Sinh thời {nam_sinh}, hôm nay là ngày {ngay_lam_le}, thành tâm sắm sửa hương đăng hoa quả, kim ngân tài bảo, kính dâng lên trước án.
 
 Cung duy:
@@ -60,7 +60,7 @@ Liệt vị Tổ Khảo Tổ Tỷ chư vị Hương linh.
 
 Phục nguyện:
 
-Tín chủ con cùng toàn gia quyến:
+Gia chủ con cùng toàn gia quyến:
 {muc_dich}
 
 Cẩu vọng chư vị Tôn Thần từ bi gia hộ:
@@ -72,7 +72,7 @@ Cẩu vọng chư vị Tôn Thần từ bi gia hộ:
 Cẩn sớ.
 
 Tuế thứ {ngay_lam_le}
-Tín chủ {ho_ten} - cẩn thủ bái thượng.''',
+Gia chủ {ho_ten} - cẩn thủ bái thượng.''',
       noiDungNghiaViet: '''CẨN KÍNH DÂNG SỚ
 
 Ngưỡng vọng:
@@ -81,7 +81,7 @@ Thiên địa công bằng, thường ban phúc cho người có đức.
 Thần linh chứng giám tấm lòng thành kính.
 
 Nay có:
-Tín chủ: {ho_ten}
+Gia chủ: {ho_ten}
 Sinh năm: {nam_sinh}
 Ngụ tại: {dia_chi}
 Hôm nay ngày {ngay_lam_le}, thành tâm sắm sửa hương hoa lễ vật, kính dâng trước án.
@@ -104,7 +104,7 @@ Cầu mong:
 
 Cẩn dâng sớ.
 Ngày {ngay_lam_le}
-Tín chủ {ho_ten} kính bái.''',
+Gia chủ {ho_ten} kính bái.''',
       placeholders: ['ho_ten', 'nam_sinh', 'dia_chi', 'muc_dich', 'ngay_lam_le'],
       huongDanSuDung:
           'Sớ này dùng trong dịp đầu năm, lễ Tết hoặc khi muốn cầu bình an cho gia đình. Đọc sớ trong lễ cúng, sau đó hóa sớ cùng vàng mã.',
@@ -126,7 +126,7 @@ Người có chính tâm, ắt được thần linh phù hộ.
 Viên hữu:
 
 Việt Nam quốc - {dia_chi}
-Tín chủ: {ho_ten} - sinh {nam_sinh}
+Gia chủ: {ho_ten} - sinh {nam_sinh}
 Năm nay vận hạn chiếu mệnh, tâm bất an, cầu mong giải trừ.
 
 Hôm nay ngày {ngay_lam_le}, thành tâm sắm sửa hương đăng hoa quả, kim ngân vàng mã, kính dâng lên trước án.
@@ -142,7 +142,7 @@ Bản cảnh Thành Hoàng chư vị Đại Vương.
 
 Phục nguyện:
 
-Tín chủ con thành tâm hối lỗi những điều bất thiện đã qua.
+Gia chủ con thành tâm hối lỗi những điều bất thiện đã qua.
 Nay xin chư vị Tôn Thần gia ân:
 {muc_dich}
 
@@ -151,12 +151,12 @@ Nay xin chư vị Tôn Thần gia ân:
 - Tật bệnh khỏi, gia đạo an.
 - Tâm thân thanh tịnh, công việc hanh thông.
 
-Tín chủ con nguyện làm điều thiện, ăn ở hiền lương, không phụ ơn các đấng tôn thần.
+Gia chủ con nguyện làm điều thiện, ăn ở hiền lương, không phụ ơn các đấng tôn thần.
 
 Cẩn sớ.
 
 Tuế thứ {ngay_lam_le}
-Tín chủ {ho_ten} - cẩn thủ bái thượng.''',
+Gia chủ {ho_ten} - cẩn thủ bái thượng.''',
       noiDungNghiaViet: '''SỚ GIẢI HẠN
 
 Ngưỡng vọng:
@@ -165,7 +165,7 @@ Tốt xấu họa phúc, đều do tinh thần định đoạt.
 Người có lòng chính trực, sẽ được thần linh phù hộ.
 
 Nay có:
-Tín chủ: {ho_ten} - sinh năm {nam_sinh}
+Gia chủ: {ho_ten} - sinh năm {nam_sinh}
 Ngụ tại: {dia_chi}
 Năm nay vận hạn chiếu mệnh, tâm không yên, mong được giải trừ.
 
@@ -180,7 +180,7 @@ Kính lạy:
 - Thành Hoàng Bản Cảnh chư vị Đại Vương
 
 Cúi xin chư vị từ bi:
-Tín chủ con thành tâm sám hối những điều chưa tốt đã qua.
+Gia chủ con thành tâm sám hối những điều chưa tốt đã qua.
 Nay xin các Ngài gia ân:
 {muc_dich}
 
@@ -194,7 +194,7 @@ Con nguyện làm việc thiện, sống hiền lương, không phụ ơn các N
 
 Cẩn dâng sớ.
 Ngày {ngay_lam_le}
-Tín chủ {ho_ten} kính bái.''',
+Gia chủ {ho_ten} kính bái.''',
       placeholders: ['ho_ten', 'nam_sinh', 'dia_chi', 'muc_dich', 'ngay_lam_le'],
       huongDanSuDung:
           'Dùng khi gặp năm hạn (Tam Tai, Kim Lâu, Hoang Ốc) hoặc gặp sao xấu (La Hầu, Kế Đô, Thái Bạch). Thường làm lễ dâng sao đầu năm (tháng Giêng) hoặc theo lịch riêng từng sao.',
@@ -216,7 +216,7 @@ Người sống có lòng, kẻ khuất ắt được an.
 Viên hữu:
 
 Việt Nam quốc - {dia_chi}
-Tín chủ: {ho_ten} - sinh {nam_sinh}
+Gia chủ: {ho_ten} - sinh {nam_sinh}
 Hôm nay ngày {ngay_lam_le}, thành tâm sắm sửa hương đăng, hoa quả, kim ngân, kính dâng lên trước án.
 
 Cung duy:
@@ -229,7 +229,7 @@ Chư vị Hộ Pháp Thiện Thần.
 
 Phục nguyện:
 
-Tín chủ con kính cẩn thỉnh cầu chư Phật, chư Bồ Tát từ bi tiếp dẫn hương linh:
+Gia chủ con kính cẩn thỉnh cầu chư Phật, chư Bồ Tát từ bi tiếp dẫn hương linh:
 
 {ten_nguoi}
 {muc_dich}
@@ -241,12 +241,12 @@ Cùng các bậc Tổ Tiên nội ngoại, vong linh oan gia trái chủ, các h
 - Oan trái tiêu trừ, nghiệp chướng giải thoát.
 - Sớm về nơi an lành, hưởng phúc đời đời.
 
-Tín chủ con nguyện làm điều lành, tích phước hồi hướng cho người đã khuất.
+Gia chủ con nguyện làm điều lành, tích phước hồi hướng cho người đã khuất.
 
 Cẩn sớ.
 
 Tuế thứ {ngay_lam_le}
-Tín chủ {ho_ten} - cẩn thủ bái thượng.''',
+Gia chủ {ho_ten} - cẩn thủ bái thượng.''',
       noiDungNghiaViet: '''SỚ CẦU SIÊU
 
 Ngưỡng vọng:
@@ -255,7 +255,7 @@ Phật pháp vô biên, cứu độ vong linh.
 Người sống có lòng, người khuất sẽ được an.
 
 Nay có:
-Tín chủ: {ho_ten} - sinh năm {nam_sinh}
+Gia chủ: {ho_ten} - sinh năm {nam_sinh}
 Ngụ tại: {dia_chi}
 Hôm nay ngày {ngay_lam_le}, thành tâm sắm sửa hương hoa lễ vật, kim ngân, kính dâng lên trước án.
 
@@ -266,7 +266,7 @@ Kính lạy:
 - Đức Địa Tạng Vương Bồ Tát - cứu độ chúng sinh
 - Chư vị Hộ Pháp Thiện Thần
 
-Tín chủ con thành tâm cầu xin chư Phật, chư Bồ Tát từ bi tiếp dẫn hương linh:
+Gia chủ con thành tâm cầu xin chư Phật, chư Bồ Tát từ bi tiếp dẫn hương linh:
 
 {ten_nguoi}
 {muc_dich}
@@ -282,7 +282,7 @@ Con nguyện làm việc thiện, tích phúc hồi hướng cho người đã k
 
 Cẩn dâng sớ.
 Ngày {ngay_lam_le}
-Tín chủ {ho_ten} kính bái.''',
+Gia chủ {ho_ten} kính bái.''',
       placeholders: ['ho_ten', 'nam_sinh', 'dia_chi', 'ten_nguoi', 'muc_dich', 'ngay_lam_le'],
       huongDanSuDung:
           'Dùng trong lễ cầu siêu cho người mới mất (49 ngày, 100 ngày, giỗ đầu, giỗ hết) hoặc lễ Vu Lan, lễ Rằm tháng 7. Thường làm tại chùa với sự chứng minh của chư tăng.',
@@ -387,7 +387,7 @@ Người có tâm thành, ắt gặp duyên lành.
 Viên hữu:
 
 Việt Nam quốc - {dia_chi}
-Tín nữ / Tín chủ: {ho_ten} - sinh {nam_sinh}
+Tín nữ / Gia chủ: {ho_ten} - sinh {nam_sinh}
 Tuổi đã trưởng thành, duyên phận chưa thành.
 
 Hôm nay ngày {ngay_lam_le}, thành tâm sắm sửa hương hoa lễ vật, trầu cau bánh phu thê, kính dâng lên trước án Mẫu.
@@ -419,7 +419,7 @@ Con xin hứa khi nguyện thành sẽ về tạ lễ, làm việc thiện, số
 Cẩn sớ.
 
 Tuế thứ {ngay_lam_le}
-Tín nữ / Tín chủ {ho_ten} - cẩn thủ bái thượng.''',
+Tín nữ / Gia chủ {ho_ten} - cẩn thủ bái thượng.''',
       noiDungNghiaViet: '''SỚ CẦU DUYÊN
 
 Ngưỡng vọng:
@@ -428,7 +428,7 @@ Mẫu Liễu Hạnh hiển thánh, ban phúc trùng phùng.
 Người có tâm thành, ắt gặp duyên lành.
 
 Nay có:
-Tín chủ: {ho_ten} - sinh năm {nam_sinh}
+Gia chủ: {ho_ten} - sinh năm {nam_sinh}
 Ngụ tại: {dia_chi}
 Tuổi đã trưởng thành, duyên phận chưa thành.
 
@@ -457,7 +457,7 @@ Con nguyện sống lương thiện, làm việc thiện, không phụ ơn các 
 
 Cẩn dâng sớ.
 Ngày {ngay_lam_le}
-Tín chủ {ho_ten} kính bái.''',
+Gia chủ {ho_ten} kính bái.''',
       placeholders: ['ho_ten', 'nam_sinh', 'dia_chi', 'muc_dich', 'ngay_lam_le'],
       huongDanSuDung:
           'Dùng tại Chùa Hà, Phủ Tây Hồ, Phủ Dầy. Người chưa kết hôn nên đi cầu duyên vào mùng 1, ngày Rằm hoặc ngày vía Quan Âm (19/2, 19/6, 19/9 âm). Sau khi cầu, giữ tâm thanh tịnh, sống lương thiện.',

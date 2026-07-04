@@ -12,6 +12,8 @@ import '../../data/models/van_khan.dart';
 import '../providers/khach_hang_provider.dart';
 import '../providers/lich_am_provider.dart';
 import '../providers/settings_provider.dart';
+import 'package:go_router/go_router.dart';
+import '../../data/datasources/nghi_le_data.dart';
 
 import '../../l10n/app_localizations.dart';
 import 'teleprompter_screen.dart';
@@ -78,24 +80,30 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
       lunarInfo: lunarInfo,
     );
 
+    // Tìm các nhu cầu liên kết
+    var relatedNhuCaus = LunarCalendarUtil.nhuCauViecList.where(
+      (nc) => nc.vanKhanIds.contains(widget.vanKhan.id),
+    ).toList();
+
+    // Nếu không khớp trực tiếp nhu cầu nào, tự động ánh xạ thông qua phân loại
+    if (relatedNhuCaus.isEmpty) {
+      if (widget.vanKhan.phanLoai == 'gia_tien' || widget.vanKhan.phanLoai == 'tho_cong') {
+        relatedNhuCaus = [LunarCalendarUtil.nhuCauViecList.firstWhere((nc) => nc.key == 'te_tu')];
+      } else if (widget.vanKhan.phanLoai == 'than_tai') {
+        // Link Thần Tài
+        final nc = LunarCalendarUtil.nhuCauViecList.firstWhere((nc) => nc.key == 'te_tu');
+        relatedNhuCaus = [nc];
+      }
+    }
+
+    final relatedTemplates = SoTemplatesData.all.where(
+      (t) => relatedNhuCaus.any((nc) => nc.soTemplateIds.contains(t.id)),
+    ).toList();
+
     return Scaffold(
       appBar: AppBar(
         title: Text(isVi ? 'Văn khấn' : 'Liturgy'),
         actions: [
-          IconButton(
-            icon: const Icon(Icons.chrome_reader_mode_rounded),
-            tooltip: isVi ? 'Đọc khấn & Nhắc chữ' : 'Read & Teleprompter',
-            onPressed: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => TeleprompterScreen(
-                    title: widget.vanKhan.tenBai,
-                    lines: _buildSpeakLines(parsedContent),
-                  ),
-                ),
-              );
-            },
-          ),
           PopupMenuButton<String>(
             icon: const Icon(Icons.more_vert),
             tooltip: isVi ? 'Thao tác khác' : 'Other options',
@@ -109,6 +117,15 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(content: Text(isVi ? 'Đã sao chép văn khấn' : 'Liturgy copied')),
                 );
+              } else if (value == 'xem_ngay_tot') {
+                final lichAm = context.read<LichAmProvider>();
+                if (relatedNhuCaus.isNotEmpty) {
+                  lichAm.setSelectedNhuCau(relatedNhuCaus.first.key);
+                }
+                lichAm.setTabIndex(3); // Tab Lịch âm
+                if (Navigator.of(context).canPop()) {
+                  Navigator.of(context).pop();
+                }
               }
             },
             itemBuilder: (context) => [
@@ -119,6 +136,16 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                     Icon(Icons.text_fields, size: settings.iconSize * 0.8),
                     const SizedBox(width: 8),
                     Text(isVi ? 'Cỡ chữ' : 'Text size'),
+                  ],
+                ),
+              ),
+              PopupMenuItem(
+                value: 'xem_ngay_tot',
+                child: Row(
+                  children: [
+                    Icon(Icons.calendar_month_rounded, size: settings.iconSize * 0.8),
+                    const SizedBox(width: 8),
+                    Text(isVi ? 'Xem ngày tốt' : 'Auspicious Days'),
                   ],
                 ),
               ),
@@ -146,39 +173,118 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
           ),
         ],
       ),
+      bottomNavigationBar: Container(
+        decoration: BoxDecoration(
+          color: Theme.of(context).scaffoldBackgroundColor,
+          border: Border(
+            top: BorderSide(
+              color: AppColors.getSecondary(context).withOpacity(0.3),
+              width: 1,
+            ),
+          ),
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black.withOpacity(0.05),
+              offset: const Offset(0, -2),
+              blurRadius: 4,
+            ),
+          ],
+        ),
+        child: SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            child: Row(
+              children: [
+                Expanded(
+                  child: ElevatedButton.icon(
+                    icon: const Icon(Icons.chrome_reader_mode_rounded, size: 20),
+                    label: Text(isVi ? 'Khấn' : 'Pray'),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: AppColors.getPrimary(context),
+                      foregroundColor: Colors.white,
+                      elevation: 0,
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                    ),
+                    onPressed: () {
+                      Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => TeleprompterScreen(
+                            vanKhan: widget.vanKhan,
+                            initialSelectedGiaChu: _selectedGiaChu,
+                            initialSelectedMemberIds: _selectedMemberIds,
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: OutlinedButton.icon(
+                    icon: const Icon(Icons.edit_note_rounded, size: 20),
+                    label: Text(isVi ? 'Viết sớ' : 'Create Petition'),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: relatedTemplates.isNotEmpty ? AppColors.getPrimary(context) : AppColors.getTextMedium(context),
+                      side: BorderSide(color: relatedTemplates.isNotEmpty ? AppColors.getPrimary(context) : AppColors.getTextMedium(context).withOpacity(0.5)),
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                    ),
+                    onPressed: relatedTemplates.isNotEmpty
+                        ? () {
+                            final template = relatedTemplates.first;
+                            final lichAm = context.read<LichAmProvider>();
+                            lichAm.prefillSo(template.id, DateTime.now());
+                            if (Navigator.of(context).canPop()) {
+                              Navigator.of(context).pop();
+                            }
+                          }
+                        : null,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
       body: SingleChildScrollView(
         padding: EdgeInsets.all(settings.defaultPadding),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              widget.vanKhan.tenBai,
-              style: TextStyle(
-                fontSize: 22 * settings.effectiveTextScale,
-                fontWeight: FontWeight.bold,
-                color: AppColors.getPrimary(context),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(16),
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [AppColors.getPrimary(context), AppColors.getPrimary(context).withOpacity(0.85)],
+                ),
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    widget.vanKhan.tenBai,
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 20 * settings.effectiveTextScale,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    widget.vanKhan.dipDung.join(', '),
+                    style: TextStyle(
+                      color: Colors.white.withOpacity(0.9),
+                      fontSize: 14 * settings.effectiveTextScale,
+                    ),
+                  ),
+                ],
               ),
             ),
-            const SizedBox(height: 8),
-            Wrap(
-              spacing: 6,
-              runSpacing: 6,
-              children: widget.vanKhan.dipDung
-                  .map(
-                    (d) => Chip(
-                      label: Text(
-                        d,
-                        style: TextStyle(fontSize: 11 * settings.effectiveTextScale),
-                      ),
-                      backgroundColor: AppColors.getSecondary(context).withOpacity(0.2),
-                    ),
-                  )
-                  .toList(),
-            ),
-            const SizedBox(height: 12),
+            const SizedBox(height: 16),
             
-            // --- HỘP CHỌN TÍN CHỦ ---
-            _buildTinchuSelectorCard(khachHangProvider, settings),
+            // --- HỘP CHỌN GIA CHỦ ---
+            _buildGiaChuSelectorCard(khachHangProvider, settings),
             const SizedBox(height: 12),
 
             if (settings.voiceEnabled)
@@ -197,13 +303,7 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                 ),
               ),
             const Divider(height: 28),
-            _sectionTitle(isVi ? '🍎 Lễ vật' : '🍎 Offerings', settings),
-            ...widget.vanKhan.leVat.map(
-              (e) => Padding(
-                padding: const EdgeInsets.only(left: 8, bottom: 6),
-                child: Text('• $e', style: TextStyle(fontSize: 15 * settings.effectiveTextScale)),
-              ),
-            ),
+            _section(isVi ? '🍎 Lễ vật' : '🍎 Offerings', widget.vanKhan.leVat, settings),
             const SizedBox(height: 20),
             _sectionTitle(isVi ? '📜 Văn khấn' : '📜 Liturgy Text', settings),
             Container(
@@ -241,24 +341,7 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
               ),
             ),
             const SizedBox(height: 20),
-            _sectionTitle(isVi ? '⚠️ Kiêng kỵ' : '⚠️ Taboos & Prohibitions', settings),
-            ...widget.vanKhan.kiengKy.map(
-              (e) => Padding(
-                padding: const EdgeInsets.only(left: 8, bottom: 6),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text('❌ ', style: TextStyle(fontSize: 14)),
-                    Expanded(
-                      child: Text(
-                        e,
-                        style: TextStyle(fontSize: 14 * settings.effectiveTextScale, height: 1.5),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
+            _section(isVi ? '⚠️ Kiêng kỵ' : '⚠️ Taboos & Prohibitions', widget.vanKhan.kiengKy, settings, color: AppColors.error),
             const SizedBox(height: 20),
             Container(
               padding: const EdgeInsets.all(10),
@@ -280,88 +363,56 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                 ],
               ),
             ),
-            
-            // --- LIÊN KẾT CHÉO SỚ & LỊCH ---
-            ...() {
-              // Tìm các nhu cầu liên kết
-              var relatedNhuCaus = LunarCalendarUtil.nhuCauViecList.where(
-                (nc) => nc.vanKhanIds.contains(widget.vanKhan.id),
-              ).toList();
-
-              // Nếu không khớp trực tiếp nhu cầu nào, tự động ánh xạ thông qua phân loại
-              if (relatedNhuCaus.isEmpty) {
-                if (widget.vanKhan.phanLoai == 'gia_tien' || widget.vanKhan.phanLoai == 'tho_cong') {
-                  relatedNhuCaus = [LunarCalendarUtil.nhuCauViecList.firstWhere((nc) => nc.key == 'te_tu')];
-                } else if (widget.vanKhan.phanLoai == 'than_tai') {
-                  // Link Thần Tài
-                  final nc = LunarCalendarUtil.nhuCauViecList.firstWhere((nc) => nc.key == 'te_tu');
-                  relatedNhuCaus = [nc];
-                }
-              }
-
-              final relatedTemplates = SoTemplatesData.all.where(
-                (t) => relatedNhuCaus.any((nc) => nc.soTemplateIds.contains(t.id)),
-              ).toList();
-
-              return relatedNhuCaus.map((nc) {
-                final ncName = isVi ? nc.ten : (nc.key == 'te_tu' ? 'Worship & Memorial' : nc.ten);
-                return Padding(
-                  padding: const EdgeInsets.only(top: 20.0),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      _sectionTitle(isVi ? '🔗 Liên kết nghi lễ: $ncName' : '🔗 Ritual Link: $ncName', settings),
-                      const SizedBox(height: 4),
-                      Row(
-                        children: [
-                          if (relatedTemplates.isNotEmpty)
-                            Expanded(
-                              child: ElevatedButton.icon(
-                                icon: const Icon(Icons.edit_note_rounded, size: 20),
-                                label: Text(isVi ? 'Tạo sớ dâng lễ' : 'Create Petition'),
-                                style: ElevatedButton.styleFrom(
-                                  backgroundColor: AppColors.getSecondary(context),
-                                  foregroundColor: AppColors.getPrimary(context),
-                                  elevation: 1,
-                                  padding: const EdgeInsets.symmetric(vertical: 12),
-                                ),
-                                onPressed: () {
-                                  final template = relatedTemplates.first;
-                                  final lichAm = context.read<LichAmProvider>();
-                                  lichAm.prefillSo(template.id, DateTime.now());
-                                  if (Navigator.of(context).canPop()) {
-                                    Navigator.of(context).pop();
-                                  }
-                                },
-                              ),
-                            ),
-                          if (relatedTemplates.isNotEmpty) const SizedBox(width: 8),
-                          Expanded(
-                            child: OutlinedButton.icon(
-                              icon: const Icon(Icons.calendar_month_rounded, size: 20),
-                              label: Text(isVi ? 'Xem ngày tốt' : 'Auspicious Days'),
-                              style: OutlinedButton.styleFrom(
-                                foregroundColor: AppColors.getPrimary(context),
-                                side: BorderSide(color: AppColors.getPrimary(context)),
-                                padding: const EdgeInsets.symmetric(vertical: 12),
-                              ),
-                              onPressed: () {
-                                final lichAm = context.read<LichAmProvider>();
-                                lichAm.setSelectedNhuCau(nc.key);
-                                lichAm.setTabIndex(3); // Tab Lịch âm
-                                if (Navigator.of(context).canPop()) {
-                                  Navigator.of(context).pop();
-                                }
-                              },
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
+            // --- NGHI LỄ LIÊN QUAN ---
+            Builder(
+              builder: (context) {
+                final matchingNhuCau = LunarCalendarUtil.nhuCauViecList.firstWhere(
+                  (nc) => nc.vanKhanIds.contains(widget.vanKhan.id),
+                  orElse: () => LunarCalendarUtil.nhuCauViecList.first,
                 );
-              });
-            }(),
+                final relatedNghiLes = NghiLeData.all.where(
+                  (nl) => matchingNhuCau.soTemplateIds.contains(nl.soTemplateId),
+                ).toList();
+
+                if (relatedNghiLes.isEmpty) {
+                  return const SizedBox();
+                }
+
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Divider(height: 32),
+                    Text(
+                      isVi ? '🏯 Hướng dẫn Nghi lễ liên quan' : '🏯 Related Ritual Guides',
+                      style: TextStyle(
+                        fontSize: 16 * settings.effectiveTextScale,
+                        fontWeight: FontWeight.bold,
+                        color: AppColors.getPrimary(context),
+                      ),
+                    ),
+                    const SizedBox(height: 10),
+                    ...relatedNghiLes.map((nl) {
+                      return Card(
+                        margin: const EdgeInsets.only(bottom: 8),
+                        child: ListTile(
+                          leading: const CircleAvatar(
+                            backgroundColor: AppColors.secondary,
+                            foregroundColor: Colors.white,
+                            child: Text('🏯', style: TextStyle(fontSize: 18)),
+                          ),
+                          title: Text(nl.tenNghiLe, style: const TextStyle(fontWeight: FontWeight.w600)),
+                          subtitle: Text(nl.dipCung, maxLines: 1, overflow: TextOverflow.ellipsis),
+                          trailing: const Icon(Icons.chevron_right),
+                          onTap: () {
+                            context.push('/nghi-le-detail', extra: nl);
+                          },
+                        ),
+                      );
+                    }).toList(),
+                  ],
+                );
+              },
+            ),
             const SizedBox(height: 24),
           ],
         ),
@@ -401,7 +452,7 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
     }
   }
 
-  Widget _buildTinchuSelectorCard(KhachHangProvider provider, SettingsProvider settings) {
+  Widget _buildGiaChuSelectorCard(KhachHangProvider provider, SettingsProvider settings) {
     final l10n = AppLocalizations.of(context)!;
     final isVi = l10n.localeName == 'vi';
 
@@ -418,8 +469,8 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
             leading: Icon(Icons.edit_note_rounded, color: AppColors.getPrimary(context), size: 28),
             title: Text(
               _selectedGiaChu != null
-                  ? '${isVi ? "Tín chủ" : "Devotee"}: ${_selectedGiaChu!.hoTenChu}'
-                  : (isVi ? '✍️ Điền thông tin tín chủ' : '✍️ Fill devotee profile'),
+                  ? '${isVi ? "Gia chủ" : "Devotee"}: ${_selectedGiaChu!.hoTenChu}'
+                  : (isVi ? '✍️ Điền thông tin gia chủ' : '✍️ Fill devotee profile'),
               style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.getPrimary(context)),
             ),
             subtitle: Text(
@@ -450,11 +501,36 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                         color: AppColors.warning.withOpacity(0.1),
                         borderRadius: BorderRadius.circular(8),
                       ),
-                      child: Text(
-                        isVi
-                            ? 'Chưa có tín chủ trong danh sách. Vui lòng thêm tín chủ/thành viên ở tab ${settings.isThayCung ? "Tín chủ" : "Gia đình"} để sử dụng.'
-                            : 'No devotees in list. Please add a devotee profile in the ${settings.isThayCung ? "Devotees" : "Family"} tab to use this feature.',
-                        style: TextStyle(fontSize: 13 * settings.effectiveTextScale, height: 1.4),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            isVi
+                                ? 'Chưa có gia chủ trong danh sách. Vui lòng thêm gia chủ/thành viên ở tab ${settings.isThayCung ? "Gia chủ" : "Gia đình"} để sử dụng.'
+                                : 'No devotees in list. Please add a devotee profile in the ${settings.isThayCung ? "Devotees" : "Family"} tab to use this feature.',
+                            style: TextStyle(fontSize: 13 * settings.effectiveTextScale, height: 1.4),
+                          ),
+                          const SizedBox(height: 12),
+                          SizedBox(
+                            width: double.infinity,
+                            child: ElevatedButton.icon(
+                              onPressed: () {
+                                _showQuickCreateGiaChu(context, provider, settings);
+                              },
+                              icon: const Icon(Icons.add_rounded),
+                              label: Text(isVi ? 'Tạo nhanh gia chủ' : 'Quick Create Devotee'),
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: AppColors.getPrimary(context),
+                                foregroundColor: Colors.white,
+                                elevation: 0,
+                                padding: const EdgeInsets.symmetric(vertical: 12),
+                                shape: RoundedRectangleBorder(
+                                  borderRadius: BorderRadius.circular(8),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ] else ...[
@@ -462,7 +538,7 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
                       value: _selectedGiaChu,
                       isExpanded: true,
                       decoration: InputDecoration(
-                        labelText: isVi ? 'Chọn tín chủ' : 'Select devotee',
+                        labelText: isVi ? 'Chọn gia chủ' : 'Select devotee',
                         prefixIcon: const Icon(Icons.people_alt_rounded),
                         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                       ),
@@ -578,24 +654,227 @@ class _VanKhanDetailScreenState extends State<VanKhanDetailScreen> {
     );
   }
 
-  List<String> _buildSpeakLines(String parsedContent) {
-    final lines = <String>[];
-    lines.add('Bài khấn: ${widget.vanKhan.tenBai}');
-    if (widget.vanKhan.leVat.isNotEmpty) {
-      lines.add('Lễ vật gồm: ${widget.vanKhan.leVat.join(", ")}');
-    }
-    lines.add('--- LÒNG VĂN KHẤN ---');
-    lines.addAll(
-      parsedContent
-          .split('\n')
-          .map((l) => l.trim())
-          .where((l) => l.isNotEmpty)
+  void _showQuickCreateGiaChu(BuildContext context, KhachHangProvider provider, SettingsProvider settings) {
+    final l10n = AppLocalizations.of(context)!;
+    final isVi = l10n.localeName == 'vi';
+
+    final formKey = GlobalKey<FormState>();
+    final hoTenCtrl = TextEditingController();
+    final diaChiCtrl = TextEditingController();
+    final namSinhCtrl = TextEditingController();
+
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (bctx) {
+        return Container(
+          decoration: BoxDecoration(
+            color: Theme.of(context).scaffoldBackgroundColor,
+            borderRadius: const BorderRadius.only(
+              topLeft: Radius.circular(20),
+              topRight: Radius.circular(20),
+            ),
+          ),
+          padding: EdgeInsets.only(
+            top: 20,
+            left: 20,
+            right: 20,
+            bottom: MediaQuery.of(bctx).viewInsets.bottom + 20,
+          ),
+          child: SingleChildScrollView(
+            child: Form(
+              key: formKey,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text(
+                        isVi ? 'Tạo nhanh gia chủ' : 'Quick Create Devotee',
+                        style: TextStyle(
+                          fontSize: 18 * settings.effectiveTextScale,
+                          fontWeight: FontWeight.bold,
+                          color: AppColors.getPrimary(context),
+                        ),
+                      ),
+                      IconButton(
+                        icon: const Icon(Icons.close_rounded),
+                        onPressed: () => Navigator.pop(bctx),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  TextFormField(
+                    controller: hoTenCtrl,
+                    autofocus: true,
+                    textCapitalization: TextCapitalization.words,
+                    decoration: InputDecoration(
+                      labelText: isVi ? 'Họ và tên gia chủ' : 'Devotee Full Name',
+                      hintText: isVi ? 'VD: Nguyễn Văn A' : 'e.g. John Doe',
+                      prefixIcon: const Icon(Icons.person_rounded),
+                    ),
+                    validator: (val) {
+                      if (val == null || val.trim().isEmpty) {
+                        return isVi ? 'Vui lòng nhập họ tên' : 'Please enter full name';
+                      }
+                      return null;
+                    },
+                  ),
+                  const SizedBox(height: 16),
+                  TextFormField(
+                    controller: diaChiCtrl,
+                    textCapitalization: TextCapitalization.sentences,
+                    decoration: InputDecoration(
+                      labelText: isVi ? 'Địa chỉ' : 'Address',
+                      hintText: isVi ? 'VD: Thôn 1, xã A, huyện B, tỉnh C' : 'e.g. City, State, Country',
+                      prefixIcon: const Icon(Icons.location_on_rounded),
+                    ),
+                    validator: (val) {
+                      if (val == null || val.trim().isEmpty) {
+                        return isVi ? 'Vui lòng nhập địa chỉ' : 'Please enter address';
+                      }
+                      return null;
+                    },
+                  ),
+                  const SizedBox(height: 16),
+                  TextFormField(
+                    controller: namSinhCtrl,
+                    keyboardType: TextInputType.number,
+                    inputFormatters: [
+                      FilteringTextInputFormatter.digitsOnly,
+                      LengthLimitingTextInputFormatter(4),
+                    ],
+                    decoration: InputDecoration(
+                      labelText: isVi ? 'Năm sinh (tùy chọn)' : 'Year of Birth (optional)',
+                      hintText: 'VD: 1990',
+                      prefixIcon: const Icon(Icons.calendar_today_rounded),
+                    ),
+                    validator: (val) {
+                      if (val != null && val.isNotEmpty) {
+                        final y = int.tryParse(val);
+                        if (y == null || y < 1900 || y > 2100) {
+                          return isVi ? 'Năm sinh không hợp lệ (1900-2100)' : 'Invalid year (1900-2100)';
+                        }
+                      }
+                      return null;
+                    },
+                  ),
+                  const SizedBox(height: 24),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: OutlinedButton(
+                          onPressed: () => Navigator.pop(bctx),
+                          child: Text(l10n.btnCancel),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: ElevatedButton(
+                          onPressed: () async {
+                            if (!formKey.currentState!.validate()) return;
+                            
+                            final hoTen = hoTenCtrl.text.trim();
+                            final diaChi = diaChiCtrl.text.trim();
+                            final namSinhStr = namSinhCtrl.text.trim();
+                            
+                            String? tuoi;
+                            if (namSinhStr.isNotEmpty) {
+                              final year = int.tryParse(namSinhStr);
+                              if (year != null) {
+                                tuoi = LunarCalendarUtil.getCanChiYear(year);
+                              }
+                            }
+                            
+                            final kh = KhachHang(
+                              hoTenChu: hoTen,
+                              diaChi: diaChi,
+                              namSinhChu: namSinhStr.isEmpty ? null : namSinhStr,
+                              tuoi: tuoi,
+                            );
+                            
+                            final newKh = await provider.add(kh);
+                            
+                            // Auto select the new devotee
+                            setState(() {
+                              _selectedGiaChu = newKh;
+                              _selectedMemberIds.clear();
+                              _isSelectorExpanded = true;
+                            });
+                            
+                            if (bctx.mounted) {
+                              Navigator.pop(bctx);
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  content: Text(
+                                    isVi
+                                        ? '✅ Đã thêm và chọn gia chủ "$hoTen"'
+                                        : '✅ Devotee "$hoTen" added and selected',
+                                  ),
+                                ),
+                              );
+                            }
+                          },
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: AppColors.getPrimary(context),
+                            foregroundColor: Colors.white,
+                          ),
+                          child: Text(isVi ? 'Lưu' : 'Save'),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
     );
-    if (widget.vanKhan.huongDanDoc.isNotEmpty) {
-      lines.add('--- HƯỚNG DẪN ĐỌC ---');
-      lines.add(widget.vanKhan.huongDanDoc);
-    }
-    return lines;
+  }
+
+
+  Widget _section(
+    String title,
+    List<String> items,
+    SettingsProvider settings, {
+    Color? color,
+  }) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _sectionTitle(title, settings),
+        ...items.map(
+          (e) => Padding(
+            padding: const EdgeInsets.only(left: 8, bottom: 4),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  '• ',
+                  style: TextStyle(
+                    color: color ?? AppColors.getPrimary(context),
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                Expanded(
+                  child: Text(
+                    e,
+                    style: TextStyle(
+                      fontSize: 14 * settings.effectiveTextScale,
+                      height: 1.5,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
   }
 
   Widget _sectionTitle(String text, SettingsProvider settings) => Padding(

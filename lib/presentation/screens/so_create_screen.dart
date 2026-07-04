@@ -18,6 +18,7 @@ import '../providers/settings_provider.dart';
 import '../providers/lich_am_provider.dart';
 import '../widgets/lunar_month_grid.dart';
 import 'khach_hang/thanh_vien_edit_dialog.dart';
+import '../mixins/ux_feedback_mixin.dart';
 
 class SoCreateScreen extends StatefulWidget {
   const SoCreateScreen({super.key});
@@ -26,7 +27,7 @@ class SoCreateScreen extends StatefulWidget {
   State<SoCreateScreen> createState() => _SoCreateScreenState();
 }
 
-class _SoCreateScreenState extends State<SoCreateScreen> {
+class _SoCreateScreenState extends State<SoCreateScreen> with UxFeedbackMixin<SoCreateScreen> {
   final _formKey = GlobalKey<FormState>();
   final _hoTenCtrl = TextEditingController();
   final _namSinhCtrl = TextEditingController();
@@ -144,7 +145,7 @@ class _SoCreateScreenState extends State<SoCreateScreen> {
                 });
               }
             } catch (e) {
-              debugPrint('Lỗi tự động điền thông tin tín chủ: $e');
+              debugPrint('Lỗi tự động điền thông tin gia chủ: $e');
             }
           } else {
             setState(() {
@@ -231,12 +232,25 @@ class _SoCreateScreenState extends State<SoCreateScreen> {
                           child: PdfPreview(
                             key: ValueKey('${_selectedTemplate.id}_$_displayMode'),
                             build: (format) async {
-                              final doc = await PdfGenerator.generateSo(
-                                template: _selectedTemplate,
-                                giaChu: _currentGiaChu,
-                                mode: _displayMode,
-                              );
-                              return doc.save();
+                              try {
+                                final doc = await PdfGenerator.generateSo(
+                                  template: _selectedTemplate,
+                                  giaChu: _currentGiaChu,
+                                  mode: _displayMode,
+                                );
+                                return doc.save();
+                              } catch (e) {
+                                // Fallback to phiên âm if Hán tự mode fails
+                                if (_displayMode == SoDisplayMode.hanTuVaPhienAm) {
+                                  final doc = await PdfGenerator.generateSo(
+                                    template: _selectedTemplate,
+                                    giaChu: _currentGiaChu,
+                                    mode: SoDisplayMode.phienAmOnly,
+                                  );
+                                  return doc.save();
+                                }
+                                rethrow;
+                              }
                             },
                             canChangeOrientation: false,
                             canChangePageFormat: false,
@@ -872,7 +886,11 @@ class _SoCreateScreenState extends State<SoCreateScreen> {
   }
 
   void _generateSo() {
-    if (!_formKey.currentState!.validate()) return;
+    if (!_formKey.currentState!.validate()) {
+      errorFeedback(message: 'Vui lòng điền đầy đủ và kiểm tra lại thông tin sớ');
+      return;
+    }
+    tapFeedback();
     context.push(
       '/so-preview',
       extra: {

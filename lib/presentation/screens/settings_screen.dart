@@ -39,6 +39,8 @@ class SettingsScreen extends StatelessWidget {
               _textScaleCard(context, settings, l10n),
               const SizedBox(height: 12),
               _voiceCard(context, settings, l10n),
+              const SizedBox(height: 12),
+              _feedbackCard(context, settings, l10n),
               const SizedBox(height: 20),
               _SectionHeader(l10n.sectionSupport),
               Card(
@@ -304,6 +306,44 @@ class SettingsScreen extends StatelessWidget {
             await TtsService.instance.stop();
           }
         },
+      ),
+    );
+  }
+
+  Widget _feedbackCard(BuildContext context, SettingsProvider settings, AppLocalizations l10n) {
+    return Card(
+      child: Column(
+        children: [
+          SwitchListTile(
+            secondary: Icon(Icons.vibration_rounded, color: AppColors.getPrimary(context)),
+            title: const Text('Phản hồi rung'),
+            subtitle: const Text('Rung phản hồi khi bấm phím, lưu thành công hoặc xảy ra lỗi'),
+            value: settings.hapticEnabled,
+            onChanged: (value) async {
+              await settings.setHapticEnabled(value);
+            },
+          ),
+          const Divider(height: 1),
+          SwitchListTile(
+            secondary: Icon(Icons.audiotrack_rounded, color: AppColors.getPrimary(context)),
+            title: const Text('Âm thanh phản hồi'),
+            subtitle: const Text('Phát âm thanh nhẹ khi hoàn tất hoặc có thông báo lỗi'),
+            value: settings.soundEnabled,
+            onChanged: (value) async {
+              await settings.setSoundEnabled(value);
+            },
+          ),
+          const Divider(height: 1),
+          SwitchListTile(
+            secondary: Icon(Icons.notifications_active_rounded, color: AppColors.getPrimary(context)),
+            title: const Text('Thông báo nhắc nhở'),
+            subtitle: const Text('Tự động thông báo nhắc lịch cúng lễ trước 1 ngày'),
+            value: settings.notificationEnabled,
+            onChanged: (value) async {
+              await settings.setNotificationEnabled(value);
+            },
+          ),
+        ],
       ),
     );
   }

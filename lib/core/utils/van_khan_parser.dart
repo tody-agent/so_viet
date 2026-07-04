@@ -34,7 +34,7 @@ class VanKhanParser {
 
     // 2. Format participants
     final hasMembers = selectedMembers.isNotEmpty;
-    final prefix = hasMembers ? 'Tín chủ chúng con là:' : 'Tín chủ con là:';
+    final prefix = hasMembers ? 'Gia chủ chúng con là:' : 'Gia chủ con là:';
     
     final participantsSb = StringBuffer();
     participantsSb.write(khachHang.hoTenChu);
@@ -61,9 +61,9 @@ class VanKhanParser {
     
     final participantReplacement = '$prefix ${participantsSb.toString()}';
 
-    // Replace: Tín chủ (chúng) con là:.................... or Tín chủ con là:....................
+    // Replace: Gia chủ (chúng) con là:.................... or Gia chủ con là:....................
     final participantRegex = RegExp(
-      r'Tín chủ\s*(?:\(chúng\))?\s*con\s*là\s*:\s*\.{3,}',
+      r'Gia chủ\s*(?:\(chúng\))?\s*con\s*là\s*:\s*\.{3,}',
       caseSensitive: false,
     );
     result = result.replaceAll(participantRegex, participantReplacement);

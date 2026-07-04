@@ -1,7 +1,7 @@
 name: so_viet
 description: "Sớ Việt Pro - Ứng dụng in sớ chuyên nghiệp cho thầy cúng và gia chủ - hỗ trợ người cao tuổi."
 publish_to: 'none'
-version: 1.1.1+1
+version: 1.1.2+2
 
 environment:
   sdk: ">=3.2.0 <4.0.0"
@@ -34,9 +34,16 @@ dependencies:
   # SVG support
   flutter_svg: ^2.0.10+1
 
+  # Âm thanh nghi lễ (mõ, chuông, chuỗi hạt)
+  audioplayers: ^6.1.0
+
   # Danh bạ & Quyền truy cập
   flutter_contacts: ^1.1.9
   permission_handler: ^11.3.1
+  connectivity_plus: ^7.2.0
+  flutter_local_notifications: ^22.0.1
+  timezone: ^0.11.1
+  url_launcher: ^6.2.4
 
 dev_dependencies:
   flutter_test:
@@ -54,6 +61,7 @@ flutter:
   assets:
     - assets/images/
     - assets/fonts/
+    - assets/sounds/
 
   fonts:
     - family: NotoSerif
@@ -65,7 +73,7 @@ flutter:
           style: italic
     - family: HanNom
       fonts:
-        - asset: assets/fonts/NotoSerifCJKsc-Regular.otf
+        - asset: assets/fonts/NomNaTong-Regular.ttf
 
 flutter_launcher_icons:
   android: "launcher_icon"

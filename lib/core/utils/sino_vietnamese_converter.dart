@@ -239,6 +239,117 @@ class SinoVietnameseConverter {
     'đăng': '燈',
     'quả': '果',
     'ngân': '銀',
+
+    // Can Chi – Thiên Can (天干)
+    'giáp': '甲',
+    'ất': '乙',
+    'bính': '丙',
+    // 'đinh' đã có ở phần Họ
+    'mậu': '戊',
+    'kỷ': '己',
+    'canh': '庚',
+    'tân': '辛',
+    'nhâm': '壬',
+    // 'quý' đã có ở phần Tên & Lót
+
+    // Can Chi – Địa Chi (地支)
+    'tý': '子',
+    'sửu': '丑',
+    'dần': '寅',
+    'mão': '卯',
+    'thìn': '辰',
+    'tị': '巳',
+    'ngọ': '午',
+    'mùi': '未',
+    'thân': '申',
+    'dậu': '酉',
+    'tuất': '戌',
+    'hợi': '亥',
+
+    // Số đếm (Numerals)
+    'nhất': '一',
+    'nhị': '二',
+    'tứ': '四',
+    'lục': '六',
+    'thất': '七',
+    'bát': '八',
+    'cửu': '九',
+    'thập': '十',
+    'bách': '百',
+    'vạn': '萬',
+
+    // Thuật ngữ sớ & tâm linh (Ritual & Spiritual terms)
+    'cẩn': '謹',
+    'sớ': '疏',
+    'bái': '拜',
+    'thượng': '上',
+    'thủ': '首',
+    'kính': '敬',
+    'phụng': '奉',
+    'dâng': '獻',
+    // 'hương' đã có ở phần Tên & Lót
+    // 'linh' đã có ở phần Tên & Lót
+    'hồn': '魂',
+    'phách': '魄',
+    'thiên': '天',
+    // 'hoàng' đã có ở phần Họ (黃)
+    'hậu': '后',
+    // 'ngọc' đã có ở phần Tên & Lót
+    'cầu': '求',
+    'nguyện': '願',
+    // 'phúc' đã có ở phần Tên & Lót
+    // 'thọ' đã có ở phần Tên & Lót
+    'sinh': '生',
+    // 'tử' đã có ở phần Danh xưng tâm linh
+    'năm': '年',
+    'tuổi': '歲',
+    'hành': '行',
+    'niên': '年',
+    // 'bản' đã có ở phần Địa danh
+    'tuế': '歲',
+    'thứ': '次',
+    'ngày': '日',
+    'tháng': '月',
+    'giờ': '時',
+    'lịch': '曆',
+    'cung': '宮',
+    'mệnh': '命',
+    'vận': '運',
+    // 'đạo' đã có ở phần Tên & Lót
+    // 'đức' đã có ở phần Tên & Lót
+    'giải': '解',
+    'trừ': '除',
+    // 'tiêu' đã có ở phần Họ
+    'tai': '災',
+    'ương': '殃',
+    'nạn': '難',
+
+    // Quan hệ gia đình & tôn giáo (Family & Religious terms)
+    'cháu': '孫',
+    'chắt': '曾孫',
+    'chút': '玄孫',
+    'bà': '婆',
+    'cô': '姑',
+    'dì': '姨',
+    'bác': '伯',
+    'chú': '叔',
+    'cậu': '舅',
+    'rể': '婿',
+    'dâu': '婦',
+    // 'phụ' đã có ở phần Danh xưng (婦), giữ nguyên
+    // 'mẫu' đã có ở phần Danh xưng (母)
+    'huynh': '兄',
+    'tỷ': '姊',
+    'muội': '妹',
+    'giáo': '教',
+    'sư': '師',
+    'tăng': '僧',
+    'ni': '尼',
+    'trì': '持',
+    'trụ': '住',
+    'thiền': '禪',
+    'kinh': '經',
+    'kệ': '偈',
   };
 
   /// Biên dịch một từ hoặc câu chữ Quốc ngữ sang Hán tự phồn thể.
@@ -275,5 +386,10 @@ class SinoVietnameseConverter {
       return _dictionary[lower] ?? w;
     }).toList();
     return translatedWords.join('');
+  }
+
+  /// Kiểm tra từ có trong từ điển không
+  static bool hasTranslation(String word) {
+    return _dictionary.containsKey(word.toLowerCase().trim());
   }
 }

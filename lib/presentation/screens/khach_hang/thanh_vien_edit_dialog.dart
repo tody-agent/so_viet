@@ -7,7 +7,6 @@ import '../../../core/theme/app_colors.dart';
 import '../../../data/models/khach_hang.dart';
 import '../../providers/khach_hang_provider.dart';
 import '../../widgets/birth_date_picker_widget.dart';
-import '../../providers/settings_provider.dart';
 
 Future<ThanhVienGiaDinh?> showThanhVienBottomSheet(BuildContext context, {
   required int khachHangId, ThanhVienGiaDinh? existing,
@@ -29,9 +28,8 @@ class _ThanhVienBottomSheet extends StatefulWidget {
 }
 
 class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
-  TextEditingController? _autocompleteHoTenCtrl;
-  TextEditingController get _hoTenCtrl => _autocompleteHoTenCtrl ?? _dummyHoTenCtrl;
-  late final TextEditingController _dummyHoTenCtrl;
+  late final TextEditingController _hoTenCtrl;
+  late final FocusNode _hoTenFocusNode;
 
   final _namSinhCtrl = TextEditingController();
   final _tuoiCtrl = TextEditingController();
@@ -59,11 +57,13 @@ class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
   @override
   void initState() {
     super.initState();
-    _dummyHoTenCtrl = TextEditingController();
+    _hoTenFocusNode = FocusNode();
+    _hoTenCtrl = TextEditingController();
+    _hoTenCtrl.addListener(_onHoTenChanged);
 
     final e = widget.existing;
     if (e != null) {
-      _dummyHoTenCtrl.text = e.hoTen;
+      _hoTenCtrl.text = e.hoTen;
       _namSinhCtrl.text = e.namSinh ?? '';
       _tuoiCtrl.text = e.tuoi ?? '';
       _quanHe = e.quanHe;
@@ -96,8 +96,9 @@ class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
 
   @override
   void dispose() {
-    _autocompleteHoTenCtrl?.removeListener(_onHoTenChanged);
-    _dummyHoTenCtrl.dispose();
+    _hoTenFocusNode.dispose();
+    _hoTenCtrl.removeListener(_onHoTenChanged);
+    _hoTenCtrl.dispose();
     _namSinhCtrl.dispose();
     _tuoiCtrl.dispose();
     _hoTenTamLinhCtrl.dispose();
@@ -219,7 +220,8 @@ class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
                   
                   // Họ tên
                   Autocomplete<fc.Contact>(
-                    initialValue: TextEditingValue(text: widget.existing?.hoTen ?? ''),
+                    textEditingController: _hoTenCtrl,
+                    focusNode: _hoTenFocusNode,
                     optionsBuilder: (TextEditingValue textEditingValue) async {
                       return await ContactService.searchContacts(textEditingValue.text);
                     },
@@ -231,11 +233,6 @@ class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
                       _guessRelationAndStatus(selection.displayName);
                     },
                     fieldViewBuilder: (context, controller, focusNode, onFieldSubmitted) {
-                      if (_autocompleteHoTenCtrl != controller) {
-                        _autocompleteHoTenCtrl?.removeListener(_onHoTenChanged);
-                        _autocompleteHoTenCtrl = controller;
-                        _autocompleteHoTenCtrl!.addListener(_onHoTenChanged);
-                      }
                       return TextFormField(
                         controller: controller,
                         focusNode: focusNode,
@@ -607,7 +604,6 @@ class _ThanhVienBottomSheetState extends State<_ThanhVienBottomSheet> {
     AutocompleteOnSelected<fc.Contact> onSelected,
     Iterable<fc.Contact> options,
   ) {
-    final settings = context.read<SettingsProvider>();
     return Align(
       alignment: Alignment.topLeft,
       child: Material(

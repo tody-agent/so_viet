@@ -7,7 +7,11 @@ import '../../../l10n/app_localizations.dart';
 import '../../providers/khach_hang_provider.dart';
 import '../../providers/settings_provider.dart';
 import 'khach_hang_detail_screen.dart';
+import 'contact_import_screen.dart';
 import 'khach_hang_edit_screen.dart';
+import '../../../core/services/haptic_service.dart';
+import '../../../core/services/sound_service.dart';
+import '../../widgets/empty_state_widget.dart';
 
 class KhachHangListScreen extends StatefulWidget {
   const KhachHangListScreen({super.key});
@@ -31,6 +35,20 @@ class _KhachHangListScreenState extends State<KhachHangListScreen> {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
       appBar: AppBar(
+        leadingWidth: 90,
+        leading: TextButton(
+          onPressed: () {
+            HapticService.light();
+            SoundService.playClick();
+            Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const ContactImportScreen()),
+            );
+          },
+          child: Text(
+            l10n.localeName == 'vi' ? 'Nhập' : 'Import',
+            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 16),
+          ),
+        ),
         title: Text(settings.isThayCung ? '👥 ${l10n.custThayCung}' : '👨‍👩‍👧 ${l10n.custGiaQuyen}'),
         actions: [
           TextButton.icon(
@@ -86,30 +104,12 @@ class _KhachHangListScreenState extends State<KhachHangListScreen> {
   }
 
   Widget _emptyState(SettingsProvider settings, AppLocalizations l10n) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(32),
-        child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-          const Text('🪷', style: TextStyle(fontSize: 80)),
-          const SizedBox(height: 20),
-          Text(l10n.emptyDevotees,
-              style: TextStyle(fontSize: 20 * settings.effectiveTextScale, fontWeight: FontWeight.bold),
-              textAlign: TextAlign.center),
-          const SizedBox(height: 12),
-          Text(
-            l10n.emptyDevoteesSubtitle,
-            style: TextStyle(fontSize: 15 * settings.effectiveTextScale, color: AppColors.textMedium),
-            textAlign: TextAlign.center,
-          ),
-          const SizedBox(height: 32),
-          ElevatedButton.icon(
-            onPressed: () => _navigateToEdit(context),
-            icon: const Icon(Icons.add, size: 28),
-            label: Text(l10n.btnAddNew, style: const TextStyle(fontSize: 18)),
-            style: ElevatedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16)),
-          ),
-        ]),
-      ),
+    return EmptyStateWidget(
+      icon: Icons.people_outline_rounded,
+      title: l10n.emptyDevotees,
+      description: l10n.emptyDevoteesSubtitle,
+      actionLabel: l10n.btnAddNew,
+      onActionPressed: () => _navigateToEdit(context),
     );
   }
 
@@ -171,10 +171,14 @@ class _KhachHangListScreenState extends State<KhachHangListScreen> {
   }
 
   void _navigateToEdit(BuildContext context, [KhachHang? kh]) {
+    HapticService.light();
+    SoundService.playClick();
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => KhachHangEditScreen(khachHang: kh)));
   }
 
   void _navigateToDetail(BuildContext context, KhachHang kh) {
+    HapticService.light();
+    SoundService.playClick();
     Navigator.of(context).push(MaterialPageRoute(builder: (_) => KhachHangDetailScreen(khachHang: kh)));
   }
 }

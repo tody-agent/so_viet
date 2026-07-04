@@ -1,0 +1,1902 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "integration_test/app_smoke_test.dart": {
+      "sha256": "081c5089c38cb32f8b9b4abb8d8cc74c91585ee14f8b2a64e26afb2174c09f6c",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "integration_test/helpers/test_app.dart": {
+      "sha256": "97bcfdc5951ca48e553b19de28a7dbfcc20ad22c362cc5f7fc0ef3d1050b06b2",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "integration_test/khach_hang_flow_test.dart": {
+      "sha256": "f29645d8ddf9b587905acf0e9db4afaa24922c285028c65ddcc83ae03530b7e6",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "integration_test/settings_flow_test.dart": {
+      "sha256": "4903e392edcb7abb92c271f15fbb647621a6ad3091a304ebc84381842684b3af",
+      "role": "configuration",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "integration_test/so_create_flow_test.dart": {
+      "sha256": "c38e81d63fd3c15c648421d3784f2d0f28a5e2b0eeba72b00578f61f47607f08",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "integration_test/van_khan_flow_test.dart": {
+      "sha256": "1e6fcb52dfd9a1d4b0b3803aa76adcf9a08d6501e3adc33d2010427b4a8d9cf6",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/app.dart": {
+      "sha256": "72eeb4095466c4997b1f4cbf43400b02130bd31ea0d7739835290e8ea31b22d6",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoVietApp",
+        "_SoVietAppState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/constants/app_constants.dart": {
+      "sha256": "bcfc8ca6a4df4759012f36861ce7a95ca406dea7325a6dea9056db3ca09dd83e",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "AppConstants"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/error/app_error_handler.dart": {
+      "sha256": "4a2bc3efe5eb1e6071c61e630ea09cb695bb834017c9e98f8c0126b66c307983",
+      "role": "entry-point",
+      "language": "dart",
+      "symbols": [
+        "AppErrorHandler",
+        "ErrorRecord",
+        "_ErrorFallbackWidget"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/navigation/app_router.dart": {
+      "sha256": "89ace26d3cc267670c8bf9fc3739824b8fede27e62cc2d894a31d18e4695459d",
+      "role": "entry-point",
+      "language": "dart",
+      "symbols": [
+        "_RouterErrorPage"
+      ],
+      "imports": [],
+      "routes": [
+        "/",
+        "/khach-hang-detail",
+        "/khach-hang-edit",
+        "/main",
+        "/nghi-le-detail",
+        "/onboarding",
+        "/settings",
+        "/so-preview",
+        "/van-khan-detail"
+      ],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/connectivity_service.dart": {
+      "sha256": "50860f6cb91cdd6b611dc8eef96c842c1d11e100b4e07b6f78c6dded02c9fe07",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ConnectivityService",
+        "ConnectivityStatus"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/contact_service.dart": {
+      "sha256": "e622bc2a404b62e4c046704ebbd53ca46cea1df17d6757dd742f8e6647e61396",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ContactService"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/haptic_service.dart": {
+      "sha256": "17455f0517d55681be5116948fc87977c7333a6f60c93cceedf02ca722380936",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "HapticService"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/notification_service.dart": {
+      "sha256": "714276894d2e89a51ced80a94c318e6aaa617777c005aae86b48610381723709",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "NotificationService"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/sound_service.dart": {
+      "sha256": "4a1a494afe7fa85941410343d84ef8a4f03f6e172c542580ca5e029d9a4c2a13",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoundService"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/services/tts_service.dart": {
+      "sha256": "8037afc6c4c818484feb5f93e0eacc5c2fbe06cad504c15b9e4cf4d4d29dece6",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "TtsService",
+        "TtsState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/theme/app_colors.dart": {
+      "sha256": "ed3023a059b92cb50039df54a6cea315391720b540417a74ffcde36deb65e45a",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "AppColors"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/theme/app_theme.dart": {
+      "sha256": "aa71049dc6af2226ead6f34191eda7f2e8c06085fea9eb4081f1709338528b6b",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "AppTheme"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/error_snackbar_helper.dart": {
+      "sha256": "3063383db7c65ce5beb649a865656bde982d9663ea3bd6aa058e2c1b1b3cad1d",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ErrorSnackBar"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/han_tu_font_loader.dart": {
+      "sha256": "11fff09e10f2be3b7e24178f6ca4a467c60453f682b8716a21cb66a87a90cd70",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "HanTuFontLoader",
+        "SoFontSet"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/lunar_calendar.dart": {
+      "sha256": "65f3d8492aca58bb77c835061049d1bad951f956a40c4077fd0591fbf778d8ce",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LunarCalendarUtil",
+        "LunarInfo",
+        "NgayVia",
+        "NhuCauViec"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/pdf_generator.dart": {
+      "sha256": "c481b93b80bacc4bfa9529b7ee64c066481387262a97bae0aa87d42ad6856a8f",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "PdfGenerator",
+        "_SoColors",
+        "_SoLine",
+        "_SoSection"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/sino_vietnamese_converter.dart": {
+      "sha256": "9fe9b1e8ed2cc6d07b9b593e6f2861d28cbaa386d1044949a7c2a9149e903ceb",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SinoVietnameseConverter"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/core/utils/van_khan_parser.dart": {
+      "sha256": "b1a534967aea0f63dd2d2c7a28b69adffa51e08f5eab76f3eb199c01c851c025",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanParser"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/nghi_le_data.dart": {
+      "sha256": "d2eaba2c1c3b492eb730febbd3245041ad177fec597693134a7e592168942dcf",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "NghiLeData"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/so_han_tu_data.dart": {
+      "sha256": "6e644e7d38f3fcbf76e81def8fec9b52fc76f40f93ab033e4f3c1ef2ba2ef2fa",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoHanTuData"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/so_han_tu_data_part2.dart": {
+      "sha256": "938fdb002cd7168499986cd2bd8bb5eadccf85cca8881d2e4ef012560f60e484",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoHanTuDataPart2"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/so_templates_data.dart": {
+      "sha256": "21509a8b5349647a8449714cf83b17cc44bd72922cb7f689e875211a39f940f4",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoTemplatesData"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/so_templates_data_part2.dart": {
+      "sha256": "f4c3b7f35b29606cad1f917f565bfd3ed437e06775155fd442efd79a98ea1e64",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoTemplatesDataPart2"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/van_khan_data.dart": {
+      "sha256": "3dd1ac98ce2f25676b4db509ea58cacc16740fa44375e975cbb3c3b6163fa61c",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanData"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/van_khan_data_part2.dart": {
+      "sha256": "512a15b7eb040425fc4fd6114d91775c310d355c230809e0c7c908b17d9bcde7",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanDataPart2"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/datasources/van_khan_data_part3.dart": {
+      "sha256": "36dd9e7fcdaf46a86e9a3880e563a566bab29693a7ff8f3486bcbbda6fd2be92",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanDataPart3"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/local/database_helper.dart": {
+      "sha256": "a2775710f3f8475551982cea5c86252c29b984f84f15c78b17f1ff0e17fb465e",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "DatabaseHelper"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/gia_tien.dart": {
+      "sha256": "71b2a117e430675835ee8bd2cb280f3a987f745f2eeb0b338a2433f257e05779",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "GiaTien"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/khach_hang.dart": {
+      "sha256": "65e80c0fadeaa2d0d6616597494e6e24e5bba17525e0b44b78c3a289fd1ac788",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "GioSinhAm",
+        "KhachHang",
+        "QuanHeGiaDinh",
+        "ThanhVienGiaDinh"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/lich_cung.dart": {
+      "sha256": "5ed74eb6023bc05e0c3471309ec3ff377c30b84d1c59919d0dd08c8687bd9b20",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LichCung"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/nghi_le.dart": {
+      "sha256": "157842b110e989f9d6104609d41d6c6c325631f62bcf14b6761c2870da09d020",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "NghiLe"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/so_template.dart": {
+      "sha256": "2cf561c5fd8d4374effe4311133a9b8da1626013c0f0ec95b891c6fe8c19241a",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoDisplayMode",
+        "SoTemplate",
+        "ThongTinGiaChu"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/data/models/van_khan.dart": {
+      "sha256": "40b994529bad1196a9e1cd25d0a4da63ac3208d482ceccf9cc1609ff11f0e380",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhan"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/l10n/app_localizations.dart": {
+      "sha256": "41f2ca580249ac96951b4d6c6acb2275591dd5816708ca6179be57171d921c45",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "_AppLocalizationsDelegate"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/l10n/app_localizations_en.dart": {
+      "sha256": "a3ea7fb5ecb8c195b7ee36d4d6fd6fc965a15bdf9adb9663687200a8a8aca1c5",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "AppLocalizationsEn"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/l10n/app_localizations_vi.dart": {
+      "sha256": "28257e367eda082f8c642adeb9bde1241d05e9efcdd895a8fa5c80da6ddd0e0a",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "AppLocalizationsVi"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/main.dart": {
+      "sha256": "936bb15ca0456d990e43460f275cb93bdd3e349f34036065dbedb1fe42148aa3",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/mixins/ux_feedback_mixin.dart": {
+      "sha256": "4270ef6e7152116456fd35a9ded7a16d8bc0afa47ed0f4acdd3f04b71916f5a1",
+      "role": "source",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/gia_tien_provider.dart": {
+      "sha256": "3a92b2a22afd3e058e711452e3ec6ee6c48ac47a536016bc017719883334c3d8",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "GiaTienProvider"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/khach_hang_provider.dart": {
+      "sha256": "ecab7170f96b66432d99de7f2e9d78b3c8b5358237fa043392e6317ed195e652",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "KhachHangProvider"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/lich_am_provider.dart": {
+      "sha256": "16caae0ae37890322a027fdffcec6426c17388c5c7e4dafa78b7b3631e9f3572",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LichAmProvider"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/lich_cung_provider.dart": {
+      "sha256": "241e156a6d3aadc26bbd5da0b4afbf11de8bc441c4148c82d64ec8fde9c10cc2",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LichCungProvider"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/settings_provider.dart": {
+      "sha256": "f247c8f82281d5890092fc7862a24a1f4e0ad118cedbb6c36ae12e81c56e4398",
+      "role": "configuration",
+      "language": "dart",
+      "symbols": [
+        "SettingsProvider",
+        "UiMode"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/providers/van_khan_provider.dart": {
+      "sha256": "6eced70cfe569392f1650e06eb01fe80a16b7630d641f9d70e575ff605d340c8",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanProvider"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/gia_dinh_screen.dart": {
+      "sha256": "e62e3c3ddef1c39f0be8432b56bb2d4fcce94a00be1e355e3ac50512e39ba90e",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "GiaDinhScreen"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/home_screen.dart": {
+      "sha256": "d315e62b6a3aafddb4f30b34ab300b429a519b47fafe5be6ede8a949ce94cc0b",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "HomeScreen"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/khach_hang/contact_import_screen.dart": {
+      "sha256": "e3a29dafc34742fcd9c61a947e8e01aa0ae33cdd327888fc820042f3dd7d4178",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ContactImportScreen",
+        "_ContactImportScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/khach_hang/khach_hang_detail_screen.dart": {
+      "sha256": "534ea5874033d0a14cfde1bb98f74173b040b030d364747d4e7b41fea4c48b30",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "KhachHangDetailScreen",
+        "_KhachHangDetailScreenState",
+        "_ScheduleFormDialog",
+        "_ScheduleFormDialogState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/khach_hang/khach_hang_edit_screen.dart": {
+      "sha256": "458448df8630ff8d1c218e9c3dc666d85725be89ad4bc1e451e160bfca15eddf",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "KhachHangEditScreen",
+        "_KhachHangEditScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/khach_hang/khach_hang_list_screen.dart": {
+      "sha256": "02fac0676d5a19b8c61aaca52a6b0bbcdcbcae4e23db17d086d08a65cf76c2d8",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "KhachHangListScreen",
+        "_KhachHangListScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/khach_hang/thanh_vien_edit_dialog.dart": {
+      "sha256": "bb0cb3fba032af48d2e2fb0a55a16940317da4d420b163c78660a50cb16006a5",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "_ThanhVienBottomSheet",
+        "_ThanhVienBottomSheetState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/lich_am_screen.dart": {
+      "sha256": "6827f396f6dd4d46e7272dcb80ff6826cf2f9cd6b01e03c3285c9a502ba74c21",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LichAmScreen",
+        "NhuCauItem"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/main_navigation.dart": {
+      "sha256": "7278bc5d0882c10d3db99f8362ed4f0597e4119c8f9bcd3eb7567d2b49643146",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "MainNavigation",
+        "_MainNavigationState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/nghi_le_detail_screen.dart": {
+      "sha256": "d95744effbf28121014e79ab0c66e75f49b4c2c55cdded282864ab5794c431ab",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "NghiLeDetailScreen"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/nghi_le_list_screen.dart": {
+      "sha256": "b4375533edd3ac48b04de8b7fcc80c6bf53de70a8b4fbadf6a393ac63d75b716",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "NghiLeListScreen"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/onboarding/onboarding_screen.dart": {
+      "sha256": "a7dec7d9051765334d830a085fee0a5d5488ab184d2ca8fe2d3a5be81bcd59fb",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "OnboardingScreen",
+        "_OnboardPageData",
+        "_OnboardingScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/settings_screen.dart": {
+      "sha256": "c4d9fcc15f3d2f8a9764d5ed9737c2da7b5cff4b4706730cb7057ed8a5321e63",
+      "role": "configuration",
+      "language": "dart",
+      "symbols": [
+        "SettingsScreen",
+        "_SectionHeader"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/so_create_screen.dart": {
+      "sha256": "cbcfb86fae614dd8093545b69782ec267c1ea945fcab60a5b58c47d3df4d38b8",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoCreateScreen",
+        "_SoCreateScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/so_preview_screen.dart": {
+      "sha256": "b3719e7b28888bc0e122913c0ea54ceb6753da63d007b1766777ff23eaee8ce0",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SoPreviewScreen",
+        "_SoPreviewScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/splash_screen.dart": {
+      "sha256": "6693b7237f2d1cc6c94b92fb695743a2dca2ebbe653f2e832f9387861c0ab68f",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "SplashScreen",
+        "_SplashScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/teleprompter_screen.dart": {
+      "sha256": "ce2628e88991f77dba475305795ad257f971aa2b2ece2e9ae5c2c6e02d061d1f",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "TeleprompterScreen",
+        "_TeleprompterScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/van_khan_detail_screen.dart": {
+      "sha256": "94ca3aefc3a827c0ff9ee4d9ace51e931ea768e856aca1feaf695de1c79dd7e5",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanDetailScreen",
+        "_VanKhanDetailScreenState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/screens/van_khan_list_screen.dart": {
+      "sha256": "2d5b817ac65a08102f9d889837a0f2fc1fbc2ece23608b8a05d93afc65d22a05",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "VanKhanListScreen"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/birth_date_picker_widget.dart": {
+      "sha256": "7676cf78aecca298a7bd7246de823650b3f6ffb74710649fb661601bbae26243",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "BirthDatePickerWidget",
+        "BirthDateResult",
+        "_BirthDatePickerWidgetState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/confirm_dialog.dart": {
+      "sha256": "f2dc13b1582bfa608ea0630cf79ac07fc32066c0ea962921e44214261b207356",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ConfirmDialog"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/connectivity_banner.dart": {
+      "sha256": "95dbf456035a457bd97e6a6d778a5beb7d9d82cf7b8620c21117a2e2929069f9",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ConnectivityBanner",
+        "_ConnectivityBannerState"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/empty_state_widget.dart": {
+      "sha256": "1d7e7dfccf0f4c9347e1d798b8bd0c6db9ce3456ed3e35a0285a3cb560e7714e",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "EmptyStateWidget"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/error_boundary_widget.dart": {
+      "sha256": "0b1b43503231edc34b0b61a5d23bc8627884a6037bd18682569236e501c2ffd3",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "ErrorBoundary",
+        "_DefaultErrorFallback",
+        "_ErrorBoundaryState",
+        "_ErrorCatcher"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "lib/presentation/widgets/lunar_month_grid.dart": {
+      "sha256": "4b84706f2634ce04bae293e2bb30fb7df2cfbefe837aff38a49e31ca6b500f76",
+      "role": "source",
+      "language": "dart",
+      "symbols": [
+        "LunarMonthGrid"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/README.md": {
+      "sha256": "1cf39bfdd3e55f8f62075eb64bca88b2f6d3fef8bfa7bb8d9bf6dbd11c7aa542",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/android_apk_packaging/proposal.md": {
+      "sha256": "988ddb9482726e8d077cfc48ec42899d7227dd661921196924df8a7bf0ab769f",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/android_apk_packaging/tasks.md": {
+      "sha256": "3dc2cf4b2ed8da4a4968c747339955cbf5c580031964f2d87b08ec8255f3f430",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/android_apk_packaging/walkthrough.md": {
+      "sha256": "1138d30aac5e8a943d701131c0eb9a62f8c74daecf736ca1ad210797425c201d",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/app_theme_configuration/walkthrough.md": {
+      "sha256": "5320935741fc460795ee1b32e8b7cbd7f8acca09f42aa6c9ceecf5fd452deae5",
+      "role": "configuration",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/backup_restore/design.md": {
+      "sha256": "3c4666a6df1b0d82d0551de0b445bef95bfe49d3d3035dad8523a4fb25002679",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/backup_restore/proposal.md": {
+      "sha256": "243cf5fdf2cfe960b955066cb069ec5bb6a334b0222bf79db8fcf7e4a31d2673",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/backup_restore/tasks.md": {
+      "sha256": "54cc02dfe29f967e2f4b0add43a0c07880965345eea45ec2f0c03f27258c0467",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/cai-thien-them-thanh-vien/design.md": {
+      "sha256": "375da44e8c84cde9b3416a916cc0b1331997d402709a484a2560726952348470",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/cai-thien-them-thanh-vien/proposal.md": {
+      "sha256": "a31c9b1bbaf153423d3856ea8eade6a527f72b132238ec5331178a0a91d30c38",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/cai-thien-them-thanh-vien/tasks.md": {
+      "sha256": "8317f8db8540a5972875bd65d55500bf344f73eeae022ba78fa76d9570b9f7a1",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/contact_selector/design.md": {
+      "sha256": "c7b4fe03acd36c27b8619386f6b2994440944ce4426ec872e1a31880fd3a0153",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/contact_selector/proposal.md": {
+      "sha256": "0996cf0d6f7b7f3ff17936a3280a25bce69ae6a2a1b68455c0f6c0d74b457772",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/contact_selector/tasks.md": {
+      "sha256": "12c124ef5fbcc1975aa9716cedc55ea72885ac09e9ac6b4d835bd4b564d9331b",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/create_github_repo/design.md": {
+      "sha256": "9226e013629a0efda100a8e82e79105fa9be48e72fa96da247e8cd935bc9343d",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/create_github_repo/tasks.md": {
+      "sha256": "04fdbdff5daf63627349f8335b96f516f127bc868a1d8a5d32cd38baae770548",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/dark_mode/proposal.md": {
+      "sha256": "798dddea987bf1b4801b722116d12450db59ad60415739763686851bb03b6e1e",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/dark_mode/tasks.md": {
+      "sha256": "e2d5787d4fc1af519a73b239a09e1dd4464f442fe8c9529aad0550c4edfd6214",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/dark_mode/walkthrough.md": {
+      "sha256": "519ed761112052f9b0a4484cc3822f74ce01d84232e06c5d214a8bda02388ad5",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/debugging_so_khan/proposal.md": {
+      "sha256": "ad5e45e79327a3aac44f45937ecf29db3f18ec903578839bb203ea3204228dc1",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/debugging_so_khan/tasks.md": {
+      "sha256": "a3e83e4b1cc06e751ccbffe43f877b1e5952c413072c85ec2b77deebd83d935b",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/fix-font-rendering/design.md": {
+      "sha256": "2d668cd4bfe8faf5caeaf86c15614085e982991462cacf25d2c363b200db6a0a",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/fix-font-rendering/proposal.md": {
+      "sha256": "da373eb28b096e78f55225041cf9f4586b5c90bffd3c11783a0eb3b8920e59e2",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/fix-font-rendering/tasks.md": {
+      "sha256": "6b931c878f78e3fb7fcb7b0450e4d9b1805613ebdde29fb096e673166c8c31f0",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/home-onboarding-and-personalization/design.md": {
+      "sha256": "ee18a3503f5d25b3dddb0fdcb694b446084eb2a9c150a68c7e7c1a6d9d929509",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/home-onboarding-and-personalization/proposal.md": {
+      "sha256": "0ac2f78f7708009486f6684e4579f7753a5eca387823496a2308107f3fd5d8ce",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/home-onboarding-and-personalization/tasks.md": {
+      "sha256": "f3d56d6c0199ebc60508019d01148b1c40f797aed9d78633cddf1541296e4a29",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/ios_build_setup/proposal.md": {
+      "sha256": "37269fba444e52e5a5e61da6c04a0c8548dc34bae37877bc7bdd127bcd9d56c6",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/ios_build_setup/tasks.md": {
+      "sha256": "639519512df79f94bb7bf67989e1fe35865dd75e58210c0a29afcf7855567e31",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/khach_hang_tin_chu/design.md": {
+      "sha256": "93a3420d73cfafc03fd8e340edc62f15602e855b2dfedbbaab90c47201eeb056",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [
+        "Khách hàng",
+        "LƯU KHÁCH HÀNG"
+      ],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/khach_hang_tin_chu/tasks.md": {
+      "sha256": "be95105f56f327251e20e46fa5536d94a3c98169173a6215bcf1752f443c0bce",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/layout_fixes/walkthrough.md": {
+      "sha256": "3c6262f9cf6a86254eafafc070312659a835cc52e90f5e596af15f44bebf0248",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/localization_refactoring/proposal.md": {
+      "sha256": "db4354515cd93a16578f5fff93365d160a082f65ec887d9715dfadc945b04528",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/localization_refactoring/tasks.md": {
+      "sha256": "0473b06880d976a8a43835bdc52fde920dac34fbc8882d0db2ace22a3b84dbfa",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/localization_refactoring/walkthrough.md": {
+      "sha256": "818b85ff8bbe44b64a8024fd7268da617db1e60d73512eee5d81e7ba438eca80",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/lunar-calendar-enhancements/design.md": {
+      "sha256": "3bf3ea5aaf4d1947da31e7add353f804d98f4c08caf36ef8025fef4cd829557b",
+      "role": "source",
+      "language": "md",
+      "symbols": [
+        "NhuCauViec"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/lunar-calendar-enhancements/proposal.md": {
+      "sha256": "bc524c761b6d504b601ad1ba317dadd05ccf7cd241001033ee7f1b5568c12932",
+      "role": "source",
+      "language": "md",
+      "symbols": [
+        "NhuCauViec"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/lunar-calendar-enhancements/tasks.md": {
+      "sha256": "f32c38ebbd27efd5171a78a8616d0c5a0f0a99fd9f87e40a2b1773bce8c76c9c",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/macos_build_setup/walkthrough.md": {
+      "sha256": "721db1328a10f692f11ce285d23fba4b8043f7105236ab8457b4097f44acf56e",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/prayer_ui_optimization/proposal.md": {
+      "sha256": "421b006523f0b4f51eeadbf8cb16787edc0326a23d4f592c8322adec6cca307c",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/prayer_ui_optimization/tasks.md": {
+      "sha256": "722e5caef96ad1f6945d0bcd0c1e7d0bf35997bd3b311626d5060629c99f7d76",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/prayer_ui_optimization/walkthrough.md": {
+      "sha256": "721db5776e7b48bfadfcbbb709a00be0f7ddf7880365131cd6f6179601a9069f",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/professional-priest-services/proposal.md": {
+      "sha256": "a11a175165d80a5c9958cf7e01fb75621a28206b7e5c9f9811378e42e32fe296",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/review_cai_tien_flutter/proposal.md": {
+      "sha256": "f827c8e62bbe11ff2fbdf1f02698c028568b223687f7b7405fa00aac04708b58",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/setup-flutter-env/design.md": {
+      "sha256": "ff11f226544105b4f1f6fe3b23dae953bf7efeeb9255c4ebb85190e3fac13a2d",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/setup-flutter-env/tasks.md": {
+      "sha256": "9e18d82b63debac2b5ebd4664b86568622ec6e75c664e171e197c08a0cfa71da",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/so-han-viet/proposal.md": {
+      "sha256": "58f8ad26b081836ccbf1d5cc1c08dc760b1462c7757856d8971f925f982ed503",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/spiritual_profile_so_format/proposal.md": {
+      "sha256": "987f0dc734a7cb842a050bb7816f4a3cd83d023d99f3d7ebd48e06a4478f0a58",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/spiritual_research_flow/proposal.md": {
+      "sha256": "3d8760f0e934d7362aaafbe50ddfd195ab4f4e2efa98c6f3b191cf1e4a839e7e",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/spiritual_research_flow/tasks.md": {
+      "sha256": "379c1020a56880d483fc0174bb2b936361a8b9e565e711916a086283dbe9bf52",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/spiritual_research_flow/walkthrough.md": {
+      "sha256": "5ef84ff2da7b4910e0e2403e5b3f02acde60dc0ddb32684dc16fdf69c6824729",
+      "role": "source",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/testing_strategy/proposal.md": {
+      "sha256": "111b028585a9b145136d06bb6d5d234813a4b9680c72585b80078252c5c43328",
+      "role": "test",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "openspec/changes/testing_strategy/tasks.md": {
+      "sha256": "b3672b32c5ee9a91e2f85f9e7cf857554792b287798907d02605d313af587c5a",
+      "role": "test",
+      "language": "md",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/app_theme_test.dart": {
+      "sha256": "e4a5f26e16036d0a36b7ba9cc874d8900481351485f8a37e2f1ac60fd0553f17",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/datasources/data_integrity_test.dart": {
+      "sha256": "df41271fa69f6fd0e91aed60acd226316ae43acb08f4106cbca0d874fd61db8e",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/helpers/mock_shared_preferences.dart": {
+      "sha256": "6b31ea56aa3b4cf5e989241c37e2655b8b23dda7d3a490a0e14b5ba1cf5a4aa1",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/helpers/test_helpers.dart": {
+      "sha256": "d25547fb98c977109b91b6ac90d3d8779b79fee285da4762387f043c737947b8",
+      "role": "test",
+      "language": "dart",
+      "symbols": [
+        "MockDatabaseHelper"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/lunar_calendar_test.dart": {
+      "sha256": "bca29ba9f11766e1ee6edd7a0f774b5f1f5866c53827a382a97e91fa88c8445c",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/gia_tien_test.dart": {
+      "sha256": "1bebd1c73568746b873f8ad36890103685ff3d675544a75c9ccebdba5fd85462",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/khach_hang_date_fields_test.dart": {
+      "sha256": "8ca47c885b60f9193e2d1e106d742c506eefc3a2b022cd178660838bc04e7fcc",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/lich_cung_model_test.dart": {
+      "sha256": "85635908941f41123b9552fe1053a832ec61022f359d6c530542c13c52616f6d",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/nghi_le_test.dart": {
+      "sha256": "e72152c1a55c2770c789153130f0bcceaa27cc1e5e840bde869c63fd86541eff",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/professional_services_test.dart": {
+      "sha256": "843311077409d5a33dbbb3159babce3d9177993a726d791afeb29bae4708a798",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/so_template_test.dart": {
+      "sha256": "02cb205734f7ad2e14528da308a4437bfd21fd659545a0912db3ba9d1cced525",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/models/van_khan_test.dart": {
+      "sha256": "3d53ed247a311dcdece773f00a8e07d55f5c46473a81abe9990dfa3189cb1b14",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/navigation/app_router_detail_test.dart": {
+      "sha256": "6aa2cd9e8a1da255948fc9dc72989ee738649136e019a128fe1a8683c9d3d34f",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/navigation/app_router_test.dart": {
+      "sha256": "10e76012a2f2b4fd225e3584aed464044f005c3643cf3372e411e8db56a0bcc0",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/gia_tien_provider_test.dart": {
+      "sha256": "20fee224ead3b5d779594bc29b945b83877fc827469a66d00c43c34bb59f1007",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/khach_hang_provider_test.dart": {
+      "sha256": "3a43bd2e0c0b2e18b48a5ec8ed975355b1e4e2f4caad204b4bf2a66b67ba65ef",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/lich_am_provider_test.dart": {
+      "sha256": "4876380efab477cc3ba12066dc78f9644e63b8e35f5c933de4b357f5f0afd307",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/lich_cung_provider_test.dart": {
+      "sha256": "2517db4ea411b217d6c5e90de34ea30967536a384005d9371529976aceb121a9",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/settings_provider_test.dart": {
+      "sha256": "a5d559b4a9c632a4e27968fe16c4d80f52325ea7327b81b62185ebc4e1c041b0",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/providers/van_khan_provider_test.dart": {
+      "sha256": "a5f9e4891bedc5482728e6217496b1f9e22fa9c7ca799cb471453ee8006523f1",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/home_screen_test.dart": {
+      "sha256": "ee25c316b094d4781a8a0893b81ea43f0f15ff1e14143b4212e748efe9a45111",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/lich_am_screen_test.dart": {
+      "sha256": "2659145e2120b15ce2e0de50d2547e6f0780d32209cd18101b48847398f50998",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/settings_screen_test.dart": {
+      "sha256": "3b4f669731f7d1d70cbdd3d2886894466fc982ad4df41357fc31162b2bb65ba8",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/splash_screen_test.dart": {
+      "sha256": "bb93d4672e9ca33a9084698accb51dcc539d0903bbdb7e4a891763dac78f3f80",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/van_khan_detail_screen_test.dart": {
+      "sha256": "17eca69c7738b037e4df3842e9e76c1f0f756469fc685a1ace4790ffbf0a8cdf",
+      "role": "test",
+      "language": "dart",
+      "symbols": [
+        "FakeKhachHang"
+      ],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/screens/van_khan_list_screen_test.dart": {
+      "sha256": "fcbfd0e0eb0460f286d554066558fef20a5a7e692403222c07339e912f51a4f8",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/services/tts_service_test.dart": {
+      "sha256": "cd5a6217ec48ab5439345eb16ba94b37170b54759fdebf0394636d7bff155f6f",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/utils/han_tu_rendering_test.dart": {
+      "sha256": "4010c30f2fac6f5d9c465738b4db7b3fef001d2a8a08698091f5cc1aaa0ebf8a",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/utils/lunar_calendar_helpers_test.dart": {
+      "sha256": "e68dba75ba4f0e8bbc7ca7358d00f833ac14bebf1487a24a61f70f015b34c966",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/utils/pdf_generator_test.dart": {
+      "sha256": "6c9e86d5e97c0a8dbab45f666a956e3f01e1bace8d4067b5ee7c68b0b77f9c3b",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/utils/sino_vietnamese_converter_test.dart": {
+      "sha256": "634d37af5480b2c0d9b44a53bb79276aaa3e2a0fc73dcc2e2549075aabe0f542",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/utils/van_khan_parser_test.dart": {
+      "sha256": "7ec1fce2da21115321813ac15bda436c3cdf3296806cc77b87da68016ba48be4",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/widgets/birth_date_picker_test.dart": {
+      "sha256": "77f2fc42a5223fadf2d13c2cd56cc104fd9cf5f19c4ca90710a3025b58f7721a",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/widgets/lunar_month_grid_test.dart": {
+      "sha256": "5f99d91324c30a5e37336b3e675bb5d96843752f13c3da5428452ea00cb0dbdf",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    },
+    "test/widgets/so_create_screen_responsive_test.dart": {
+      "sha256": "7b296594de643c6032ef7b95b5484ecd41003c8c10bf9f334c1204adf0795684",
+      "role": "test",
+      "language": "dart",
+      "symbols": [],
+      "imports": [],
+      "routes": [],
+      "config_keys": [],
+      "environment_variables": []
+    }
+  },
+  "artifacts": [
+    {
+      "id": "SYSTEM-CONFIGURATION",
+      "kind": "configuration",
+      "status": "observed",
+      "path": "qa/knowledge/system/configuration.md",
+      "sha256": "ebaca8fd0adb9e97cff01538a4d1cdfed51b195e2b28026afa9068bf88055785",
+      "updated_at": "2026-07-03T19:30:00+00:00",
+      "approved_by": "",
+      "approved_at": "",
+      "supersedes": "",
+      "sources": [
+        {
+          "path": "qa/config.json",
+          "locator": "mobile, provider, test",
+          "sha256": "bd419cbc09abb8a4346e812c65cbe12ac167a3eb679c980f00936b816175299b",
+          "kind": "observed-configuration"
+        }
+      ]
+    },
+    {
+      "id": "KNOWLEDGE-INDEX",
+      "kind": "index",
+      "status": "observed",
+      "path": "qa/knowledge/INDEX.md",
+      "sha256": "22d14d3eaed9883e53edf6e3a6829b161eaa6a6bdcad763a7c5dec3455637e08",
+      "updated_at": "1970-01-01T00:00:00+00:00",
+      "approved_by": "",
+      "approved_at": "",
+      "supersedes": "",
+      "sources": []
+    },
+    {
+      "id": "SYSTEM-OVERVIEW",
+      "kind": "system",
+      "status": "observed",
+      "path": "qa/knowledge/system/overview.md",
+      "sha256": "62bab1ab8e7d1aef49919bab9ec90474f1277f9008a369ad358df80d1710eb69",
+      "updated_at": "2026-07-03T19:30:00+00:00",
+      "approved_by": "",
+      "approved_at": "",
+      "supersedes": "",
+      "sources": [
+        {
+          "path": "lib/core/navigation/app_router.dart",
+          "locator": "appRouter",
+          "sha256": "89ace26d3cc267670c8bf9fc3739824b8fede27e62cc2d894a31d18e4695459d",
+          "kind": "observed-source"
+        },
+        {
+          "path": "integration_test/app_smoke_test.dart",
+          "locator": "App Smoke Test",
+          "sha256": "081c5089c38cb32f8b9b4abb8d8cc74c91585ee14f8b2a64e26afb2174c09f6c",
+          "kind": "observed-test"
+        },
+        {
+          "path": "integration_test/so_create_flow_test.dart",
+          "locator": "SoCreateScreen Dropdown Integration Test",
+          "sha256": "c38e81d63fd3c15c648421d3784f2d0f28a5e2b0eeba72b00578f61f47607f08",
+          "kind": "observed-test"
+        }
+      ]
+    }
+  ],
+  "last_scan": {
+    "completed_at": "2026-07-03T19:30:30+00:00",
+    "access_tier": "white-box",
+    "new": 163,
+    "changed": 0,
+    "deleted": 0
+  }
+}

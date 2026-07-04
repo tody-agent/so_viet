@@ -15,10 +15,7 @@ import 'package:so_viet/presentation/providers/lich_cung_provider.dart';
 /// Pumps the full app with all providers for integration testing.
 Future<void> pumpTestApp(WidgetTester tester) async {
   // Initialize FFI for desktop/test environments
-  if (!kIsWeb &&
-      (defaultTargetPlatform == TargetPlatform.windows ||
-          defaultTargetPlatform == TargetPlatform.linux ||
-          defaultTargetPlatform == TargetPlatform.macOS)) {
+  if (!kIsWeb) {
     sqfliteFfiInit();
     databaseFactory = databaseFactoryFfi;
   }

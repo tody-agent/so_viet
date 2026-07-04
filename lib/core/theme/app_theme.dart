@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app_colors.dart';
 
 class AppTheme {
   AppTheme._();
 
   static ThemeData lightTheme({double textScale = 1.0}) {
-    final base = ThemeData.light(useMaterial3: true);
-    return base.copyWith(
+    return ThemeData(
+      useMaterial3: true,
+      brightness: Brightness.light,
+      fontFamily: 'NotoSerif',
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.primary,
         primary: AppColors.primary,
@@ -16,18 +17,26 @@ class AppTheme {
         brightness: Brightness.light,
       ),
       scaffoldBackgroundColor: AppColors.paper,
-      textTheme: _textTheme(base.textTheme, AppColors.textDark, textScale),
+      textTheme: _textTheme(const TextTheme(), AppColors.textDark, textScale),
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.primary,
         foregroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,
         titleTextStyle: TextStyle(
+          fontFamily: 'NotoSerif',
           color: Colors.white,
           fontSize: 20,
           fontWeight: FontWeight.w600,
           letterSpacing: 0.5,
         ),
+      ),
+      tabBarTheme: TabBarThemeData(
+        labelColor: Colors.white,
+        unselectedLabelColor: Colors.white.withOpacity(0.7),
+        indicatorColor: AppColors.secondary,
+        labelStyle: const TextStyle(fontFamily: 'NotoSerif', fontWeight: FontWeight.w600, fontSize: 16),
+        unselectedLabelStyle: const TextStyle(fontFamily: 'NotoSerif', fontWeight: FontWeight.normal, fontSize: 16),
       ),
       cardTheme: CardThemeData(
         color: AppColors.surface,
@@ -43,7 +52,7 @@ class AppTheme {
           foregroundColor: Colors.white,
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 14),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+          textStyle: const TextStyle(fontFamily: 'NotoSerif', fontSize: 16, fontWeight: FontWeight.w600),
         ),
       ),
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
@@ -73,7 +82,6 @@ class AppTheme {
   }
 
   static ThemeData darkTheme({double textScale = 1.0}) {
-    final base = ThemeData.dark(useMaterial3: true);
     final darkPrimary = const Color(0xFFBA3C3C);
     final darkSecondary = const Color(0xFFD49A44);
     final darkScaffoldBg = const Color(0xFF261A16);
@@ -81,7 +89,10 @@ class AppTheme {
     final darkText = const Color(0xFFFAF3E0);
     final darkMutedText = const Color(0xFF9E8670);
 
-    return base.copyWith(
+    return ThemeData(
+      useMaterial3: true,
+      brightness: Brightness.dark,
+      fontFamily: 'NotoSerif',
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.primary,
         primary: darkPrimary,
@@ -90,18 +101,26 @@ class AppTheme {
         brightness: Brightness.dark,
       ),
       scaffoldBackgroundColor: darkScaffoldBg,
-      textTheme: _textTheme(base.textTheme, darkText, textScale),
+      textTheme: _textTheme(const TextTheme(), darkText, textScale),
       appBarTheme: const AppBarTheme(
         backgroundColor: Color(0xFF2E1F1A),
         foregroundColor: Color(0xFFFAF3E0),
         elevation: 0,
         centerTitle: true,
         titleTextStyle: TextStyle(
+          fontFamily: 'NotoSerif',
           color: Color(0xFFFAF3E0),
           fontSize: 20,
           fontWeight: FontWeight.w600,
           letterSpacing: 0.5,
         ),
+      ),
+      tabBarTheme: TabBarThemeData(
+        labelColor: const Color(0xFFFAF3E0),
+        unselectedLabelColor: const Color(0xFFFAF3E0).withOpacity(0.7),
+        indicatorColor: darkSecondary,
+        labelStyle: const TextStyle(fontFamily: 'NotoSerif', fontWeight: FontWeight.w600, fontSize: 16),
+        unselectedLabelStyle: const TextStyle(fontFamily: 'NotoSerif', fontWeight: FontWeight.normal, fontSize: 16),
       ),
       cardTheme: CardThemeData(
         color: darkSurface,
@@ -117,7 +136,7 @@ class AppTheme {
           foregroundColor: const Color(0xFFFAF3E0),
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 14),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+          textStyle: const TextStyle(fontFamily: 'NotoSerif', fontSize: 16, fontWeight: FontWeight.w600),
         ),
       ),
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
@@ -147,43 +166,27 @@ class AppTheme {
   }
 
   static TextTheme _textTheme(TextTheme base, Color color, double scale) {
-    final googleTheme = GoogleFonts.beVietnamProTextTheme(base).apply(
-      bodyColor: color,
-      displayColor: color,
+    final TextStyle baseStyle = TextStyle(
+      fontFamily: 'NotoSerif',
+      color: color,
     );
 
     return TextTheme(
-      displayLarge: _scaleStyle(googleTheme.displayLarge, 57, scale),
-      displayMedium: _scaleStyle(googleTheme.displayMedium, 45, scale),
-      displaySmall: _scaleStyle(googleTheme.displaySmall, 36, scale),
-      headlineLarge: _scaleStyle(googleTheme.headlineLarge, 32, scale),
-      headlineMedium: _scaleStyle(googleTheme.headlineMedium, 28, scale),
-      headlineSmall: _scaleStyle(googleTheme.headlineSmall, 24, scale),
-      titleLarge: _scaleStyle(googleTheme.titleLarge, 22, scale),
-      titleMedium: _scaleStyle(googleTheme.titleMedium, 16, scale),
-      titleSmall: _scaleStyle(googleTheme.titleSmall, 14, scale),
-      bodyLarge: _scaleStyle(googleTheme.bodyLarge, 16, scale),
-      bodyMedium: _scaleStyle(googleTheme.bodyMedium, 14, scale),
-      bodySmall: _scaleStyle(googleTheme.bodySmall, 12, scale),
-      labelLarge: _scaleStyle(googleTheme.labelLarge, 14, scale),
-      labelMedium: _scaleStyle(googleTheme.labelMedium, 12, scale),
-      labelSmall: _scaleStyle(googleTheme.labelSmall, 11, scale),
-    ).copyWith(
-      displayLarge: GoogleFonts.notoSerif(
-        fontSize: 32 * scale,
-        fontWeight: FontWeight.bold,
-        color: color,
-      ),
-      displayMedium: GoogleFonts.notoSerif(
-        fontSize: 28 * scale,
-        fontWeight: FontWeight.bold,
-        color: color,
-      ),
-      headlineMedium: GoogleFonts.notoSerif(
-        fontSize: 22 * scale,
-        fontWeight: FontWeight.w600,
-        color: color,
-      ),
+      displayLarge: _scaleStyle(base.displayLarge?.merge(baseStyle), 57, scale)?.copyWith(fontWeight: FontWeight.bold),
+      displayMedium: _scaleStyle(base.displayMedium?.merge(baseStyle), 45, scale)?.copyWith(fontWeight: FontWeight.bold),
+      displaySmall: _scaleStyle(base.displaySmall?.merge(baseStyle), 36, scale),
+      headlineLarge: _scaleStyle(base.headlineLarge?.merge(baseStyle), 32, scale),
+      headlineMedium: _scaleStyle(base.headlineMedium?.merge(baseStyle), 28, scale)?.copyWith(fontWeight: FontWeight.w600),
+      headlineSmall: _scaleStyle(base.headlineSmall?.merge(baseStyle), 24, scale),
+      titleLarge: _scaleStyle(base.titleLarge?.merge(baseStyle), 22, scale),
+      titleMedium: _scaleStyle(base.titleMedium?.merge(baseStyle), 16, scale),
+      titleSmall: _scaleStyle(base.titleSmall?.merge(baseStyle), 14, scale),
+      bodyLarge: _scaleStyle(base.bodyLarge?.merge(baseStyle), 16, scale),
+      bodyMedium: _scaleStyle(base.bodyMedium?.merge(baseStyle), 14, scale),
+      bodySmall: _scaleStyle(base.bodySmall?.merge(baseStyle), 12, scale),
+      labelLarge: _scaleStyle(base.labelLarge?.merge(baseStyle), 14, scale),
+      labelMedium: _scaleStyle(base.labelMedium?.merge(baseStyle), 12, scale),
+      labelSmall: _scaleStyle(base.labelSmall?.merge(baseStyle), 11, scale),
     );
   }
 

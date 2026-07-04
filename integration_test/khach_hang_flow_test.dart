@@ -7,14 +7,14 @@ import 'helpers/test_app.dart';
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
-  group('Luồng Tín Chủ (Khách Hàng) E2E', () {
-    testWidgets('Thêm mới tín chủ và xác nhận trong danh sách',
+  group('Luồng Gia Chủ (Khách Hàng) E2E', () {
+    testWidgets('Thêm mới gia chủ và xác nhận trong danh sách',
         (tester) async {
       await pumpTestApp(tester);
 
-      // Navigate to Tín Chủ tab
-      final tinChuTab = find.text('Tín Chủ');
-      if (tinChuTab.evaluate().isEmpty) {
+      // Navigate to Gia Chủ tab
+      final giaChuTab = find.text('Danh Bạ Gia Chủ');
+      if (giaChuTab.evaluate().isEmpty) {
         // Try alternative text
         final khachHangTab = find.text('Khách Hàng');
         if (khachHangTab.evaluate().isNotEmpty) {
@@ -22,7 +22,7 @@ void main() {
           await tester.pumpAndSettle();
         }
       } else {
-        await tester.tap(tinChuTab);
+        await tester.tap(giaChuTab);
         await tester.pumpAndSettle();
       }
 

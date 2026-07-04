@@ -12,6 +12,7 @@ class NghiLe {
   final int soLay;
   final List<String> kiengKy;
   final String ghiChu;
+  final String? soTemplateId;
 
   const NghiLe({
     required this.id,
@@ -26,5 +27,6 @@ class NghiLe {
     this.soLay = 3,
     required this.kiengKy,
     this.ghiChu = '',
+    this.soTemplateId,
   });
 }

@@ -22,11 +22,24 @@ class LichAmProvider extends ChangeNotifier {
   String? get prefilledVanKhanId => _prefilledVanKhanId;
   int? get prefilledKhachHangId => _prefilledKhachHangId;
 
-  LunarInfo get currentLunarInfo => LunarCalendarUtil.getLunarInfo(_selectedDate);
+  LunarInfo get currentLunarInfo {
+    try {
+      return LunarCalendarUtil.getLunarInfo(_selectedDate);
+    } catch (e) {
+      debugPrint('LichAmProvider: Error getting lunar info: $e');
+      // Return a safe default
+      return LunarCalendarUtil.getLunarInfo(DateTime.now());
+    }
+  }
 
   String? get leTietToday {
-    final info = currentLunarInfo;
-    return LunarCalendarUtil.getLeTietName(info.lunarDay, info.lunarMonth);
+    try {
+      final info = currentLunarInfo;
+      return LunarCalendarUtil.getLeTietName(info.lunarDay, info.lunarMonth);
+    } catch (e) {
+      debugPrint('LichAmProvider: Error getting le tiet: $e');
+      return null;
+    }
   }
 
   void setDate(DateTime date) {
@@ -103,10 +116,19 @@ class LichAmProvider extends ChangeNotifier {
 
   /// Trả về 42 ngày (6 tuần) để vẽ lưới lịch tháng (từ Thứ 2 đến Chủ nhật)
   List<DateTime> getDaysInMonthView() {
-    final firstDayOfMonth = DateTime(_selectedDate.year, _selectedDate.month, 1);
-    int weekday = firstDayOfMonth.weekday; // Thứ 2 = 1, Chủ nhật = 7
-    int daysBefore = weekday - 1; // số ngày bù từ tháng trước
-    final start = firstDayOfMonth.subtract(Duration(days: daysBefore));
-    return List.generate(42, (index) => start.add(Duration(days: index)));
+    try {
+      final firstDayOfMonth = DateTime(_selectedDate.year, _selectedDate.month, 1);
+      int weekday = firstDayOfMonth.weekday; // Thứ 2 = 1, Chủ nhật = 7
+      int daysBefore = weekday - 1; // số ngày bù từ tháng trước
+      final start = firstDayOfMonth.subtract(Duration(days: daysBefore));
+      return List.generate(42, (index) => start.add(Duration(days: index)));
+    } catch (e) {
+      debugPrint('LichAmProvider: Error generating month view: $e');
+      // Fallback to current month
+      final now = DateTime.now();
+      final firstDay = DateTime(now.year, now.month, 1);
+      final start = firstDay.subtract(Duration(days: firstDay.weekday - 1));
+      return List.generate(42, (index) => start.add(Duration(days: index)));
+    }
   }
 }

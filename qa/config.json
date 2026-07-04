@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "access_tier": "white-box",
+  "targets": {
+    "environment": "local",
+    "web_base_url": "http://127.0.0.1:3000",
+    "api_base_url": "http://127.0.0.1:3000/api"
+  },
+  "auth": {
+    "storage_state_path": "",
+    "header_env": {}
+  },
+  "provider": {
+    "kind": "github",
+    "api_base_url": "",
+    "project": "",
+    "repo": "tody-agent/so_viet",
+    "token_env": "GH_TOKEN"
+  },
+  "ci": {
+    "staging_branch": "staging",
+    "automation_enabled": true,
+    "nightly_cron": "0 2 * * *"
+  },
+  "test": {
+    "browsers": [
+      "chromium"
+    ],
+    "smoke_tag": "@smoke",
+    "confirmation_runs": 2,
+    "route_tag_map": {}
+  },
+  "mobile": {
+    "enabled": true,
+    "runner": "maestro",
+    "flow_dir": "tests/qa/mobile",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "app_id": "com.example.soViet",
+      "device_env": "QA_IOS_DEVICE"
+    },
+    "android": {
+      "app_id": "com.example.so_viet",
+      "device_env": "QA_ANDROID_DEVICE"
+    },
+    "openphone": {
+      "enabled": false,
+      "root_env": "OPENPHONE_ROOT",
+      "revision": "4b8f8106e863eaca11f3d4e89682c0c4219e5e7a",
+      "wda_url_env": "WDA_URL",
+      "allow_autonomous": false
+    }
+  },
+  "knowledge": {
+    "enabled": true,
+    "auto_capture": true,
+    "language": "en",
+    "source_roots": [
+      "lib",
+      "test",
+      "integration_test",
+      "openspec"
+    ],
+    "exclude_globs": [
+      "**/build/**",
+      "**/.dart_tool/**",
+      "**/Pods/**",
+      "**/ephemeral/**"
+    ]
+  }
+}

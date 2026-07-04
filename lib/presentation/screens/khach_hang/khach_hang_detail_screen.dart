@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../data/datasources/so_templates_data.dart';
@@ -117,12 +118,40 @@ class _KhachHangDetailScreenState extends State<KhachHangDetailScreen> {
             ),
           ),
           const SizedBox(height: 20),
-          ElevatedButton.icon(
-            onPressed: () => _showQuickSoDialog(context, kh),
-            icon: const Icon(Icons.description, size: 28),
-            label: Text(l10n.btnCreatePetitionForCustomer,
-                style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
-            style: ElevatedButton.styleFrom(padding: const EdgeInsets.symmetric(vertical: 18)),
+          Row(
+            children: [
+              Expanded(
+                flex: 2,
+                child: ElevatedButton.icon(
+                  onPressed: () => _showQuickSoDialog(context, kh),
+                  icon: const Icon(Icons.description, size: 22),
+                  label: Text(
+                    l10n.btnCreatePetitionForCustomer,
+                    style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+                  ),
+                  style: ElevatedButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(vertical: 16),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                flex: 1,
+                child: OutlinedButton.icon(
+                  onPressed: () {
+                    context.push('/so-history', extra: kh.id);
+                  },
+                  icon: const Icon(Icons.history, size: 22),
+                  label: const Text(
+                    'Lịch sử',
+                    style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+                  ),
+                  style: OutlinedButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(vertical: 16),
+                  ),
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 20),
           _buildSchedulesSection(context, kh, settings),
@@ -737,7 +766,7 @@ class _ScheduleFormDialogState extends State<_ScheduleFormDialog> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              '${isVi ? "Tín chủ" : "Devotee"}: ${widget.khachHang.hoTenChu}',
+              '${isVi ? "Gia chủ" : "Devotee"}: ${widget.khachHang.hoTenChu}',
               style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 16),
             ),
             const SizedBox(height: 16),

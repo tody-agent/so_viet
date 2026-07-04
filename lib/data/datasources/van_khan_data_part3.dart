@@ -475,14 +475,14 @@ Con kính lạy ba vị Tam Tai cai quản năm:....
 - Năm Tang Môn:...
 - Năm Bệnh Phù:...
 
-Tín chủ con là:..................................................................
+Gia chủ con là:..................................................................
 Sinh năm:..................
 Năm nay phạm Tam Tai năm thứ:.... (1, 2 hoặc 3)
 Ngụ tại:.............................................................................
 
 Hôm nay là ngày... tháng... năm... âm lịch.
 
-Tín chủ con biết năm nay phạm Tam Tai, lòng bất an. Nay thành tâm sửa biện hương hoa lễ vật, hình nhân thế mạng, kính dâng lên các Ngài.
+Gia chủ con biết năm nay phạm Tam Tai, lòng bất an. Nay thành tâm sửa biện hương hoa lễ vật, hình nhân thế mạng, kính dâng lên các Ngài.
 
 Cúi xin các Ngài Tam Tai từ bi rủ lòng:
 - Giải trừ tai ách 3 năm Tam Tai
@@ -493,7 +493,7 @@ Cúi xin các Ngài Tam Tai từ bi rủ lòng:
 
 Con xin hình nhân thế mạng - chịu thay cho con những tai ách trong năm.
 
-Tín chủ con xin sống lương thiện, kiêng cử việc lớn (xây nhà, cưới hỏi, đầu tư lớn) trong năm Tam Tai.
+Gia chủ con xin sống lương thiện, kiêng cử việc lớn (xây nhà, cưới hỏi, đầu tư lớn) trong năm Tam Tai.
 
 Chúng con lễ bạc tâm thành, cúi xin chứng giám phù hộ độ trì.
 
@@ -530,13 +530,13 @@ Con kính lạy chư Phật, chư vị Bồ Tát.
 Con kính lạy Đức Mẫu Liễu Hạnh từ bi.
 Con kính lạy chư vị Tổ tiên.
 
-Tín chủ con là:..................................................................
+Gia chủ con là:..................................................................
 Sinh ngày... tháng... năm...
 Ngụ tại:.............................................................................
 
 Hôm nay là ngày... tháng... năm... âm lịch.
 
-Tín chủ con từ nhiều kiếp trước có thể đã kết duyên với một người (hoặc vong linh) ở cõi âm. Vì duyên cũ chưa giải, nên kiếp này tình duyên gặp nhiều trắc trở:
+Gia chủ con từ nhiều kiếp trước có thể đã kết duyên với một người (hoặc vong linh) ở cõi âm. Vì duyên cũ chưa giải, nên kiếp này tình duyên gặp nhiều trắc trở:
 - Hay yêu nhầm người không phù hợp
 - Mối tình tan vỡ liên tục không rõ lý do
 - Đến tuổi mà chưa có nhân duyên
@@ -551,7 +551,7 @@ Hôm nay con thành tâm sám hối, cầu xin chư Phật, chư Bồ Tát và c
 
 Con xin cảm tạ tiền duyên đã đồng hành kiếp trước. Nay duyên đã hết, xin để mỗi người đi con đường riêng.
 
-Tín chủ con lễ bạc tâm thành, cúi xin được giải thoát.
+Gia chủ con lễ bạc tâm thành, cúi xin được giải thoát.
 
 Nam mô A Di Đà Phật! (3 lần)''',
       huongDanDoc: 'Lễ cắt tiền duyên nên nhờ chùa hoặc thầy có uy tín. KHÔNG tự ý làm tại nhà. Tâm thành sám hối là quan trọng nhất.',
@@ -578,12 +578,12 @@ Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.
 Con kính lạy ngài Bản cảnh Thành Hoàng, Bản gia Táo quân.
 Con kính lạy Tổ tiên nội ngoại.
 
-Tín chủ con là:..................................................................
+Gia chủ con là:..................................................................
 Ngụ tại:.............................................................................
 
 Hôm nay là ngày... tháng Chạp năm... âm lịch.
 
-Năm cũ sắp qua, năm mới sắp đến. Tín chủ con thành tâm sửa biện hương hoa lễ vật để tạ ơn:
+Năm cũ sắp qua, năm mới sắp đến. Gia chủ con thành tâm sửa biện hương hoa lễ vật để tạ ơn:
 
 Tạ ơn Trời Đất:
 - Đã cho mưa thuận gió hòa
@@ -640,14 +640,14 @@ Con kính lạy chư vị Tinh Quân:
 - Sao La Hầu (ngày 8 âm)
 - Sao Kế Đô (ngày 18 âm)
 
-Tín chủ con là:..................................................................
+Gia chủ con là:..................................................................
 Sinh năm:..................
 Năm nay sao chiếu mệnh là:.................. (1 trong 9 sao trên)
 Ngụ tại:.............................................................................
 
 Hôm nay là ngày... (ngày tương ứng với sao) tháng... năm... âm lịch.
 
-Tín chủ con thành tâm sửa biện hương hoa lễ vật, thắp.... đèn (số đèn theo sao), kính dâng lên Ngài Tinh Quân:.....
+Gia chủ con thành tâm sửa biện hương hoa lễ vật, thắp.... đèn (số đèn theo sao), kính dâng lên Ngài Tinh Quân:.....
 
 Cúi xin Ngài Tinh Quân:..... rủ lòng từ bi:
 - Sao tốt thì tăng thêm phúc lộc
@@ -657,7 +657,7 @@ Cúi xin Ngài Tinh Quân:..... rủ lòng từ bi:
 
 Con xin sám hối lỗi lầm, nguyện làm việc thiện.
 
-Tín chủ con lễ bạc tâm thành, cúi xin chứng giám phù hộ độ trì.
+Gia chủ con lễ bạc tâm thành, cúi xin chứng giám phù hộ độ trì.
 
 Nam mô A Di Đà Phật! (3 lần)''',
       huongDanDoc: 'Mỗi sao cúng vào ngày riêng trong tháng. Số đèn: La Hầu 9, Kế Đô 21, Thái Bạch 8, Thổ Tú 5, Thái Dương 12, Thái Âm 7, Mộc Đức 20, Thủy Diệu 7, Vân Hớn 15.',
@@ -806,13 +806,13 @@ Con kính lạy Đức Hoàng thiên Hậu Thổ chư vị Tôn thần.
 Con kính lạy các Ngài Ngũ phương, Ngũ đế, Ngũ nhạc thánh đế, Nhị thập thái khí thần quan, Địa mạch thần quan, Thanh Long Bạch Hổ, chư vị thổ thần cùng quyến thuộc.
 Con kính lạy các ngài Kim Niên Đương cai Tôn thần, Bản cảnh Thành hoàng Tôn thần và các vị thần minh cai quản trong khu vực này.
 
-Tín chủ con là:.........................................................................
+Gia chủ con là:.........................................................................
 Ngụ tại:....................................................................................
 
 Hôm nay là ngày...... tháng...... năm...... âm lịch.
-Tín chủ con thành tâm sắm sửa hương hoa lễ vật, thiết lập hương án trước ban tiền dâng lên các đấng tôn thần, cầu xin được bồi hoàn địa mạch.
+Gia chủ con thành tâm sắm sửa hương hoa lễ vật, thiết lập hương án trước ban tiền dâng lên các đấng tôn thần, cầu xin được bồi hoàn địa mạch.
 
-Tín chủ con có lời thưa rằng: Bởi vì trước đây, trong quá trình sinh sống, xây dựng dựng nhà cửa hoặc đào xới đất cát, vô tình làm tổn thương đến Long Mạch, mạo phạm thần uy, ảnh hưởng khí mạch đất đai khu vực này. 
+Gia chủ con có lời thưa rằng: Bởi vì trước đây, trong quá trình sinh sống, xây dựng dựng nhà cửa hoặc đào xới đất cát, vô tình làm tổn thương đến Long Mạch, mạo phạm thần uy, ảnh hưởng khí mạch đất đai khu vực này. 
 
 Nay chúng con thành tâm thiết lễ sám hối, dâng lên lễ vật hương đăng kim ngân tài bảo cùng ngũ hành thổ linh tôn vật, cầu xin chư vị Thần linh chứng giám tâm thành, gia ân xá tội, phục hồi địa mạch, an định long thần.
 
@@ -891,7 +891,7 @@ Con kính lạy Đức Địa Tạng Vương Bồ Tát cứu độ chúng sinh.
 Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn Thần.
 Con kính lạy các ngài Bản xứ Thần Linh Thổ Địa, Sơn Thần Long Mạch Tôn Thần cai quản khu vực nghĩa trang này.
 
-Tín chủ con là:.........................................................................
+Gia chủ con là:.........................................................................
 Ngụ tại:....................................................................................
 
 Hôm nay ngày...... tháng...... năm...... âm lịch.
@@ -901,7 +901,7 @@ Kính lạy các vị linh thần: Nhân ngày lành tháng tốt, tiết trời
 
 Kính xin chư vị Thần linh thương xót chứng giám, khai thông mạch đất, hộ vệ thần linh cho việc di dời cát táng được hanh thông suôn sẻ, mẹ tròn con vuông, không gặp chướng trở.
 
-Tín chủ con lại kính xin hương linh người đã khuất hoan hỷ chứng tri lòng hiếu thảo của con cháu, chuyển nơi an nghỉ sang cát địa mới yên ấm thuận lợi.
+Gia chủ con lại kính xin hương linh người đã khuất hoan hỷ chứng tri lòng hiếu thảo của con cháu, chuyển nơi an nghỉ sang cát địa mới yên ấm thuận lợi.
 
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.
 
@@ -930,7 +930,7 @@ Con kính lạy Đức Địa Tạng Vương Bồ Tát.
 Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn Thần.
 Con kính lạy Bản xứ Thần Linh Thổ Địa, Sơn Thần Long Mạch cai quản nơi đất mới này.
 
-Tín chủ con là:.........................................................................
+Gia chủ con là:.........................................................................
 Ngụ tại:....................................................................................
 
 Hôm nay ngày...... tháng...... năm...... âm lịch.

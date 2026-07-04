@@ -15,10 +15,22 @@ if [ -z "$PLATFORM" ]; then
   exit 1
 fi
 
-echo "🚀 Bắt đầu build $PLATFORM ($MODE)..."
-
 # Chạy pub get trước để đảm bảo dependencies đầy đủ
 flutter pub get
+
+# 🛡️ CHẠY AUTOMATION TEST GATE TRƯỚC KHI BUILD
+echo "🛡️ Chạy Test Gate tự động trước khi build..."
+if [ -f "$SCRIPT_DIR/run_tests.sh" ]; then
+  SKIP_INTEGRATION_TESTS=true "$SCRIPT_DIR/run_tests.sh"
+  TEST_EXIT_CODE=$?
+  if [ $TEST_EXIT_CODE -ne 0 ]; then
+    echo "❌ Test Gate THẤT BẠI! Hủy bỏ quá trình build."
+    exit $TEST_EXIT_CODE
+  fi
+  echo "✅ Test Gate ĐẠT YÊU CẦU! Tiếp tục build..."
+else
+  echo "⚠️ Không tìm thấy scripts/run_tests.sh, bỏ qua bước chạy test."
+fi
 
 case "$PLATFORM" in
   apk)

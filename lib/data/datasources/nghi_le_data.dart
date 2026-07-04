@@ -4,6 +4,7 @@ class NghiLeData {
   static const List<NghiLe> all = [
     NghiLe(
       id: 'nl_001',
+      soTemplateId: 'so_025',
       tenNghiLe: 'Lễ Cúng Giao Thừa',
       dipCung: 'Đêm 30 tháng Chạp (chuyển giao năm cũ - năm mới)',
       thoiGian: 'Đúng 0h00 (giờ Tý - khắc Giao Thừa)',
@@ -36,6 +37,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_002',
+      soTemplateId: 'so_012',
       tenNghiLe: 'Lễ Cúng Ông Công Ông Táo',
       dipCung: '23 tháng Chạp âm lịch',
       thoiGian: 'Trước 12h trưa ngày 23 (giờ Tỵ là tốt nhất 9-11h)',
@@ -66,6 +68,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_003',
+      soTemplateId: 'so_010',
       tenNghiLe: 'Lễ Cúng Rằm Tháng Bảy (Vu Lan)',
       dipCung: '15 tháng 7 âm lịch (cúng gia tiên + cúng cô hồn)',
       thoiGian: 'Sáng đến 12h trưa cúng gia tiên. Chiều tối cúng cô hồn (sau 18h).',
@@ -98,6 +101,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_004',
+      soTemplateId: 'so_026',
       tenNghiLe: 'Lễ Cúng Tất Niên',
       dipCung: 'Chiều 30 tháng Chạp (trước Giao Thừa)',
       thoiGian: 'Buổi chiều 15h-18h',
@@ -126,6 +130,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_005',
+      soTemplateId: 'so_004',
       tenNghiLe: 'Lễ Cúng Giỗ',
       dipCung: 'Đúng ngày húy kỵ (ngày mất) của người đã khuất theo âm lịch',
       thoiGian: 'Buổi sáng hoặc trưa (theo giờ hoàng đạo trong ngày)',
@@ -158,6 +163,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_006',
+      soTemplateId: 'so_011',
       tenNghiLe: 'Lễ Nhập Trạch (về nhà mới)',
       dipCung: 'Khi chuyển về nhà mới ở',
       thoiGian: 'Chọn giờ hoàng đạo, hợp tuổi gia chủ. Tránh giờ Tam Nương.',
@@ -191,6 +197,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_007',
+      soTemplateId: 'so_019',
       tenNghiLe: 'Lễ Cúng Đầy Tháng - Thôi Nôi',
       dipCung: 'Đầy tháng: 30 ngày (bé gái lùi 2 ngày, bé trai lùi 1 ngày theo phong tục cổ). Thôi nôi: tròn 12 tháng âm lịch',
       thoiGian: 'Buổi sáng (tốt nhất 9-11h)',
@@ -220,6 +227,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_008',
+      soTemplateId: 'so_008',
       tenNghiLe: 'Lễ Tạ Mộ cuối năm',
       dipCung: 'Tháng Chạp (thường 20-28/12 âm) - trước khi đón Tết',
       thoiGian: 'Buổi sáng, ban ngày (KHÔNG tạ mộ buổi tối)',
@@ -253,6 +261,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_009',
+      soTemplateId: 'so_013',
       tenNghiLe: 'Lễ Cúng Thần Tài (Mùng 10 Âm)',
       dipCung: 'Mùng 10 âm hàng tháng. Đặc biệt: 10/1 âm (Vía Thần Tài lớn)',
       thoiGian: 'Buổi sáng sớm 5h-9h (giờ Thần Tài hiển linh)',
@@ -285,6 +294,7 @@ class NghiLeData {
 
     NghiLe(
       id: 'nl_010',
+      soTemplateId: 'so_005',
       tenNghiLe: 'Lễ Cầu Duyên tại Chùa',
       dipCung: 'Mùng 1, Rằm, đặc biệt ngày vía Quan Âm (19/2, 19/6, 19/9 âm)',
       thoiGian: 'Sáng đến trưa',

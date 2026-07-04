@@ -282,8 +282,8 @@ class PdfGenerator {
   }
 
   /// Dấu triện đỏ vuông (篆 — con dấu)
+  /// Sử dụng safe rendering — fallback sang text Latin nếu font Hán lỗi.
   static pw.Widget _buildSealStamp(SoFontSet fonts) {
-    final isTesting = !kIsWeb && Platform.environment.containsKey('FLUTTER_TEST');
     return pw.Container(
       width: 44,
       height: 44,
@@ -293,17 +293,28 @@ class PdfGenerator {
       child: pw.Center(
         child: pw.Padding(
           padding: const pw.EdgeInsets.all(2),
-          child: pw.Text(
-            isTesting ? 'SE\nAL' : '疏\n印',
-            style: pw.TextStyle(
-              font: isTesting ? fonts.vietBold : fonts.hanTu,
-              fontSize: 14,
-              color: _SoColors.sealRed,
-              fontWeight: pw.FontWeight.bold,
-              lineSpacing: 2,
-            ),
-            textAlign: pw.TextAlign.center,
-          ),
+          child: fonts.hanTuAvailable
+              ? pw.Text(
+                  '疏\n印',
+                  style: pw.TextStyle(
+                    font: fonts.hanTu,
+                    fontSize: 14,
+                    color: _SoColors.sealRed,
+                    fontWeight: pw.FontWeight.bold,
+                    lineSpacing: 2,
+                  ),
+                  textAlign: pw.TextAlign.center,
+                )
+              : pw.Text(
+                  'SỚ',
+                  style: pw.TextStyle(
+                    font: fonts.vietBold,
+                    fontSize: 14,
+                    color: _SoColors.sealRed,
+                    fontWeight: pw.FontWeight.bold,
+                  ),
+                  textAlign: pw.TextAlign.center,
+                ),
         ),
       ),
     );
@@ -311,27 +322,29 @@ class PdfGenerator {
 
   // ── FOOTER ──────────────────────────────────────────────
 
-  /// Footer với thông tin tín chủ và ngày
+  /// Footer với thông tin gia chủ và ngày
+  /// Sử dụng safe rendering — fallback nếu font Hán lỗi.
   static pw.Widget _buildFooter(ThongTinGiaChu giaChu, SoFontSet fonts) {
     return pw.Column(
       children: [
-        // Cẩn sớ
+        // Cẩn sớ — safe render Hán tự
         pw.Text(
-          '— 謹 疏 —',
+          fonts.hanTuAvailable ? '— 謹 疏 —' : '— CẨN SỚ —',
           style: pw.TextStyle(
-            font: fonts.hanTu,
+            font: fonts.hanTuAvailable ? fonts.hanTu : fonts.vietBold,
             fontSize: 14,
             fontWeight: pw.FontWeight.bold,
             color: _SoColors.redBorder,
             letterSpacing: 6,
           ),
+          textAlign: pw.TextAlign.center,
         ),
         pw.SizedBox(height: 6),
         pw.Row(
           mainAxisAlignment: pw.MainAxisAlignment.spaceBetween,
           children: [
             pw.Text(
-              'Tín chủ: ${giaChu.hoTen}',
+              'Gia chủ: ${giaChu.hoTen}',
               style: pw.TextStyle(
                 font: fonts.vietItalic,
                 fontSize: 10,
@@ -462,7 +475,8 @@ class PdfGenerator {
           ...section.lines.map((line) {
             if (mode == SoDisplayMode.hanTuVaPhienAm &&
                 line.hanTu != null &&
-                line.hanTu!.trim().isNotEmpty) {
+                line.hanTu!.trim().isNotEmpty &&
+                fonts.hanTuAvailable) {
               return _buildDualLine(line, fonts);
             } else {
               return _buildSingleLine(line, fonts, mode);
@@ -477,6 +491,7 @@ class PdfGenerator {
   }
 
   /// Render 1 dòng song ngữ: Hán tự (to, đậm) + phiên âm (nhỏ, nhạt)
+  /// Có error boundary — nếu Hán tự render lỗi thì chỉ hiện phiên âm.
   static pw.Widget _buildDualLine(_SoLine line, SoFontSet fonts) {
     final hanText = line.hanTu?.trim() ?? '';
     final vietText = line.phienAm.trim();
@@ -490,9 +505,9 @@ class PdfGenerator {
         child: pw.Column(
           crossAxisAlignment: pw.CrossAxisAlignment.start,
           children: [
-            // Hán tự header
+            // Hán tự header — safe render
             if (hanText.isNotEmpty)
-              _buildMixedText(
+              _safeBuildMixedText(
                 hanText,
                 fonts,
                 pw.TextStyle(
@@ -535,9 +550,9 @@ class PdfGenerator {
       child: pw.Column(
         crossAxisAlignment: pw.CrossAxisAlignment.start,
         children: [
-          // Hán tự (to, đậm)
+          // Hán tự (to, đậm) — safe render
           if (hanText.isNotEmpty)
-            _buildMixedText(
+            _safeBuildMixedText(
               hanText,
               fonts,
               pw.TextStyle(
@@ -658,6 +673,30 @@ class PdfGenerator {
       textAlign: textAlign,
     );
   }
+
+  /// Safe wrapper cho _buildMixedText — catch lỗi font và fallback.
+  /// Nếu ký tự Hán gây lỗi "Contains invalid characters", chỉ hiện
+  /// phần text bằng baseStyle (Latin/Vietnamese font).
+  static pw.Widget _safeBuildMixedText(
+    String text,
+    SoFontSet fonts,
+    pw.TextStyle baseStyle,
+    pw.TextStyle hanStyle, {
+    pw.TextAlign textAlign = pw.TextAlign.left,
+  }) {
+    try {
+      return _buildMixedText(text, fonts, baseStyle, hanStyle, textAlign: textAlign);
+    } catch (_) {
+      // Fallback: render toàn bộ text bằng base font (Vietnamese)
+      // Ký tự Hán sẽ có thể không hiện nhưng app không crash
+      return pw.Text(
+        text,
+        style: baseStyle,
+        textAlign: textAlign,
+      );
+    }
+  }
+
 
   /// Detect các header chính trong sớ
   static bool _isSectionHeader(String text) {
